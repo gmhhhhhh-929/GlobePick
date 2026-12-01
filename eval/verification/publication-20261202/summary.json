@@ -1,0 +1,24 @@
+{
+  "date": "2026-12-02",
+  "scope": "Publication branding and offline verification; no real-model or performance evaluation",
+  "results": {
+    "frontend_tests": {
+      "passed": 312,
+      "files": 28
+    },
+    "frontend_build": "passed",
+    "offline_contracts_initial": {
+      "passed": 48,
+      "failed": 1,
+      "cause": "macOS proxy sent loopback embedding fixture request to proxy (HTTP 502)"
+    },
+    "offline_contracts_recheck": {
+      "passed": 49,
+      "failed": 0,
+      "environment": "NO_PROXY and no_proxy include 127.0.0.1,localhost,::1"
+    },
+    "python_environment": "Reused installed development dependencies; fresh uv sync was not run because uv was absent from PATH"
+  },
+  "real_model_evaluation": "not run",
+  "performance_test": "not run"
+}

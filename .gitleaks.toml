@@ -1,0 +1,61 @@
+title = "GlobePick 凭据检查"
+
+[extend]
+useDefault = true
+
+# 只排除已核实的非凭据格式，不豁免测试、日志或整个目录。
+[[rules]]
+id = "generic-api-key"
+[[rules.allowlists]]
+description = "源码/模型文件的 SHA-256 校验值与向量空间标识"
+regexTarget = "match"
+regexes = [
+  '''(?:test_queue_api\.py|issue_identity_token\.py|special_tokens_map\.json|tokenizer(?:_config)?\.json|embeddingKey|embedding_key|model_key)":\s*"[a-f0-9]{64}"''',
+  '''FAVORITES_KEY\s*=\s*"globex[.:-][a-z0-9.:-]+"''',
+]
+[[rules.allowlists]]
+description = "随仓保存的 ACP 官方协议示例，不是交易凭据"
+condition = "AND"
+paths = ['''tests/contracts/acp-2026-04-17/checkout\.json$''']
+regexTarget = "secret"
+regexes = ['''^(?:atp_01J8Z3WXYZ9ABC|vt_01J8Z3WXYZ9ABC123)$''']
+
+[[rules]]
+id = "globex-config-password"
+description = "配置中的明文口令（包含低熵口令）"
+path = '''(?i)(?:\.ya?ml|\.properties|\.env(?:\.[^/]*)?|\.toml|\.ini|\.conf|\.json)$'''
+regex = '''(?im)(?:^[ \t]*["']?|[{,][ \t]*["'])(?:[\w.-]*(?:password|passwd|pwd|api[_-]?key|secret[_-]?key|client[_-]?secret|hmac[_-]?secret|master[_-]?key))["']?[ \t]*[:=][ \t]*["']?([^\s"'${[#][^\r\n"',}#]*)'''
+secretGroup = 1
+[[rules.allowlists]]
+regexTarget = "secret"
+regexes = ['''^(?:null|true|false|test|fake|dummy|example|sk-xxx|tvly-xxx|<[^>]+>)\s*$''']
+
+[[rules]]
+id = "globex-url-password"
+description = "带明文口令的数据库/缓存/HTTP 地址"
+regex = '''(?i)(?:mysql(?:\+[a-z0-9]+)?|postgres(?:ql)?(?:\+[a-z0-9]+)?|rediss?|https?)://[^\s/:"'<>]+:([^\s/@"'<>${}]+)@[a-z0-9.-]+'''
+secretGroup = 1
+[[rules.allowlists]]
+description = "仅放行拒绝非法 URL 的已核实的确定性测试输入"
+regexTarget = "match"
+regexes = ['''^https://(?:user:pass@example\.(?:test|com)|user:password@example\.test|u:secret@host)$''']
+
+[[rules.allowlists]]
+description = "中央客户端拒绝 URL 内凭据的固定测试样例，仅限该测试文件"
+condition = "AND"
+paths = ['''(?:^|/)tests/test_central_commerce\.py$''']
+regexTarget = "match"
+regexes = ['''^http://secret:password@commerce\.test$''']
+
+[[rules.allowlists]]
+description = "语音服务拒绝 URL 内凭据的固定测试样例，仅限该测试文件"
+condition = "AND"
+paths = ['''(?:^|/)tests/test_speech_routes\.py$''']
+regexTarget = "match"
+regexes = ['''^http://user:pass@127\.0\.0\.1$''']
+
+[[rules]]
+id = "globex-secret-default"
+description = "环境变量占位表达式不能携带默认口令"
+regex = '''(?i)\$\{[\w]*(?:password|passwd|api_key|secret|token):[-+]?([^?}\s][^}\s]*)\}'''
+secretGroup = 1

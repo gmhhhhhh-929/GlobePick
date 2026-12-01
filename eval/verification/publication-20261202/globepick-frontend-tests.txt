@@ -1,0 +1,60 @@
+
+> globepick-frontend@0.3.0 test
+> vitest run
+
+
+ RUN  v3.2.4 <user-home>/Documents/New project/github-publish-20261202/GlobePick/frontend
+
+ ✓ tests/contextWorkspace.test.tsx (15 tests) 174ms
+ ✓ tests/voiceInput.test.tsx (12 tests) 195ms
+ ✓ tests/conversationDensity.test.tsx (16 tests) 328ms
+ ✓ tests/aftersales.test.tsx (13 tests) 507ms
+ ✓ tests/shoppingForm.test.tsx (9 tests) 127ms
+ ✓ tests/historySearch.test.tsx (9 tests) 413ms
+ ✓ tests/modelPicker.test.tsx (49 tests) 1292ms
+ ✓ tests/myOrders.test.tsx (7 tests) 221ms
+ ✓ tests/buyerWorkspace.test.tsx (11 tests) 892ms
+ ✓ tests/skillSlashInteraction.test.tsx (8 tests) 632ms
+ ✓ tests/automations.test.tsx (8 tests) 1856ms
+   ✓ 模板先填表，独立输出与明确授权按模型版本提交，创建不附带执行  376ms
+   ✓ 编辑携带当前 revision，保持合并输出及关闭自动开始的选择  346ms
+   ✓ 保存失败重试沿用 request_id，不能因网络错误重复创建  344ms
+   ✓ 非法时间预览禁止保存，错误显示在时间设置附近  326ms
+   ✓ 自动化复用聊天选择器：分组、搜索、思考与版本进入草稿，取消不修改聊天或默认模型  352ms
+ ✓ tests/activities.test.tsx (7 tests) 51ms
+ ✓ tests/mockPayments.test.tsx (7 tests) 179ms
+ ✓ tests/extensionsWorkspace.test.tsx (8 tests) 390ms
+ ✓ tests/checkoutChannels.test.tsx (4 tests) 210ms
+ ✓ tests/centralProductDetail.test.tsx (5 tests) 167ms
+ ✓ tests/catalogMedia.test.tsx (2 tests) 31ms
+ ✓ tests/extensionConnectorPanel.test.tsx (1 test) 33ms
+ ✓ tests/imageAttachments.test.tsx (5 tests) 58ms
+ ✓ tests/buyerWorkspace.mobile.test.tsx (3 tests) 95ms
+ ✓ tests/toolApprovals.test.tsx (1 test) 23ms
+ ✓ tests/shoppingPlans.test.tsx (14 tests) 27ms
+ ✓ tests/confirmations.test.ts (9 tests) 12ms
+stderr | tests/commerceClient.test.ts > 通过官方 SDK 消费真实 AG-UI 协议 > HTTP 错误显示可恢复提示，不把服务器错误页直接渲染给用户
+Agent execution failed: Error: HTTP 503: <html>internal traceback</html>
+    at file://<user-home>/Documents/New%20project/github-publish-20261202/GlobePick/frontend/node_modules/@ag-ui/client/dist/index.mjs:1:27192
+    at doInnerSub (<user-home>/Documents/New project/github-publish-20261202/GlobePick/frontend/node_modules/rxjs/src/internal/operators/mergeInternals.ts:71:15)
+    at outerNext (<user-home>/Documents/New project/github-publish-20261202/GlobePick/frontend/node_modules/rxjs/src/internal/operators/mergeInternals.ts:53:58)
+    at OperatorSubscriber._this._next (<user-home>/Documents/New project/github-publish-20261202/GlobePick/frontend/node_modules/rxjs/src/internal/operators/OperatorSubscriber.ts:70:13)
+    at OperatorSubscriber.Subscriber.next (<user-home>/Documents/New project/github-publish-20261202/GlobePick/frontend/node_modules/rxjs/src/internal/Subscriber.ts:75:12)
+    at <user-home>/Documents/New project/github-publish-20261202/GlobePick/frontend/node_modules/rxjs/src/internal/observable/innerFrom.ts:90:24
+    at processTicksAndRejections (node:internal/process/task_queues:104:5) {
+  status: 503,
+  payload: '<html>internal traceback</html>'
+}
+
+ ✓ tests/productContract.test.ts (36 tests) 26ms
+ ✓ tests/commerceClient.test.ts (13 tests) 66ms
+ ✓ tests/confirmationCards.test.tsx (11 tests) 39ms
+ ✓ tests/speechClient.test.ts (7 tests) 186ms
+ ✓ tests/runRecovery.test.ts (22 tests) 715ms
+   ✓ 持久运行恢复（使用官方 AG-UI SDK） > 网络断流按cursor重连，丢弃重复和乱序帧，不重新POST模型  604ms
+
+ Test Files  28 passed (28)
+      Tests  312 passed (312)
+   Start at  00:38:55
+   Duration  4.31s (transform 1.56s, setup 0ms, collect 5.25s, tests 8.94s, environment 6.88s, prepare 1.92s)
+

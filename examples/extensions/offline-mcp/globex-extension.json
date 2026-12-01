@@ -1,0 +1,1 @@
+{"kind":"connector","name":"单位价格计算","description":"无网络沙箱中的 MCP 示例，计算每件商品价格。","transport":"stdio","entrypoint":"server.py"}

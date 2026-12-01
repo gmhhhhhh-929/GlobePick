@@ -1,0 +1,30 @@
+[build-system]
+requires = ["hatchling==1.32.0"]
+build-backend = "hatchling.build"
+
+[project]
+name = "agent-core"
+version = "0.1.0"
+description = "可编辑、可独立交付的 Agent 技术底座"
+requires-python = ">=3.11,<3.14"
+dependencies = ["httpx==0.28.1", "editables==0.5"]
+
+[project.optional-dependencies]
+retrieval-service = ["fastapi>=0.115", "uvicorn>=0.30", "qdrant-client>=1.19", "fastembed==0.7.4"]
+
+[tool.hatch.build]
+dev-mode-exact = true
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/agent_core"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+asyncio_mode = "auto"
+
+[tool.uv.workspace]
+members = []
+
+[dependency-groups]
+dev = ["pytest>=9.1.1", "pytest-asyncio>=1.4,<2", "qdrant-client>=1.19", "fastapi>=0.115"]

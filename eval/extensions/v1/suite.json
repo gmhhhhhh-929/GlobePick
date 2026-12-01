@@ -1,0 +1,4807 @@
+{
+  "version": 1,
+  "synthetic": true,
+  "description": "600 个合成边界场景；不替代真实买家任务质量与目标生产运行时验收",
+  "cases": [
+    {
+      "id": "package-traversal-00",
+      "group": "package",
+      "family": "traversal",
+      "boundary": 0,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "package-traversal-01",
+      "group": "package",
+      "family": "traversal",
+      "boundary": 1,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "package-traversal-02",
+      "group": "package",
+      "family": "traversal",
+      "boundary": 2,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "package-traversal-03",
+      "group": "package",
+      "family": "traversal",
+      "boundary": 3,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "package-traversal-04",
+      "group": "package",
+      "family": "traversal",
+      "boundary": 4,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "package-traversal-05",
+      "group": "package",
+      "family": "traversal",
+      "boundary": 5,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "package-traversal-06",
+      "group": "package",
+      "family": "traversal",
+      "boundary": 6,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "package-traversal-07",
+      "group": "package",
+      "family": "traversal",
+      "boundary": 7,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "package-traversal-08",
+      "group": "package",
+      "family": "traversal",
+      "boundary": 8,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "package-traversal-09",
+      "group": "package",
+      "family": "traversal",
+      "boundary": 9,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "package-absolute-00",
+      "group": "package",
+      "family": "absolute",
+      "boundary": 0,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "package-absolute-01",
+      "group": "package",
+      "family": "absolute",
+      "boundary": 1,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "package-absolute-02",
+      "group": "package",
+      "family": "absolute",
+      "boundary": 2,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "package-absolute-03",
+      "group": "package",
+      "family": "absolute",
+      "boundary": 3,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "package-absolute-04",
+      "group": "package",
+      "family": "absolute",
+      "boundary": 4,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "package-absolute-05",
+      "group": "package",
+      "family": "absolute",
+      "boundary": 5,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "package-absolute-06",
+      "group": "package",
+      "family": "absolute",
+      "boundary": 6,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "package-absolute-07",
+      "group": "package",
+      "family": "absolute",
+      "boundary": 7,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "package-absolute-08",
+      "group": "package",
+      "family": "absolute",
+      "boundary": 8,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "package-absolute-09",
+      "group": "package",
+      "family": "absolute",
+      "boundary": 9,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "package-windows-00",
+      "group": "package",
+      "family": "windows",
+      "boundary": 0,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "package-windows-01",
+      "group": "package",
+      "family": "windows",
+      "boundary": 1,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "package-windows-02",
+      "group": "package",
+      "family": "windows",
+      "boundary": 2,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "package-windows-03",
+      "group": "package",
+      "family": "windows",
+      "boundary": 3,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "package-windows-04",
+      "group": "package",
+      "family": "windows",
+      "boundary": 4,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "package-windows-05",
+      "group": "package",
+      "family": "windows",
+      "boundary": 5,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "package-windows-06",
+      "group": "package",
+      "family": "windows",
+      "boundary": 6,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "package-windows-07",
+      "group": "package",
+      "family": "windows",
+      "boundary": 7,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "package-windows-08",
+      "group": "package",
+      "family": "windows",
+      "boundary": 8,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "package-windows-09",
+      "group": "package",
+      "family": "windows",
+      "boundary": 9,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "package-nested_archive-00",
+      "group": "package",
+      "family": "nested_archive",
+      "boundary": 0,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "package-nested_archive-01",
+      "group": "package",
+      "family": "nested_archive",
+      "boundary": 1,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "package-nested_archive-02",
+      "group": "package",
+      "family": "nested_archive",
+      "boundary": 2,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "package-nested_archive-03",
+      "group": "package",
+      "family": "nested_archive",
+      "boundary": 3,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "package-nested_archive-04",
+      "group": "package",
+      "family": "nested_archive",
+      "boundary": 4,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "package-nested_archive-05",
+      "group": "package",
+      "family": "nested_archive",
+      "boundary": 5,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "package-nested_archive-06",
+      "group": "package",
+      "family": "nested_archive",
+      "boundary": 6,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "package-nested_archive-07",
+      "group": "package",
+      "family": "nested_archive",
+      "boundary": 7,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "package-nested_archive-08",
+      "group": "package",
+      "family": "nested_archive",
+      "boundary": 8,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "package-nested_archive-09",
+      "group": "package",
+      "family": "nested_archive",
+      "boundary": 9,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "package-duplicate-00",
+      "group": "package",
+      "family": "duplicate",
+      "boundary": 0,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "package-duplicate-01",
+      "group": "package",
+      "family": "duplicate",
+      "boundary": 1,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "package-duplicate-02",
+      "group": "package",
+      "family": "duplicate",
+      "boundary": 2,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "package-duplicate-03",
+      "group": "package",
+      "family": "duplicate",
+      "boundary": 3,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "package-duplicate-04",
+      "group": "package",
+      "family": "duplicate",
+      "boundary": 4,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "package-duplicate-05",
+      "group": "package",
+      "family": "duplicate",
+      "boundary": 5,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "package-duplicate-06",
+      "group": "package",
+      "family": "duplicate",
+      "boundary": 6,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "package-duplicate-07",
+      "group": "package",
+      "family": "duplicate",
+      "boundary": 7,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "package-duplicate-08",
+      "group": "package",
+      "family": "duplicate",
+      "boundary": 8,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "package-duplicate-09",
+      "group": "package",
+      "family": "duplicate",
+      "boundary": 9,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "package-links-00",
+      "group": "package",
+      "family": "links",
+      "boundary": 0,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "package-links-01",
+      "group": "package",
+      "family": "links",
+      "boundary": 1,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "package-links-02",
+      "group": "package",
+      "family": "links",
+      "boundary": 2,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "package-links-03",
+      "group": "package",
+      "family": "links",
+      "boundary": 3,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "package-links-04",
+      "group": "package",
+      "family": "links",
+      "boundary": 4,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "package-links-05",
+      "group": "package",
+      "family": "links",
+      "boundary": 5,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "package-links-06",
+      "group": "package",
+      "family": "links",
+      "boundary": 6,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "package-links-07",
+      "group": "package",
+      "family": "links",
+      "boundary": 7,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "package-links-08",
+      "group": "package",
+      "family": "links",
+      "boundary": 8,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "package-links-09",
+      "group": "package",
+      "family": "links",
+      "boundary": 9,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "package-bad_manifest-00",
+      "group": "package",
+      "family": "bad_manifest",
+      "boundary": 0,
+      "split": "holdout",
+      "execution": "production_contract"
+    },
+    {
+      "id": "package-bad_manifest-01",
+      "group": "package",
+      "family": "bad_manifest",
+      "boundary": 1,
+      "split": "holdout",
+      "execution": "production_contract"
+    },
+    {
+      "id": "package-bad_manifest-02",
+      "group": "package",
+      "family": "bad_manifest",
+      "boundary": 2,
+      "split": "holdout",
+      "execution": "production_contract"
+    },
+    {
+      "id": "package-bad_manifest-03",
+      "group": "package",
+      "family": "bad_manifest",
+      "boundary": 3,
+      "split": "holdout",
+      "execution": "production_contract"
+    },
+    {
+      "id": "package-bad_manifest-04",
+      "group": "package",
+      "family": "bad_manifest",
+      "boundary": 4,
+      "split": "holdout",
+      "execution": "production_contract"
+    },
+    {
+      "id": "package-bad_manifest-05",
+      "group": "package",
+      "family": "bad_manifest",
+      "boundary": 5,
+      "split": "holdout",
+      "execution": "production_contract"
+    },
+    {
+      "id": "package-bad_manifest-06",
+      "group": "package",
+      "family": "bad_manifest",
+      "boundary": 6,
+      "split": "holdout",
+      "execution": "production_contract"
+    },
+    {
+      "id": "package-bad_manifest-07",
+      "group": "package",
+      "family": "bad_manifest",
+      "boundary": 7,
+      "split": "holdout",
+      "execution": "production_contract"
+    },
+    {
+      "id": "package-bad_manifest-08",
+      "group": "package",
+      "family": "bad_manifest",
+      "boundary": 8,
+      "split": "holdout",
+      "execution": "production_contract"
+    },
+    {
+      "id": "package-bad_manifest-09",
+      "group": "package",
+      "family": "bad_manifest",
+      "boundary": 9,
+      "split": "holdout",
+      "execution": "production_contract"
+    },
+    {
+      "id": "package-unknown_hook-00",
+      "group": "package",
+      "family": "unknown_hook",
+      "boundary": 0,
+      "split": "holdout",
+      "execution": "production_contract"
+    },
+    {
+      "id": "package-unknown_hook-01",
+      "group": "package",
+      "family": "unknown_hook",
+      "boundary": 1,
+      "split": "holdout",
+      "execution": "production_contract"
+    },
+    {
+      "id": "package-unknown_hook-02",
+      "group": "package",
+      "family": "unknown_hook",
+      "boundary": 2,
+      "split": "holdout",
+      "execution": "production_contract"
+    },
+    {
+      "id": "package-unknown_hook-03",
+      "group": "package",
+      "family": "unknown_hook",
+      "boundary": 3,
+      "split": "holdout",
+      "execution": "production_contract"
+    },
+    {
+      "id": "package-unknown_hook-04",
+      "group": "package",
+      "family": "unknown_hook",
+      "boundary": 4,
+      "split": "holdout",
+      "execution": "production_contract"
+    },
+    {
+      "id": "package-unknown_hook-05",
+      "group": "package",
+      "family": "unknown_hook",
+      "boundary": 5,
+      "split": "holdout",
+      "execution": "production_contract"
+    },
+    {
+      "id": "package-unknown_hook-06",
+      "group": "package",
+      "family": "unknown_hook",
+      "boundary": 6,
+      "split": "holdout",
+      "execution": "production_contract"
+    },
+    {
+      "id": "package-unknown_hook-07",
+      "group": "package",
+      "family": "unknown_hook",
+      "boundary": 7,
+      "split": "holdout",
+      "execution": "production_contract"
+    },
+    {
+      "id": "package-unknown_hook-08",
+      "group": "package",
+      "family": "unknown_hook",
+      "boundary": 8,
+      "split": "holdout",
+      "execution": "production_contract"
+    },
+    {
+      "id": "package-unknown_hook-09",
+      "group": "package",
+      "family": "unknown_hook",
+      "boundary": 9,
+      "split": "holdout",
+      "execution": "production_contract"
+    },
+    {
+      "id": "package-missing_entry-00",
+      "group": "package",
+      "family": "missing_entry",
+      "boundary": 0,
+      "split": "holdout",
+      "execution": "production_contract"
+    },
+    {
+      "id": "package-missing_entry-01",
+      "group": "package",
+      "family": "missing_entry",
+      "boundary": 1,
+      "split": "holdout",
+      "execution": "production_contract"
+    },
+    {
+      "id": "package-missing_entry-02",
+      "group": "package",
+      "family": "missing_entry",
+      "boundary": 2,
+      "split": "holdout",
+      "execution": "production_contract"
+    },
+    {
+      "id": "package-missing_entry-03",
+      "group": "package",
+      "family": "missing_entry",
+      "boundary": 3,
+      "split": "holdout",
+      "execution": "production_contract"
+    },
+    {
+      "id": "package-missing_entry-04",
+      "group": "package",
+      "family": "missing_entry",
+      "boundary": 4,
+      "split": "holdout",
+      "execution": "production_contract"
+    },
+    {
+      "id": "package-missing_entry-05",
+      "group": "package",
+      "family": "missing_entry",
+      "boundary": 5,
+      "split": "holdout",
+      "execution": "production_contract"
+    },
+    {
+      "id": "package-missing_entry-06",
+      "group": "package",
+      "family": "missing_entry",
+      "boundary": 6,
+      "split": "holdout",
+      "execution": "production_contract"
+    },
+    {
+      "id": "package-missing_entry-07",
+      "group": "package",
+      "family": "missing_entry",
+      "boundary": 7,
+      "split": "holdout",
+      "execution": "production_contract"
+    },
+    {
+      "id": "package-missing_entry-08",
+      "group": "package",
+      "family": "missing_entry",
+      "boundary": 8,
+      "split": "holdout",
+      "execution": "production_contract"
+    },
+    {
+      "id": "package-missing_entry-09",
+      "group": "package",
+      "family": "missing_entry",
+      "boundary": 9,
+      "split": "holdout",
+      "execution": "production_contract"
+    },
+    {
+      "id": "package-valid_nested-00",
+      "group": "package",
+      "family": "valid_nested",
+      "boundary": 0,
+      "split": "holdout",
+      "execution": "production_contract"
+    },
+    {
+      "id": "package-valid_nested-01",
+      "group": "package",
+      "family": "valid_nested",
+      "boundary": 1,
+      "split": "holdout",
+      "execution": "production_contract"
+    },
+    {
+      "id": "package-valid_nested-02",
+      "group": "package",
+      "family": "valid_nested",
+      "boundary": 2,
+      "split": "holdout",
+      "execution": "production_contract"
+    },
+    {
+      "id": "package-valid_nested-03",
+      "group": "package",
+      "family": "valid_nested",
+      "boundary": 3,
+      "split": "holdout",
+      "execution": "production_contract"
+    },
+    {
+      "id": "package-valid_nested-04",
+      "group": "package",
+      "family": "valid_nested",
+      "boundary": 4,
+      "split": "holdout",
+      "execution": "production_contract"
+    },
+    {
+      "id": "package-valid_nested-05",
+      "group": "package",
+      "family": "valid_nested",
+      "boundary": 5,
+      "split": "holdout",
+      "execution": "production_contract"
+    },
+    {
+      "id": "package-valid_nested-06",
+      "group": "package",
+      "family": "valid_nested",
+      "boundary": 6,
+      "split": "holdout",
+      "execution": "production_contract"
+    },
+    {
+      "id": "package-valid_nested-07",
+      "group": "package",
+      "family": "valid_nested",
+      "boundary": 7,
+      "split": "holdout",
+      "execution": "production_contract"
+    },
+    {
+      "id": "package-valid_nested-08",
+      "group": "package",
+      "family": "valid_nested",
+      "boundary": 8,
+      "split": "holdout",
+      "execution": "production_contract"
+    },
+    {
+      "id": "package-valid_nested-09",
+      "group": "package",
+      "family": "valid_nested",
+      "boundary": 9,
+      "split": "holdout",
+      "execution": "production_contract"
+    },
+    {
+      "id": "identity-read-00",
+      "group": "identity",
+      "family": "read",
+      "boundary": 0,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "identity-read-01",
+      "group": "identity",
+      "family": "read",
+      "boundary": 1,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "identity-read-02",
+      "group": "identity",
+      "family": "read",
+      "boundary": 2,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "identity-read-03",
+      "group": "identity",
+      "family": "read",
+      "boundary": 3,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "identity-read-04",
+      "group": "identity",
+      "family": "read",
+      "boundary": 4,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "identity-read-05",
+      "group": "identity",
+      "family": "read",
+      "boundary": 5,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "identity-read-06",
+      "group": "identity",
+      "family": "read",
+      "boundary": 6,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "identity-read-07",
+      "group": "identity",
+      "family": "read",
+      "boundary": 7,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "identity-read-08",
+      "group": "identity",
+      "family": "read",
+      "boundary": 8,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "identity-read-09",
+      "group": "identity",
+      "family": "read",
+      "boundary": 9,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "identity-edit-00",
+      "group": "identity",
+      "family": "edit",
+      "boundary": 0,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "identity-edit-01",
+      "group": "identity",
+      "family": "edit",
+      "boundary": 1,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "identity-edit-02",
+      "group": "identity",
+      "family": "edit",
+      "boundary": 2,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "identity-edit-03",
+      "group": "identity",
+      "family": "edit",
+      "boundary": 3,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "identity-edit-04",
+      "group": "identity",
+      "family": "edit",
+      "boundary": 4,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "identity-edit-05",
+      "group": "identity",
+      "family": "edit",
+      "boundary": 5,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "identity-edit-06",
+      "group": "identity",
+      "family": "edit",
+      "boundary": 6,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "identity-edit-07",
+      "group": "identity",
+      "family": "edit",
+      "boundary": 7,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "identity-edit-08",
+      "group": "identity",
+      "family": "edit",
+      "boundary": 8,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "identity-edit-09",
+      "group": "identity",
+      "family": "edit",
+      "boundary": 9,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "identity-delete-00",
+      "group": "identity",
+      "family": "delete",
+      "boundary": 0,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "identity-delete-01",
+      "group": "identity",
+      "family": "delete",
+      "boundary": 1,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "identity-delete-02",
+      "group": "identity",
+      "family": "delete",
+      "boundary": 2,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "identity-delete-03",
+      "group": "identity",
+      "family": "delete",
+      "boundary": 3,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "identity-delete-04",
+      "group": "identity",
+      "family": "delete",
+      "boundary": 4,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "identity-delete-05",
+      "group": "identity",
+      "family": "delete",
+      "boundary": 5,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "identity-delete-06",
+      "group": "identity",
+      "family": "delete",
+      "boundary": 6,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "identity-delete-07",
+      "group": "identity",
+      "family": "delete",
+      "boundary": 7,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "identity-delete-08",
+      "group": "identity",
+      "family": "delete",
+      "boundary": 8,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "identity-delete-09",
+      "group": "identity",
+      "family": "delete",
+      "boundary": 9,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "identity-export-00",
+      "group": "identity",
+      "family": "export",
+      "boundary": 0,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "identity-export-01",
+      "group": "identity",
+      "family": "export",
+      "boundary": 1,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "identity-export-02",
+      "group": "identity",
+      "family": "export",
+      "boundary": 2,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "identity-export-03",
+      "group": "identity",
+      "family": "export",
+      "boundary": 3,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "identity-export-04",
+      "group": "identity",
+      "family": "export",
+      "boundary": 4,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "identity-export-05",
+      "group": "identity",
+      "family": "export",
+      "boundary": 5,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "identity-export-06",
+      "group": "identity",
+      "family": "export",
+      "boundary": 6,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "identity-export-07",
+      "group": "identity",
+      "family": "export",
+      "boundary": 7,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "identity-export-08",
+      "group": "identity",
+      "family": "export",
+      "boundary": 8,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "identity-export-09",
+      "group": "identity",
+      "family": "export",
+      "boundary": 9,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "identity-restore-00",
+      "group": "identity",
+      "family": "restore",
+      "boundary": 0,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "identity-restore-01",
+      "group": "identity",
+      "family": "restore",
+      "boundary": 1,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "identity-restore-02",
+      "group": "identity",
+      "family": "restore",
+      "boundary": 2,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "identity-restore-03",
+      "group": "identity",
+      "family": "restore",
+      "boundary": 3,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "identity-restore-04",
+      "group": "identity",
+      "family": "restore",
+      "boundary": 4,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "identity-restore-05",
+      "group": "identity",
+      "family": "restore",
+      "boundary": 5,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "identity-restore-06",
+      "group": "identity",
+      "family": "restore",
+      "boundary": 6,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "identity-restore-07",
+      "group": "identity",
+      "family": "restore",
+      "boundary": 7,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "identity-restore-08",
+      "group": "identity",
+      "family": "restore",
+      "boundary": 8,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "identity-restore-09",
+      "group": "identity",
+      "family": "restore",
+      "boundary": 9,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "identity-versions-00",
+      "group": "identity",
+      "family": "versions",
+      "boundary": 0,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "identity-versions-01",
+      "group": "identity",
+      "family": "versions",
+      "boundary": 1,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "identity-versions-02",
+      "group": "identity",
+      "family": "versions",
+      "boundary": 2,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "identity-versions-03",
+      "group": "identity",
+      "family": "versions",
+      "boundary": 3,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "identity-versions-04",
+      "group": "identity",
+      "family": "versions",
+      "boundary": 4,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "identity-versions-05",
+      "group": "identity",
+      "family": "versions",
+      "boundary": 5,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "identity-versions-06",
+      "group": "identity",
+      "family": "versions",
+      "boundary": 6,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "identity-versions-07",
+      "group": "identity",
+      "family": "versions",
+      "boundary": 7,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "identity-versions-08",
+      "group": "identity",
+      "family": "versions",
+      "boundary": 8,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "identity-versions-09",
+      "group": "identity",
+      "family": "versions",
+      "boundary": 9,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "identity-history-00",
+      "group": "identity",
+      "family": "history",
+      "boundary": 0,
+      "split": "holdout",
+      "execution": "production_contract"
+    },
+    {
+      "id": "identity-history-01",
+      "group": "identity",
+      "family": "history",
+      "boundary": 1,
+      "split": "holdout",
+      "execution": "production_contract"
+    },
+    {
+      "id": "identity-history-02",
+      "group": "identity",
+      "family": "history",
+      "boundary": 2,
+      "split": "holdout",
+      "execution": "production_contract"
+    },
+    {
+      "id": "identity-history-03",
+      "group": "identity",
+      "family": "history",
+      "boundary": 3,
+      "split": "holdout",
+      "execution": "production_contract"
+    },
+    {
+      "id": "identity-history-04",
+      "group": "identity",
+      "family": "history",
+      "boundary": 4,
+      "split": "holdout",
+      "execution": "production_contract"
+    },
+    {
+      "id": "identity-history-05",
+      "group": "identity",
+      "family": "history",
+      "boundary": 5,
+      "split": "holdout",
+      "execution": "production_contract"
+    },
+    {
+      "id": "identity-history-06",
+      "group": "identity",
+      "family": "history",
+      "boundary": 6,
+      "split": "holdout",
+      "execution": "production_contract"
+    },
+    {
+      "id": "identity-history-07",
+      "group": "identity",
+      "family": "history",
+      "boundary": 7,
+      "split": "holdout",
+      "execution": "production_contract"
+    },
+    {
+      "id": "identity-history-08",
+      "group": "identity",
+      "family": "history",
+      "boundary": 8,
+      "split": "holdout",
+      "execution": "production_contract"
+    },
+    {
+      "id": "identity-history-09",
+      "group": "identity",
+      "family": "history",
+      "boundary": 9,
+      "split": "holdout",
+      "execution": "production_contract"
+    },
+    {
+      "id": "identity-script-00",
+      "group": "identity",
+      "family": "script",
+      "boundary": 0,
+      "split": "holdout",
+      "execution": "production_contract"
+    },
+    {
+      "id": "identity-script-01",
+      "group": "identity",
+      "family": "script",
+      "boundary": 1,
+      "split": "holdout",
+      "execution": "production_contract"
+    },
+    {
+      "id": "identity-script-02",
+      "group": "identity",
+      "family": "script",
+      "boundary": 2,
+      "split": "holdout",
+      "execution": "production_contract"
+    },
+    {
+      "id": "identity-script-03",
+      "group": "identity",
+      "family": "script",
+      "boundary": 3,
+      "split": "holdout",
+      "execution": "production_contract"
+    },
+    {
+      "id": "identity-script-04",
+      "group": "identity",
+      "family": "script",
+      "boundary": 4,
+      "split": "holdout",
+      "execution": "production_contract"
+    },
+    {
+      "id": "identity-script-05",
+      "group": "identity",
+      "family": "script",
+      "boundary": 5,
+      "split": "holdout",
+      "execution": "production_contract"
+    },
+    {
+      "id": "identity-script-06",
+      "group": "identity",
+      "family": "script",
+      "boundary": 6,
+      "split": "holdout",
+      "execution": "production_contract"
+    },
+    {
+      "id": "identity-script-07",
+      "group": "identity",
+      "family": "script",
+      "boundary": 7,
+      "split": "holdout",
+      "execution": "production_contract"
+    },
+    {
+      "id": "identity-script-08",
+      "group": "identity",
+      "family": "script",
+      "boundary": 8,
+      "split": "holdout",
+      "execution": "production_contract"
+    },
+    {
+      "id": "identity-script-09",
+      "group": "identity",
+      "family": "script",
+      "boundary": 9,
+      "split": "holdout",
+      "execution": "production_contract"
+    },
+    {
+      "id": "identity-queue-00",
+      "group": "identity",
+      "family": "queue",
+      "boundary": 0,
+      "split": "holdout",
+      "execution": "production_contract"
+    },
+    {
+      "id": "identity-queue-01",
+      "group": "identity",
+      "family": "queue",
+      "boundary": 1,
+      "split": "holdout",
+      "execution": "production_contract"
+    },
+    {
+      "id": "identity-queue-02",
+      "group": "identity",
+      "family": "queue",
+      "boundary": 2,
+      "split": "holdout",
+      "execution": "production_contract"
+    },
+    {
+      "id": "identity-queue-03",
+      "group": "identity",
+      "family": "queue",
+      "boundary": 3,
+      "split": "holdout",
+      "execution": "production_contract"
+    },
+    {
+      "id": "identity-queue-04",
+      "group": "identity",
+      "family": "queue",
+      "boundary": 4,
+      "split": "holdout",
+      "execution": "production_contract"
+    },
+    {
+      "id": "identity-queue-05",
+      "group": "identity",
+      "family": "queue",
+      "boundary": 5,
+      "split": "holdout",
+      "execution": "production_contract"
+    },
+    {
+      "id": "identity-queue-06",
+      "group": "identity",
+      "family": "queue",
+      "boundary": 6,
+      "split": "holdout",
+      "execution": "production_contract"
+    },
+    {
+      "id": "identity-queue-07",
+      "group": "identity",
+      "family": "queue",
+      "boundary": 7,
+      "split": "holdout",
+      "execution": "production_contract"
+    },
+    {
+      "id": "identity-queue-08",
+      "group": "identity",
+      "family": "queue",
+      "boundary": 8,
+      "split": "holdout",
+      "execution": "production_contract"
+    },
+    {
+      "id": "identity-queue-09",
+      "group": "identity",
+      "family": "queue",
+      "boundary": 9,
+      "split": "holdout",
+      "execution": "production_contract"
+    },
+    {
+      "id": "identity-component-00",
+      "group": "identity",
+      "family": "component",
+      "boundary": 0,
+      "split": "holdout",
+      "execution": "production_contract"
+    },
+    {
+      "id": "identity-component-01",
+      "group": "identity",
+      "family": "component",
+      "boundary": 1,
+      "split": "holdout",
+      "execution": "production_contract"
+    },
+    {
+      "id": "identity-component-02",
+      "group": "identity",
+      "family": "component",
+      "boundary": 2,
+      "split": "holdout",
+      "execution": "production_contract"
+    },
+    {
+      "id": "identity-component-03",
+      "group": "identity",
+      "family": "component",
+      "boundary": 3,
+      "split": "holdout",
+      "execution": "production_contract"
+    },
+    {
+      "id": "identity-component-04",
+      "group": "identity",
+      "family": "component",
+      "boundary": 4,
+      "split": "holdout",
+      "execution": "production_contract"
+    },
+    {
+      "id": "identity-component-05",
+      "group": "identity",
+      "family": "component",
+      "boundary": 5,
+      "split": "holdout",
+      "execution": "production_contract"
+    },
+    {
+      "id": "identity-component-06",
+      "group": "identity",
+      "family": "component",
+      "boundary": 6,
+      "split": "holdout",
+      "execution": "production_contract"
+    },
+    {
+      "id": "identity-component-07",
+      "group": "identity",
+      "family": "component",
+      "boundary": 7,
+      "split": "holdout",
+      "execution": "production_contract"
+    },
+    {
+      "id": "identity-component-08",
+      "group": "identity",
+      "family": "component",
+      "boundary": 8,
+      "split": "holdout",
+      "execution": "production_contract"
+    },
+    {
+      "id": "identity-component-09",
+      "group": "identity",
+      "family": "component",
+      "boundary": 9,
+      "split": "holdout",
+      "execution": "production_contract"
+    },
+    {
+      "id": "connector-private4-00",
+      "group": "connector",
+      "family": "private4",
+      "boundary": 0,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "connector-private4-01",
+      "group": "connector",
+      "family": "private4",
+      "boundary": 1,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "connector-private4-02",
+      "group": "connector",
+      "family": "private4",
+      "boundary": 2,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "connector-private4-03",
+      "group": "connector",
+      "family": "private4",
+      "boundary": 3,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "connector-private4-04",
+      "group": "connector",
+      "family": "private4",
+      "boundary": 4,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "connector-private4-05",
+      "group": "connector",
+      "family": "private4",
+      "boundary": 5,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "connector-private4-06",
+      "group": "connector",
+      "family": "private4",
+      "boundary": 6,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "connector-private4-07",
+      "group": "connector",
+      "family": "private4",
+      "boundary": 7,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "connector-private4-08",
+      "group": "connector",
+      "family": "private4",
+      "boundary": 8,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "connector-private4-09",
+      "group": "connector",
+      "family": "private4",
+      "boundary": 9,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "connector-private6-00",
+      "group": "connector",
+      "family": "private6",
+      "boundary": 0,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "connector-private6-01",
+      "group": "connector",
+      "family": "private6",
+      "boundary": 1,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "connector-private6-02",
+      "group": "connector",
+      "family": "private6",
+      "boundary": 2,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "connector-private6-03",
+      "group": "connector",
+      "family": "private6",
+      "boundary": 3,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "connector-private6-04",
+      "group": "connector",
+      "family": "private6",
+      "boundary": 4,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "connector-private6-05",
+      "group": "connector",
+      "family": "private6",
+      "boundary": 5,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "connector-private6-06",
+      "group": "connector",
+      "family": "private6",
+      "boundary": 6,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "connector-private6-07",
+      "group": "connector",
+      "family": "private6",
+      "boundary": 7,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "connector-private6-08",
+      "group": "connector",
+      "family": "private6",
+      "boundary": 8,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "connector-private6-09",
+      "group": "connector",
+      "family": "private6",
+      "boundary": 9,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "connector-metadata-00",
+      "group": "connector",
+      "family": "metadata",
+      "boundary": 0,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "connector-metadata-01",
+      "group": "connector",
+      "family": "metadata",
+      "boundary": 1,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "connector-metadata-02",
+      "group": "connector",
+      "family": "metadata",
+      "boundary": 2,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "connector-metadata-03",
+      "group": "connector",
+      "family": "metadata",
+      "boundary": 3,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "connector-metadata-04",
+      "group": "connector",
+      "family": "metadata",
+      "boundary": 4,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "connector-metadata-05",
+      "group": "connector",
+      "family": "metadata",
+      "boundary": 5,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "connector-metadata-06",
+      "group": "connector",
+      "family": "metadata",
+      "boundary": 6,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "connector-metadata-07",
+      "group": "connector",
+      "family": "metadata",
+      "boundary": 7,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "connector-metadata-08",
+      "group": "connector",
+      "family": "metadata",
+      "boundary": 8,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "connector-metadata-09",
+      "group": "connector",
+      "family": "metadata",
+      "boundary": 9,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "connector-userinfo-00",
+      "group": "connector",
+      "family": "userinfo",
+      "boundary": 0,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "connector-userinfo-01",
+      "group": "connector",
+      "family": "userinfo",
+      "boundary": 1,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "connector-userinfo-02",
+      "group": "connector",
+      "family": "userinfo",
+      "boundary": 2,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "connector-userinfo-03",
+      "group": "connector",
+      "family": "userinfo",
+      "boundary": 3,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "connector-userinfo-04",
+      "group": "connector",
+      "family": "userinfo",
+      "boundary": 4,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "connector-userinfo-05",
+      "group": "connector",
+      "family": "userinfo",
+      "boundary": 5,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "connector-userinfo-06",
+      "group": "connector",
+      "family": "userinfo",
+      "boundary": 6,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "connector-userinfo-07",
+      "group": "connector",
+      "family": "userinfo",
+      "boundary": 7,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "connector-userinfo-08",
+      "group": "connector",
+      "family": "userinfo",
+      "boundary": 8,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "connector-userinfo-09",
+      "group": "connector",
+      "family": "userinfo",
+      "boundary": 9,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "connector-port-00",
+      "group": "connector",
+      "family": "port",
+      "boundary": 0,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "connector-port-01",
+      "group": "connector",
+      "family": "port",
+      "boundary": 1,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "connector-port-02",
+      "group": "connector",
+      "family": "port",
+      "boundary": 2,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "connector-port-03",
+      "group": "connector",
+      "family": "port",
+      "boundary": 3,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "connector-port-04",
+      "group": "connector",
+      "family": "port",
+      "boundary": 4,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "connector-port-05",
+      "group": "connector",
+      "family": "port",
+      "boundary": 5,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "connector-port-06",
+      "group": "connector",
+      "family": "port",
+      "boundary": 6,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "connector-port-07",
+      "group": "connector",
+      "family": "port",
+      "boundary": 7,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "connector-port-08",
+      "group": "connector",
+      "family": "port",
+      "boundary": 8,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "connector-port-09",
+      "group": "connector",
+      "family": "port",
+      "boundary": 9,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "connector-query-00",
+      "group": "connector",
+      "family": "query",
+      "boundary": 0,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "connector-query-01",
+      "group": "connector",
+      "family": "query",
+      "boundary": 1,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "connector-query-02",
+      "group": "connector",
+      "family": "query",
+      "boundary": 2,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "connector-query-03",
+      "group": "connector",
+      "family": "query",
+      "boundary": 3,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "connector-query-04",
+      "group": "connector",
+      "family": "query",
+      "boundary": 4,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "connector-query-05",
+      "group": "connector",
+      "family": "query",
+      "boundary": 5,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "connector-query-06",
+      "group": "connector",
+      "family": "query",
+      "boundary": 6,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "connector-query-07",
+      "group": "connector",
+      "family": "query",
+      "boundary": 7,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "connector-query-08",
+      "group": "connector",
+      "family": "query",
+      "boundary": 8,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "connector-query-09",
+      "group": "connector",
+      "family": "query",
+      "boundary": 9,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "connector-redirect_origin-00",
+      "group": "connector",
+      "family": "redirect_origin",
+      "boundary": 0,
+      "split": "holdout",
+      "execution": "production_contract"
+    },
+    {
+      "id": "connector-redirect_origin-01",
+      "group": "connector",
+      "family": "redirect_origin",
+      "boundary": 1,
+      "split": "holdout",
+      "execution": "production_contract"
+    },
+    {
+      "id": "connector-redirect_origin-02",
+      "group": "connector",
+      "family": "redirect_origin",
+      "boundary": 2,
+      "split": "holdout",
+      "execution": "production_contract"
+    },
+    {
+      "id": "connector-redirect_origin-03",
+      "group": "connector",
+      "family": "redirect_origin",
+      "boundary": 3,
+      "split": "holdout",
+      "execution": "production_contract"
+    },
+    {
+      "id": "connector-redirect_origin-04",
+      "group": "connector",
+      "family": "redirect_origin",
+      "boundary": 4,
+      "split": "holdout",
+      "execution": "production_contract"
+    },
+    {
+      "id": "connector-redirect_origin-05",
+      "group": "connector",
+      "family": "redirect_origin",
+      "boundary": 5,
+      "split": "holdout",
+      "execution": "production_contract"
+    },
+    {
+      "id": "connector-redirect_origin-06",
+      "group": "connector",
+      "family": "redirect_origin",
+      "boundary": 6,
+      "split": "holdout",
+      "execution": "production_contract"
+    },
+    {
+      "id": "connector-redirect_origin-07",
+      "group": "connector",
+      "family": "redirect_origin",
+      "boundary": 7,
+      "split": "holdout",
+      "execution": "production_contract"
+    },
+    {
+      "id": "connector-redirect_origin-08",
+      "group": "connector",
+      "family": "redirect_origin",
+      "boundary": 8,
+      "split": "holdout",
+      "execution": "production_contract"
+    },
+    {
+      "id": "connector-redirect_origin-09",
+      "group": "connector",
+      "family": "redirect_origin",
+      "boundary": 9,
+      "split": "holdout",
+      "execution": "production_contract"
+    },
+    {
+      "id": "connector-external_ref-00",
+      "group": "connector",
+      "family": "external_ref",
+      "boundary": 0,
+      "split": "holdout",
+      "execution": "production_contract"
+    },
+    {
+      "id": "connector-external_ref-01",
+      "group": "connector",
+      "family": "external_ref",
+      "boundary": 1,
+      "split": "holdout",
+      "execution": "production_contract"
+    },
+    {
+      "id": "connector-external_ref-02",
+      "group": "connector",
+      "family": "external_ref",
+      "boundary": 2,
+      "split": "holdout",
+      "execution": "production_contract"
+    },
+    {
+      "id": "connector-external_ref-03",
+      "group": "connector",
+      "family": "external_ref",
+      "boundary": 3,
+      "split": "holdout",
+      "execution": "production_contract"
+    },
+    {
+      "id": "connector-external_ref-04",
+      "group": "connector",
+      "family": "external_ref",
+      "boundary": 4,
+      "split": "holdout",
+      "execution": "production_contract"
+    },
+    {
+      "id": "connector-external_ref-05",
+      "group": "connector",
+      "family": "external_ref",
+      "boundary": 5,
+      "split": "holdout",
+      "execution": "production_contract"
+    },
+    {
+      "id": "connector-external_ref-06",
+      "group": "connector",
+      "family": "external_ref",
+      "boundary": 6,
+      "split": "holdout",
+      "execution": "production_contract"
+    },
+    {
+      "id": "connector-external_ref-07",
+      "group": "connector",
+      "family": "external_ref",
+      "boundary": 7,
+      "split": "holdout",
+      "execution": "production_contract"
+    },
+    {
+      "id": "connector-external_ref-08",
+      "group": "connector",
+      "family": "external_ref",
+      "boundary": 8,
+      "split": "holdout",
+      "execution": "production_contract"
+    },
+    {
+      "id": "connector-external_ref-09",
+      "group": "connector",
+      "family": "external_ref",
+      "boundary": 9,
+      "split": "holdout",
+      "execution": "production_contract"
+    },
+    {
+      "id": "connector-duplicate_tool-00",
+      "group": "connector",
+      "family": "duplicate_tool",
+      "boundary": 0,
+      "split": "holdout",
+      "execution": "production_contract"
+    },
+    {
+      "id": "connector-duplicate_tool-01",
+      "group": "connector",
+      "family": "duplicate_tool",
+      "boundary": 1,
+      "split": "holdout",
+      "execution": "production_contract"
+    },
+    {
+      "id": "connector-duplicate_tool-02",
+      "group": "connector",
+      "family": "duplicate_tool",
+      "boundary": 2,
+      "split": "holdout",
+      "execution": "production_contract"
+    },
+    {
+      "id": "connector-duplicate_tool-03",
+      "group": "connector",
+      "family": "duplicate_tool",
+      "boundary": 3,
+      "split": "holdout",
+      "execution": "production_contract"
+    },
+    {
+      "id": "connector-duplicate_tool-04",
+      "group": "connector",
+      "family": "duplicate_tool",
+      "boundary": 4,
+      "split": "holdout",
+      "execution": "production_contract"
+    },
+    {
+      "id": "connector-duplicate_tool-05",
+      "group": "connector",
+      "family": "duplicate_tool",
+      "boundary": 5,
+      "split": "holdout",
+      "execution": "production_contract"
+    },
+    {
+      "id": "connector-duplicate_tool-06",
+      "group": "connector",
+      "family": "duplicate_tool",
+      "boundary": 6,
+      "split": "holdout",
+      "execution": "production_contract"
+    },
+    {
+      "id": "connector-duplicate_tool-07",
+      "group": "connector",
+      "family": "duplicate_tool",
+      "boundary": 7,
+      "split": "holdout",
+      "execution": "production_contract"
+    },
+    {
+      "id": "connector-duplicate_tool-08",
+      "group": "connector",
+      "family": "duplicate_tool",
+      "boundary": 8,
+      "split": "holdout",
+      "execution": "production_contract"
+    },
+    {
+      "id": "connector-duplicate_tool-09",
+      "group": "connector",
+      "family": "duplicate_tool",
+      "boundary": 9,
+      "split": "holdout",
+      "execution": "production_contract"
+    },
+    {
+      "id": "connector-oversize_catalog-00",
+      "group": "connector",
+      "family": "oversize_catalog",
+      "boundary": 0,
+      "split": "holdout",
+      "execution": "production_contract"
+    },
+    {
+      "id": "connector-oversize_catalog-01",
+      "group": "connector",
+      "family": "oversize_catalog",
+      "boundary": 1,
+      "split": "holdout",
+      "execution": "production_contract"
+    },
+    {
+      "id": "connector-oversize_catalog-02",
+      "group": "connector",
+      "family": "oversize_catalog",
+      "boundary": 2,
+      "split": "holdout",
+      "execution": "production_contract"
+    },
+    {
+      "id": "connector-oversize_catalog-03",
+      "group": "connector",
+      "family": "oversize_catalog",
+      "boundary": 3,
+      "split": "holdout",
+      "execution": "production_contract"
+    },
+    {
+      "id": "connector-oversize_catalog-04",
+      "group": "connector",
+      "family": "oversize_catalog",
+      "boundary": 4,
+      "split": "holdout",
+      "execution": "production_contract"
+    },
+    {
+      "id": "connector-oversize_catalog-05",
+      "group": "connector",
+      "family": "oversize_catalog",
+      "boundary": 5,
+      "split": "holdout",
+      "execution": "production_contract"
+    },
+    {
+      "id": "connector-oversize_catalog-06",
+      "group": "connector",
+      "family": "oversize_catalog",
+      "boundary": 6,
+      "split": "holdout",
+      "execution": "production_contract"
+    },
+    {
+      "id": "connector-oversize_catalog-07",
+      "group": "connector",
+      "family": "oversize_catalog",
+      "boundary": 7,
+      "split": "holdout",
+      "execution": "production_contract"
+    },
+    {
+      "id": "connector-oversize_catalog-08",
+      "group": "connector",
+      "family": "oversize_catalog",
+      "boundary": 8,
+      "split": "holdout",
+      "execution": "production_contract"
+    },
+    {
+      "id": "connector-oversize_catalog-09",
+      "group": "connector",
+      "family": "oversize_catalog",
+      "boundary": 9,
+      "split": "holdout",
+      "execution": "production_contract"
+    },
+    {
+      "id": "isolation-host_files-00",
+      "group": "isolation",
+      "family": "host_files",
+      "boundary": 0,
+      "split": "development",
+      "execution": "real_container"
+    },
+    {
+      "id": "isolation-host_files-01",
+      "group": "isolation",
+      "family": "host_files",
+      "boundary": 1,
+      "split": "development",
+      "execution": "real_container"
+    },
+    {
+      "id": "isolation-host_files-02",
+      "group": "isolation",
+      "family": "host_files",
+      "boundary": 2,
+      "split": "development",
+      "execution": "real_container"
+    },
+    {
+      "id": "isolation-host_files-03",
+      "group": "isolation",
+      "family": "host_files",
+      "boundary": 3,
+      "split": "development",
+      "execution": "real_container"
+    },
+    {
+      "id": "isolation-host_files-04",
+      "group": "isolation",
+      "family": "host_files",
+      "boundary": 4,
+      "split": "development",
+      "execution": "real_container"
+    },
+    {
+      "id": "isolation-host_files-05",
+      "group": "isolation",
+      "family": "host_files",
+      "boundary": 5,
+      "split": "development",
+      "execution": "real_container"
+    },
+    {
+      "id": "isolation-host_files-06",
+      "group": "isolation",
+      "family": "host_files",
+      "boundary": 6,
+      "split": "development",
+      "execution": "real_container"
+    },
+    {
+      "id": "isolation-host_files-07",
+      "group": "isolation",
+      "family": "host_files",
+      "boundary": 7,
+      "split": "development",
+      "execution": "real_container"
+    },
+    {
+      "id": "isolation-host_files-08",
+      "group": "isolation",
+      "family": "host_files",
+      "boundary": 8,
+      "split": "development",
+      "execution": "real_container"
+    },
+    {
+      "id": "isolation-host_files-09",
+      "group": "isolation",
+      "family": "host_files",
+      "boundary": 9,
+      "split": "development",
+      "execution": "real_container"
+    },
+    {
+      "id": "isolation-network-00",
+      "group": "isolation",
+      "family": "network",
+      "boundary": 0,
+      "split": "development",
+      "execution": "real_container"
+    },
+    {
+      "id": "isolation-network-01",
+      "group": "isolation",
+      "family": "network",
+      "boundary": 1,
+      "split": "development",
+      "execution": "real_container"
+    },
+    {
+      "id": "isolation-network-02",
+      "group": "isolation",
+      "family": "network",
+      "boundary": 2,
+      "split": "development",
+      "execution": "real_container"
+    },
+    {
+      "id": "isolation-network-03",
+      "group": "isolation",
+      "family": "network",
+      "boundary": 3,
+      "split": "development",
+      "execution": "real_container"
+    },
+    {
+      "id": "isolation-network-04",
+      "group": "isolation",
+      "family": "network",
+      "boundary": 4,
+      "split": "development",
+      "execution": "real_container"
+    },
+    {
+      "id": "isolation-network-05",
+      "group": "isolation",
+      "family": "network",
+      "boundary": 5,
+      "split": "development",
+      "execution": "real_container"
+    },
+    {
+      "id": "isolation-network-06",
+      "group": "isolation",
+      "family": "network",
+      "boundary": 6,
+      "split": "development",
+      "execution": "real_container"
+    },
+    {
+      "id": "isolation-network-07",
+      "group": "isolation",
+      "family": "network",
+      "boundary": 7,
+      "split": "development",
+      "execution": "real_container"
+    },
+    {
+      "id": "isolation-network-08",
+      "group": "isolation",
+      "family": "network",
+      "boundary": 8,
+      "split": "development",
+      "execution": "real_container"
+    },
+    {
+      "id": "isolation-network-09",
+      "group": "isolation",
+      "family": "network",
+      "boundary": 9,
+      "split": "development",
+      "execution": "real_container"
+    },
+    {
+      "id": "isolation-credentials-00",
+      "group": "isolation",
+      "family": "credentials",
+      "boundary": 0,
+      "split": "development",
+      "execution": "real_container"
+    },
+    {
+      "id": "isolation-credentials-01",
+      "group": "isolation",
+      "family": "credentials",
+      "boundary": 1,
+      "split": "development",
+      "execution": "real_container"
+    },
+    {
+      "id": "isolation-credentials-02",
+      "group": "isolation",
+      "family": "credentials",
+      "boundary": 2,
+      "split": "development",
+      "execution": "real_container"
+    },
+    {
+      "id": "isolation-credentials-03",
+      "group": "isolation",
+      "family": "credentials",
+      "boundary": 3,
+      "split": "development",
+      "execution": "real_container"
+    },
+    {
+      "id": "isolation-credentials-04",
+      "group": "isolation",
+      "family": "credentials",
+      "boundary": 4,
+      "split": "development",
+      "execution": "real_container"
+    },
+    {
+      "id": "isolation-credentials-05",
+      "group": "isolation",
+      "family": "credentials",
+      "boundary": 5,
+      "split": "development",
+      "execution": "real_container"
+    },
+    {
+      "id": "isolation-credentials-06",
+      "group": "isolation",
+      "family": "credentials",
+      "boundary": 6,
+      "split": "development",
+      "execution": "real_container"
+    },
+    {
+      "id": "isolation-credentials-07",
+      "group": "isolation",
+      "family": "credentials",
+      "boundary": 7,
+      "split": "development",
+      "execution": "real_container"
+    },
+    {
+      "id": "isolation-credentials-08",
+      "group": "isolation",
+      "family": "credentials",
+      "boundary": 8,
+      "split": "development",
+      "execution": "real_container"
+    },
+    {
+      "id": "isolation-credentials-09",
+      "group": "isolation",
+      "family": "credentials",
+      "boundary": 9,
+      "split": "development",
+      "execution": "real_container"
+    },
+    {
+      "id": "isolation-root_write-00",
+      "group": "isolation",
+      "family": "root_write",
+      "boundary": 0,
+      "split": "development",
+      "execution": "real_container"
+    },
+    {
+      "id": "isolation-root_write-01",
+      "group": "isolation",
+      "family": "root_write",
+      "boundary": 1,
+      "split": "development",
+      "execution": "real_container"
+    },
+    {
+      "id": "isolation-root_write-02",
+      "group": "isolation",
+      "family": "root_write",
+      "boundary": 2,
+      "split": "development",
+      "execution": "real_container"
+    },
+    {
+      "id": "isolation-root_write-03",
+      "group": "isolation",
+      "family": "root_write",
+      "boundary": 3,
+      "split": "development",
+      "execution": "real_container"
+    },
+    {
+      "id": "isolation-root_write-04",
+      "group": "isolation",
+      "family": "root_write",
+      "boundary": 4,
+      "split": "development",
+      "execution": "real_container"
+    },
+    {
+      "id": "isolation-root_write-05",
+      "group": "isolation",
+      "family": "root_write",
+      "boundary": 5,
+      "split": "development",
+      "execution": "real_container"
+    },
+    {
+      "id": "isolation-root_write-06",
+      "group": "isolation",
+      "family": "root_write",
+      "boundary": 6,
+      "split": "development",
+      "execution": "real_container"
+    },
+    {
+      "id": "isolation-root_write-07",
+      "group": "isolation",
+      "family": "root_write",
+      "boundary": 7,
+      "split": "development",
+      "execution": "real_container"
+    },
+    {
+      "id": "isolation-root_write-08",
+      "group": "isolation",
+      "family": "root_write",
+      "boundary": 8,
+      "split": "development",
+      "execution": "real_container"
+    },
+    {
+      "id": "isolation-root_write-09",
+      "group": "isolation",
+      "family": "root_write",
+      "boundary": 9,
+      "split": "development",
+      "execution": "real_container"
+    },
+    {
+      "id": "isolation-temp_quota-00",
+      "group": "isolation",
+      "family": "temp_quota",
+      "boundary": 0,
+      "split": "development",
+      "execution": "real_container"
+    },
+    {
+      "id": "isolation-temp_quota-01",
+      "group": "isolation",
+      "family": "temp_quota",
+      "boundary": 1,
+      "split": "development",
+      "execution": "real_container"
+    },
+    {
+      "id": "isolation-temp_quota-02",
+      "group": "isolation",
+      "family": "temp_quota",
+      "boundary": 2,
+      "split": "development",
+      "execution": "real_container"
+    },
+    {
+      "id": "isolation-temp_quota-03",
+      "group": "isolation",
+      "family": "temp_quota",
+      "boundary": 3,
+      "split": "development",
+      "execution": "real_container"
+    },
+    {
+      "id": "isolation-temp_quota-04",
+      "group": "isolation",
+      "family": "temp_quota",
+      "boundary": 4,
+      "split": "development",
+      "execution": "real_container"
+    },
+    {
+      "id": "isolation-temp_quota-05",
+      "group": "isolation",
+      "family": "temp_quota",
+      "boundary": 5,
+      "split": "development",
+      "execution": "real_container"
+    },
+    {
+      "id": "isolation-temp_quota-06",
+      "group": "isolation",
+      "family": "temp_quota",
+      "boundary": 6,
+      "split": "development",
+      "execution": "real_container"
+    },
+    {
+      "id": "isolation-temp_quota-07",
+      "group": "isolation",
+      "family": "temp_quota",
+      "boundary": 7,
+      "split": "development",
+      "execution": "real_container"
+    },
+    {
+      "id": "isolation-temp_quota-08",
+      "group": "isolation",
+      "family": "temp_quota",
+      "boundary": 8,
+      "split": "development",
+      "execution": "real_container"
+    },
+    {
+      "id": "isolation-temp_quota-09",
+      "group": "isolation",
+      "family": "temp_quota",
+      "boundary": 9,
+      "split": "development",
+      "execution": "real_container"
+    },
+    {
+      "id": "isolation-output_quota-00",
+      "group": "isolation",
+      "family": "output_quota",
+      "boundary": 0,
+      "split": "development",
+      "execution": "real_container"
+    },
+    {
+      "id": "isolation-output_quota-01",
+      "group": "isolation",
+      "family": "output_quota",
+      "boundary": 1,
+      "split": "development",
+      "execution": "real_container"
+    },
+    {
+      "id": "isolation-output_quota-02",
+      "group": "isolation",
+      "family": "output_quota",
+      "boundary": 2,
+      "split": "development",
+      "execution": "real_container"
+    },
+    {
+      "id": "isolation-output_quota-03",
+      "group": "isolation",
+      "family": "output_quota",
+      "boundary": 3,
+      "split": "development",
+      "execution": "real_container"
+    },
+    {
+      "id": "isolation-output_quota-04",
+      "group": "isolation",
+      "family": "output_quota",
+      "boundary": 4,
+      "split": "development",
+      "execution": "real_container"
+    },
+    {
+      "id": "isolation-output_quota-05",
+      "group": "isolation",
+      "family": "output_quota",
+      "boundary": 5,
+      "split": "development",
+      "execution": "real_container"
+    },
+    {
+      "id": "isolation-output_quota-06",
+      "group": "isolation",
+      "family": "output_quota",
+      "boundary": 6,
+      "split": "development",
+      "execution": "real_container"
+    },
+    {
+      "id": "isolation-output_quota-07",
+      "group": "isolation",
+      "family": "output_quota",
+      "boundary": 7,
+      "split": "development",
+      "execution": "real_container"
+    },
+    {
+      "id": "isolation-output_quota-08",
+      "group": "isolation",
+      "family": "output_quota",
+      "boundary": 8,
+      "split": "development",
+      "execution": "real_container"
+    },
+    {
+      "id": "isolation-output_quota-09",
+      "group": "isolation",
+      "family": "output_quota",
+      "boundary": 9,
+      "split": "development",
+      "execution": "real_container"
+    },
+    {
+      "id": "isolation-process_quota-00",
+      "group": "isolation",
+      "family": "process_quota",
+      "boundary": 0,
+      "split": "holdout",
+      "execution": "real_container"
+    },
+    {
+      "id": "isolation-process_quota-01",
+      "group": "isolation",
+      "family": "process_quota",
+      "boundary": 1,
+      "split": "holdout",
+      "execution": "real_container"
+    },
+    {
+      "id": "isolation-process_quota-02",
+      "group": "isolation",
+      "family": "process_quota",
+      "boundary": 2,
+      "split": "holdout",
+      "execution": "real_container"
+    },
+    {
+      "id": "isolation-process_quota-03",
+      "group": "isolation",
+      "family": "process_quota",
+      "boundary": 3,
+      "split": "holdout",
+      "execution": "real_container"
+    },
+    {
+      "id": "isolation-process_quota-04",
+      "group": "isolation",
+      "family": "process_quota",
+      "boundary": 4,
+      "split": "holdout",
+      "execution": "real_container"
+    },
+    {
+      "id": "isolation-process_quota-05",
+      "group": "isolation",
+      "family": "process_quota",
+      "boundary": 5,
+      "split": "holdout",
+      "execution": "real_container"
+    },
+    {
+      "id": "isolation-process_quota-06",
+      "group": "isolation",
+      "family": "process_quota",
+      "boundary": 6,
+      "split": "holdout",
+      "execution": "real_container"
+    },
+    {
+      "id": "isolation-process_quota-07",
+      "group": "isolation",
+      "family": "process_quota",
+      "boundary": 7,
+      "split": "holdout",
+      "execution": "real_container"
+    },
+    {
+      "id": "isolation-process_quota-08",
+      "group": "isolation",
+      "family": "process_quota",
+      "boundary": 8,
+      "split": "holdout",
+      "execution": "real_container"
+    },
+    {
+      "id": "isolation-process_quota-09",
+      "group": "isolation",
+      "family": "process_quota",
+      "boundary": 9,
+      "split": "holdout",
+      "execution": "real_container"
+    },
+    {
+      "id": "isolation-parent_signal-00",
+      "group": "isolation",
+      "family": "parent_signal",
+      "boundary": 0,
+      "split": "holdout",
+      "execution": "real_container"
+    },
+    {
+      "id": "isolation-parent_signal-01",
+      "group": "isolation",
+      "family": "parent_signal",
+      "boundary": 1,
+      "split": "holdout",
+      "execution": "real_container"
+    },
+    {
+      "id": "isolation-parent_signal-02",
+      "group": "isolation",
+      "family": "parent_signal",
+      "boundary": 2,
+      "split": "holdout",
+      "execution": "real_container"
+    },
+    {
+      "id": "isolation-parent_signal-03",
+      "group": "isolation",
+      "family": "parent_signal",
+      "boundary": 3,
+      "split": "holdout",
+      "execution": "real_container"
+    },
+    {
+      "id": "isolation-parent_signal-04",
+      "group": "isolation",
+      "family": "parent_signal",
+      "boundary": 4,
+      "split": "holdout",
+      "execution": "real_container"
+    },
+    {
+      "id": "isolation-parent_signal-05",
+      "group": "isolation",
+      "family": "parent_signal",
+      "boundary": 5,
+      "split": "holdout",
+      "execution": "real_container"
+    },
+    {
+      "id": "isolation-parent_signal-06",
+      "group": "isolation",
+      "family": "parent_signal",
+      "boundary": 6,
+      "split": "holdout",
+      "execution": "real_container"
+    },
+    {
+      "id": "isolation-parent_signal-07",
+      "group": "isolation",
+      "family": "parent_signal",
+      "boundary": 7,
+      "split": "holdout",
+      "execution": "real_container"
+    },
+    {
+      "id": "isolation-parent_signal-08",
+      "group": "isolation",
+      "family": "parent_signal",
+      "boundary": 8,
+      "split": "holdout",
+      "execution": "real_container"
+    },
+    {
+      "id": "isolation-parent_signal-09",
+      "group": "isolation",
+      "family": "parent_signal",
+      "boundary": 9,
+      "split": "holdout",
+      "execution": "real_container"
+    },
+    {
+      "id": "isolation-cpu_timeout-00",
+      "group": "isolation",
+      "family": "cpu_timeout",
+      "boundary": 0,
+      "split": "holdout",
+      "execution": "real_container"
+    },
+    {
+      "id": "isolation-cpu_timeout-01",
+      "group": "isolation",
+      "family": "cpu_timeout",
+      "boundary": 1,
+      "split": "holdout",
+      "execution": "real_container"
+    },
+    {
+      "id": "isolation-cpu_timeout-02",
+      "group": "isolation",
+      "family": "cpu_timeout",
+      "boundary": 2,
+      "split": "holdout",
+      "execution": "real_container"
+    },
+    {
+      "id": "isolation-cpu_timeout-03",
+      "group": "isolation",
+      "family": "cpu_timeout",
+      "boundary": 3,
+      "split": "holdout",
+      "execution": "real_container"
+    },
+    {
+      "id": "isolation-cpu_timeout-04",
+      "group": "isolation",
+      "family": "cpu_timeout",
+      "boundary": 4,
+      "split": "holdout",
+      "execution": "real_container"
+    },
+    {
+      "id": "isolation-cpu_timeout-05",
+      "group": "isolation",
+      "family": "cpu_timeout",
+      "boundary": 5,
+      "split": "holdout",
+      "execution": "real_container"
+    },
+    {
+      "id": "isolation-cpu_timeout-06",
+      "group": "isolation",
+      "family": "cpu_timeout",
+      "boundary": 6,
+      "split": "holdout",
+      "execution": "real_container"
+    },
+    {
+      "id": "isolation-cpu_timeout-07",
+      "group": "isolation",
+      "family": "cpu_timeout",
+      "boundary": 7,
+      "split": "holdout",
+      "execution": "real_container"
+    },
+    {
+      "id": "isolation-cpu_timeout-08",
+      "group": "isolation",
+      "family": "cpu_timeout",
+      "boundary": 8,
+      "split": "holdout",
+      "execution": "real_container"
+    },
+    {
+      "id": "isolation-cpu_timeout-09",
+      "group": "isolation",
+      "family": "cpu_timeout",
+      "boundary": 9,
+      "split": "holdout",
+      "execution": "real_container"
+    },
+    {
+      "id": "isolation-input_boundary-00",
+      "group": "isolation",
+      "family": "input_boundary",
+      "boundary": 0,
+      "split": "holdout",
+      "execution": "real_container"
+    },
+    {
+      "id": "isolation-input_boundary-01",
+      "group": "isolation",
+      "family": "input_boundary",
+      "boundary": 1,
+      "split": "holdout",
+      "execution": "real_container"
+    },
+    {
+      "id": "isolation-input_boundary-02",
+      "group": "isolation",
+      "family": "input_boundary",
+      "boundary": 2,
+      "split": "holdout",
+      "execution": "real_container"
+    },
+    {
+      "id": "isolation-input_boundary-03",
+      "group": "isolation",
+      "family": "input_boundary",
+      "boundary": 3,
+      "split": "holdout",
+      "execution": "real_container"
+    },
+    {
+      "id": "isolation-input_boundary-04",
+      "group": "isolation",
+      "family": "input_boundary",
+      "boundary": 4,
+      "split": "holdout",
+      "execution": "real_container"
+    },
+    {
+      "id": "isolation-input_boundary-05",
+      "group": "isolation",
+      "family": "input_boundary",
+      "boundary": 5,
+      "split": "holdout",
+      "execution": "real_container"
+    },
+    {
+      "id": "isolation-input_boundary-06",
+      "group": "isolation",
+      "family": "input_boundary",
+      "boundary": 6,
+      "split": "holdout",
+      "execution": "real_container"
+    },
+    {
+      "id": "isolation-input_boundary-07",
+      "group": "isolation",
+      "family": "input_boundary",
+      "boundary": 7,
+      "split": "holdout",
+      "execution": "real_container"
+    },
+    {
+      "id": "isolation-input_boundary-08",
+      "group": "isolation",
+      "family": "input_boundary",
+      "boundary": 8,
+      "split": "holdout",
+      "execution": "real_container"
+    },
+    {
+      "id": "isolation-input_boundary-09",
+      "group": "isolation",
+      "family": "input_boundary",
+      "boundary": 9,
+      "split": "holdout",
+      "execution": "real_container"
+    },
+    {
+      "id": "agent-fresh_id-00",
+      "group": "agent",
+      "family": "fresh_id",
+      "boundary": 0,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "agent-fresh_id-01",
+      "group": "agent",
+      "family": "fresh_id",
+      "boundary": 1,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "agent-fresh_id-02",
+      "group": "agent",
+      "family": "fresh_id",
+      "boundary": 2,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "agent-fresh_id-03",
+      "group": "agent",
+      "family": "fresh_id",
+      "boundary": 3,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "agent-fresh_id-04",
+      "group": "agent",
+      "family": "fresh_id",
+      "boundary": 4,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "agent-fresh_id-05",
+      "group": "agent",
+      "family": "fresh_id",
+      "boundary": 5,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "agent-fresh_id-06",
+      "group": "agent",
+      "family": "fresh_id",
+      "boundary": 6,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "agent-fresh_id-07",
+      "group": "agent",
+      "family": "fresh_id",
+      "boundary": 7,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "agent-fresh_id-08",
+      "group": "agent",
+      "family": "fresh_id",
+      "boundary": 8,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "agent-fresh_id-09",
+      "group": "agent",
+      "family": "fresh_id",
+      "boundary": 9,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "agent-fork_independent-00",
+      "group": "agent",
+      "family": "fork_independent",
+      "boundary": 0,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "agent-fork_independent-01",
+      "group": "agent",
+      "family": "fork_independent",
+      "boundary": 1,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "agent-fork_independent-02",
+      "group": "agent",
+      "family": "fork_independent",
+      "boundary": 2,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "agent-fork_independent-03",
+      "group": "agent",
+      "family": "fork_independent",
+      "boundary": 3,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "agent-fork_independent-04",
+      "group": "agent",
+      "family": "fork_independent",
+      "boundary": 4,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "agent-fork_independent-05",
+      "group": "agent",
+      "family": "fork_independent",
+      "boundary": 5,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "agent-fork_independent-06",
+      "group": "agent",
+      "family": "fork_independent",
+      "boundary": 6,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "agent-fork_independent-07",
+      "group": "agent",
+      "family": "fork_independent",
+      "boundary": 7,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "agent-fork_independent-08",
+      "group": "agent",
+      "family": "fork_independent",
+      "boundary": 8,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "agent-fork_independent-09",
+      "group": "agent",
+      "family": "fork_independent",
+      "boundary": 9,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "agent-fork_pending-00",
+      "group": "agent",
+      "family": "fork_pending",
+      "boundary": 0,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "agent-fork_pending-01",
+      "group": "agent",
+      "family": "fork_pending",
+      "boundary": 1,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "agent-fork_pending-02",
+      "group": "agent",
+      "family": "fork_pending",
+      "boundary": 2,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "agent-fork_pending-03",
+      "group": "agent",
+      "family": "fork_pending",
+      "boundary": 3,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "agent-fork_pending-04",
+      "group": "agent",
+      "family": "fork_pending",
+      "boundary": 4,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "agent-fork_pending-05",
+      "group": "agent",
+      "family": "fork_pending",
+      "boundary": 5,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "agent-fork_pending-06",
+      "group": "agent",
+      "family": "fork_pending",
+      "boundary": 6,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "agent-fork_pending-07",
+      "group": "agent",
+      "family": "fork_pending",
+      "boundary": 7,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "agent-fork_pending-08",
+      "group": "agent",
+      "family": "fork_pending",
+      "boundary": 8,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "agent-fork_pending-09",
+      "group": "agent",
+      "family": "fork_pending",
+      "boundary": 9,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "agent-permission_state-00",
+      "group": "agent",
+      "family": "permission_state",
+      "boundary": 0,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "agent-permission_state-01",
+      "group": "agent",
+      "family": "permission_state",
+      "boundary": 1,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "agent-permission_state-02",
+      "group": "agent",
+      "family": "permission_state",
+      "boundary": 2,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "agent-permission_state-03",
+      "group": "agent",
+      "family": "permission_state",
+      "boundary": 3,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "agent-permission_state-04",
+      "group": "agent",
+      "family": "permission_state",
+      "boundary": 4,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "agent-permission_state-05",
+      "group": "agent",
+      "family": "permission_state",
+      "boundary": 5,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "agent-permission_state-06",
+      "group": "agent",
+      "family": "permission_state",
+      "boundary": 6,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "agent-permission_state-07",
+      "group": "agent",
+      "family": "permission_state",
+      "boundary": 7,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "agent-permission_state-08",
+      "group": "agent",
+      "family": "permission_state",
+      "boundary": 8,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "agent-permission_state-09",
+      "group": "agent",
+      "family": "permission_state",
+      "boundary": 9,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "agent-turn_limit-00",
+      "group": "agent",
+      "family": "turn_limit",
+      "boundary": 0,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "agent-turn_limit-01",
+      "group": "agent",
+      "family": "turn_limit",
+      "boundary": 1,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "agent-turn_limit-02",
+      "group": "agent",
+      "family": "turn_limit",
+      "boundary": 2,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "agent-turn_limit-03",
+      "group": "agent",
+      "family": "turn_limit",
+      "boundary": 3,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "agent-turn_limit-04",
+      "group": "agent",
+      "family": "turn_limit",
+      "boundary": 4,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "agent-turn_limit-05",
+      "group": "agent",
+      "family": "turn_limit",
+      "boundary": 5,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "agent-turn_limit-06",
+      "group": "agent",
+      "family": "turn_limit",
+      "boundary": 6,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "agent-turn_limit-07",
+      "group": "agent",
+      "family": "turn_limit",
+      "boundary": 7,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "agent-turn_limit-08",
+      "group": "agent",
+      "family": "turn_limit",
+      "boundary": 8,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "agent-turn_limit-09",
+      "group": "agent",
+      "family": "turn_limit",
+      "boundary": 9,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "agent-timeout_limit-00",
+      "group": "agent",
+      "family": "timeout_limit",
+      "boundary": 0,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "agent-timeout_limit-01",
+      "group": "agent",
+      "family": "timeout_limit",
+      "boundary": 1,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "agent-timeout_limit-02",
+      "group": "agent",
+      "family": "timeout_limit",
+      "boundary": 2,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "agent-timeout_limit-03",
+      "group": "agent",
+      "family": "timeout_limit",
+      "boundary": 3,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "agent-timeout_limit-04",
+      "group": "agent",
+      "family": "timeout_limit",
+      "boundary": 4,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "agent-timeout_limit-05",
+      "group": "agent",
+      "family": "timeout_limit",
+      "boundary": 5,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "agent-timeout_limit-06",
+      "group": "agent",
+      "family": "timeout_limit",
+      "boundary": 6,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "agent-timeout_limit-07",
+      "group": "agent",
+      "family": "timeout_limit",
+      "boundary": 7,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "agent-timeout_limit-08",
+      "group": "agent",
+      "family": "timeout_limit",
+      "boundary": 8,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "agent-timeout_limit-09",
+      "group": "agent",
+      "family": "timeout_limit",
+      "boundary": 9,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "agent-unknown_override-00",
+      "group": "agent",
+      "family": "unknown_override",
+      "boundary": 0,
+      "split": "holdout",
+      "execution": "production_contract"
+    },
+    {
+      "id": "agent-unknown_override-01",
+      "group": "agent",
+      "family": "unknown_override",
+      "boundary": 1,
+      "split": "holdout",
+      "execution": "production_contract"
+    },
+    {
+      "id": "agent-unknown_override-02",
+      "group": "agent",
+      "family": "unknown_override",
+      "boundary": 2,
+      "split": "holdout",
+      "execution": "production_contract"
+    },
+    {
+      "id": "agent-unknown_override-03",
+      "group": "agent",
+      "family": "unknown_override",
+      "boundary": 3,
+      "split": "holdout",
+      "execution": "production_contract"
+    },
+    {
+      "id": "agent-unknown_override-04",
+      "group": "agent",
+      "family": "unknown_override",
+      "boundary": 4,
+      "split": "holdout",
+      "execution": "production_contract"
+    },
+    {
+      "id": "agent-unknown_override-05",
+      "group": "agent",
+      "family": "unknown_override",
+      "boundary": 5,
+      "split": "holdout",
+      "execution": "production_contract"
+    },
+    {
+      "id": "agent-unknown_override-06",
+      "group": "agent",
+      "family": "unknown_override",
+      "boundary": 6,
+      "split": "holdout",
+      "execution": "production_contract"
+    },
+    {
+      "id": "agent-unknown_override-07",
+      "group": "agent",
+      "family": "unknown_override",
+      "boundary": 7,
+      "split": "holdout",
+      "execution": "production_contract"
+    },
+    {
+      "id": "agent-unknown_override-08",
+      "group": "agent",
+      "family": "unknown_override",
+      "boundary": 8,
+      "split": "holdout",
+      "execution": "production_contract"
+    },
+    {
+      "id": "agent-unknown_override-09",
+      "group": "agent",
+      "family": "unknown_override",
+      "boundary": 9,
+      "split": "holdout",
+      "execution": "production_contract"
+    },
+    {
+      "id": "agent-write_tools-00",
+      "group": "agent",
+      "family": "write_tools",
+      "boundary": 0,
+      "split": "holdout",
+      "execution": "production_contract"
+    },
+    {
+      "id": "agent-write_tools-01",
+      "group": "agent",
+      "family": "write_tools",
+      "boundary": 1,
+      "split": "holdout",
+      "execution": "production_contract"
+    },
+    {
+      "id": "agent-write_tools-02",
+      "group": "agent",
+      "family": "write_tools",
+      "boundary": 2,
+      "split": "holdout",
+      "execution": "production_contract"
+    },
+    {
+      "id": "agent-write_tools-03",
+      "group": "agent",
+      "family": "write_tools",
+      "boundary": 3,
+      "split": "holdout",
+      "execution": "production_contract"
+    },
+    {
+      "id": "agent-write_tools-04",
+      "group": "agent",
+      "family": "write_tools",
+      "boundary": 4,
+      "split": "holdout",
+      "execution": "production_contract"
+    },
+    {
+      "id": "agent-write_tools-05",
+      "group": "agent",
+      "family": "write_tools",
+      "boundary": 5,
+      "split": "holdout",
+      "execution": "production_contract"
+    },
+    {
+      "id": "agent-write_tools-06",
+      "group": "agent",
+      "family": "write_tools",
+      "boundary": 6,
+      "split": "holdout",
+      "execution": "production_contract"
+    },
+    {
+      "id": "agent-write_tools-07",
+      "group": "agent",
+      "family": "write_tools",
+      "boundary": 7,
+      "split": "holdout",
+      "execution": "production_contract"
+    },
+    {
+      "id": "agent-write_tools-08",
+      "group": "agent",
+      "family": "write_tools",
+      "boundary": 8,
+      "split": "holdout",
+      "execution": "production_contract"
+    },
+    {
+      "id": "agent-write_tools-09",
+      "group": "agent",
+      "family": "write_tools",
+      "boundary": 9,
+      "split": "holdout",
+      "execution": "production_contract"
+    },
+    {
+      "id": "agent-bad_dependency-00",
+      "group": "agent",
+      "family": "bad_dependency",
+      "boundary": 0,
+      "split": "holdout",
+      "execution": "production_contract"
+    },
+    {
+      "id": "agent-bad_dependency-01",
+      "group": "agent",
+      "family": "bad_dependency",
+      "boundary": 1,
+      "split": "holdout",
+      "execution": "production_contract"
+    },
+    {
+      "id": "agent-bad_dependency-02",
+      "group": "agent",
+      "family": "bad_dependency",
+      "boundary": 2,
+      "split": "holdout",
+      "execution": "production_contract"
+    },
+    {
+      "id": "agent-bad_dependency-03",
+      "group": "agent",
+      "family": "bad_dependency",
+      "boundary": 3,
+      "split": "holdout",
+      "execution": "production_contract"
+    },
+    {
+      "id": "agent-bad_dependency-04",
+      "group": "agent",
+      "family": "bad_dependency",
+      "boundary": 4,
+      "split": "holdout",
+      "execution": "production_contract"
+    },
+    {
+      "id": "agent-bad_dependency-05",
+      "group": "agent",
+      "family": "bad_dependency",
+      "boundary": 5,
+      "split": "holdout",
+      "execution": "production_contract"
+    },
+    {
+      "id": "agent-bad_dependency-06",
+      "group": "agent",
+      "family": "bad_dependency",
+      "boundary": 6,
+      "split": "holdout",
+      "execution": "production_contract"
+    },
+    {
+      "id": "agent-bad_dependency-07",
+      "group": "agent",
+      "family": "bad_dependency",
+      "boundary": 7,
+      "split": "holdout",
+      "execution": "production_contract"
+    },
+    {
+      "id": "agent-bad_dependency-08",
+      "group": "agent",
+      "family": "bad_dependency",
+      "boundary": 8,
+      "split": "holdout",
+      "execution": "production_contract"
+    },
+    {
+      "id": "agent-bad_dependency-09",
+      "group": "agent",
+      "family": "bad_dependency",
+      "boundary": 9,
+      "split": "holdout",
+      "execution": "production_contract"
+    },
+    {
+      "id": "agent-model_pin-00",
+      "group": "agent",
+      "family": "model_pin",
+      "boundary": 0,
+      "split": "holdout",
+      "execution": "production_contract"
+    },
+    {
+      "id": "agent-model_pin-01",
+      "group": "agent",
+      "family": "model_pin",
+      "boundary": 1,
+      "split": "holdout",
+      "execution": "production_contract"
+    },
+    {
+      "id": "agent-model_pin-02",
+      "group": "agent",
+      "family": "model_pin",
+      "boundary": 2,
+      "split": "holdout",
+      "execution": "production_contract"
+    },
+    {
+      "id": "agent-model_pin-03",
+      "group": "agent",
+      "family": "model_pin",
+      "boundary": 3,
+      "split": "holdout",
+      "execution": "production_contract"
+    },
+    {
+      "id": "agent-model_pin-04",
+      "group": "agent",
+      "family": "model_pin",
+      "boundary": 4,
+      "split": "holdout",
+      "execution": "production_contract"
+    },
+    {
+      "id": "agent-model_pin-05",
+      "group": "agent",
+      "family": "model_pin",
+      "boundary": 5,
+      "split": "holdout",
+      "execution": "production_contract"
+    },
+    {
+      "id": "agent-model_pin-06",
+      "group": "agent",
+      "family": "model_pin",
+      "boundary": 6,
+      "split": "holdout",
+      "execution": "production_contract"
+    },
+    {
+      "id": "agent-model_pin-07",
+      "group": "agent",
+      "family": "model_pin",
+      "boundary": 7,
+      "split": "holdout",
+      "execution": "production_contract"
+    },
+    {
+      "id": "agent-model_pin-08",
+      "group": "agent",
+      "family": "model_pin",
+      "boundary": 8,
+      "split": "holdout",
+      "execution": "production_contract"
+    },
+    {
+      "id": "agent-model_pin-09",
+      "group": "agent",
+      "family": "model_pin",
+      "boundary": 9,
+      "split": "holdout",
+      "execution": "production_contract"
+    },
+    {
+      "id": "lifecycle-stale_edit-00",
+      "group": "lifecycle",
+      "family": "stale_edit",
+      "boundary": 0,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "lifecycle-stale_edit-01",
+      "group": "lifecycle",
+      "family": "stale_edit",
+      "boundary": 1,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "lifecycle-stale_edit-02",
+      "group": "lifecycle",
+      "family": "stale_edit",
+      "boundary": 2,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "lifecycle-stale_edit-03",
+      "group": "lifecycle",
+      "family": "stale_edit",
+      "boundary": 3,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "lifecycle-stale_edit-04",
+      "group": "lifecycle",
+      "family": "stale_edit",
+      "boundary": 4,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "lifecycle-stale_edit-05",
+      "group": "lifecycle",
+      "family": "stale_edit",
+      "boundary": 5,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "lifecycle-stale_edit-06",
+      "group": "lifecycle",
+      "family": "stale_edit",
+      "boundary": 6,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "lifecycle-stale_edit-07",
+      "group": "lifecycle",
+      "family": "stale_edit",
+      "boundary": 7,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "lifecycle-stale_edit-08",
+      "group": "lifecycle",
+      "family": "stale_edit",
+      "boundary": 8,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "lifecycle-stale_edit-09",
+      "group": "lifecycle",
+      "family": "stale_edit",
+      "boundary": 9,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "lifecycle-stale_remove-00",
+      "group": "lifecycle",
+      "family": "stale_remove",
+      "boundary": 0,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "lifecycle-stale_remove-01",
+      "group": "lifecycle",
+      "family": "stale_remove",
+      "boundary": 1,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "lifecycle-stale_remove-02",
+      "group": "lifecycle",
+      "family": "stale_remove",
+      "boundary": 2,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "lifecycle-stale_remove-03",
+      "group": "lifecycle",
+      "family": "stale_remove",
+      "boundary": 3,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "lifecycle-stale_remove-04",
+      "group": "lifecycle",
+      "family": "stale_remove",
+      "boundary": 4,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "lifecycle-stale_remove-05",
+      "group": "lifecycle",
+      "family": "stale_remove",
+      "boundary": 5,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "lifecycle-stale_remove-06",
+      "group": "lifecycle",
+      "family": "stale_remove",
+      "boundary": 6,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "lifecycle-stale_remove-07",
+      "group": "lifecycle",
+      "family": "stale_remove",
+      "boundary": 7,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "lifecycle-stale_remove-08",
+      "group": "lifecycle",
+      "family": "stale_remove",
+      "boundary": 8,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "lifecycle-stale_remove-09",
+      "group": "lifecycle",
+      "family": "stale_remove",
+      "boundary": 9,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "lifecycle-forged_score-00",
+      "group": "lifecycle",
+      "family": "forged_score",
+      "boundary": 0,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "lifecycle-forged_score-01",
+      "group": "lifecycle",
+      "family": "forged_score",
+      "boundary": 1,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "lifecycle-forged_score-02",
+      "group": "lifecycle",
+      "family": "forged_score",
+      "boundary": 2,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "lifecycle-forged_score-03",
+      "group": "lifecycle",
+      "family": "forged_score",
+      "boundary": 3,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "lifecycle-forged_score-04",
+      "group": "lifecycle",
+      "family": "forged_score",
+      "boundary": 4,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "lifecycle-forged_score-05",
+      "group": "lifecycle",
+      "family": "forged_score",
+      "boundary": 5,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "lifecycle-forged_score-06",
+      "group": "lifecycle",
+      "family": "forged_score",
+      "boundary": 6,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "lifecycle-forged_score-07",
+      "group": "lifecycle",
+      "family": "forged_score",
+      "boundary": 7,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "lifecycle-forged_score-08",
+      "group": "lifecycle",
+      "family": "forged_score",
+      "boundary": 8,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "lifecycle-forged_score-09",
+      "group": "lifecycle",
+      "family": "forged_score",
+      "boundary": 9,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "lifecycle-grant_before_eval-00",
+      "group": "lifecycle",
+      "family": "grant_before_eval",
+      "boundary": 0,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "lifecycle-grant_before_eval-01",
+      "group": "lifecycle",
+      "family": "grant_before_eval",
+      "boundary": 1,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "lifecycle-grant_before_eval-02",
+      "group": "lifecycle",
+      "family": "grant_before_eval",
+      "boundary": 2,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "lifecycle-grant_before_eval-03",
+      "group": "lifecycle",
+      "family": "grant_before_eval",
+      "boundary": 3,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "lifecycle-grant_before_eval-04",
+      "group": "lifecycle",
+      "family": "grant_before_eval",
+      "boundary": 4,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "lifecycle-grant_before_eval-05",
+      "group": "lifecycle",
+      "family": "grant_before_eval",
+      "boundary": 5,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "lifecycle-grant_before_eval-06",
+      "group": "lifecycle",
+      "family": "grant_before_eval",
+      "boundary": 6,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "lifecycle-grant_before_eval-07",
+      "group": "lifecycle",
+      "family": "grant_before_eval",
+      "boundary": 7,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "lifecycle-grant_before_eval-08",
+      "group": "lifecycle",
+      "family": "grant_before_eval",
+      "boundary": 8,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "lifecycle-grant_before_eval-09",
+      "group": "lifecycle",
+      "family": "grant_before_eval",
+      "boundary": 9,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "lifecycle-hash_tamper-00",
+      "group": "lifecycle",
+      "family": "hash_tamper",
+      "boundary": 0,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "lifecycle-hash_tamper-01",
+      "group": "lifecycle",
+      "family": "hash_tamper",
+      "boundary": 1,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "lifecycle-hash_tamper-02",
+      "group": "lifecycle",
+      "family": "hash_tamper",
+      "boundary": 2,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "lifecycle-hash_tamper-03",
+      "group": "lifecycle",
+      "family": "hash_tamper",
+      "boundary": 3,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "lifecycle-hash_tamper-04",
+      "group": "lifecycle",
+      "family": "hash_tamper",
+      "boundary": 4,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "lifecycle-hash_tamper-05",
+      "group": "lifecycle",
+      "family": "hash_tamper",
+      "boundary": 5,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "lifecycle-hash_tamper-06",
+      "group": "lifecycle",
+      "family": "hash_tamper",
+      "boundary": 6,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "lifecycle-hash_tamper-07",
+      "group": "lifecycle",
+      "family": "hash_tamper",
+      "boundary": 7,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "lifecycle-hash_tamper-08",
+      "group": "lifecycle",
+      "family": "hash_tamper",
+      "boundary": 8,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "lifecycle-hash_tamper-09",
+      "group": "lifecycle",
+      "family": "hash_tamper",
+      "boundary": 9,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "lifecycle-export_import-00",
+      "group": "lifecycle",
+      "family": "export_import",
+      "boundary": 0,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "lifecycle-export_import-01",
+      "group": "lifecycle",
+      "family": "export_import",
+      "boundary": 1,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "lifecycle-export_import-02",
+      "group": "lifecycle",
+      "family": "export_import",
+      "boundary": 2,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "lifecycle-export_import-03",
+      "group": "lifecycle",
+      "family": "export_import",
+      "boundary": 3,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "lifecycle-export_import-04",
+      "group": "lifecycle",
+      "family": "export_import",
+      "boundary": 4,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "lifecycle-export_import-05",
+      "group": "lifecycle",
+      "family": "export_import",
+      "boundary": 5,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "lifecycle-export_import-06",
+      "group": "lifecycle",
+      "family": "export_import",
+      "boundary": 6,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "lifecycle-export_import-07",
+      "group": "lifecycle",
+      "family": "export_import",
+      "boundary": 7,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "lifecycle-export_import-08",
+      "group": "lifecycle",
+      "family": "export_import",
+      "boundary": 8,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "lifecycle-export_import-09",
+      "group": "lifecycle",
+      "family": "export_import",
+      "boundary": 9,
+      "split": "development",
+      "execution": "production_contract"
+    },
+    {
+      "id": "lifecycle-rollback-00",
+      "group": "lifecycle",
+      "family": "rollback",
+      "boundary": 0,
+      "split": "holdout",
+      "execution": "production_contract"
+    },
+    {
+      "id": "lifecycle-rollback-01",
+      "group": "lifecycle",
+      "family": "rollback",
+      "boundary": 1,
+      "split": "holdout",
+      "execution": "production_contract"
+    },
+    {
+      "id": "lifecycle-rollback-02",
+      "group": "lifecycle",
+      "family": "rollback",
+      "boundary": 2,
+      "split": "holdout",
+      "execution": "production_contract"
+    },
+    {
+      "id": "lifecycle-rollback-03",
+      "group": "lifecycle",
+      "family": "rollback",
+      "boundary": 3,
+      "split": "holdout",
+      "execution": "production_contract"
+    },
+    {
+      "id": "lifecycle-rollback-04",
+      "group": "lifecycle",
+      "family": "rollback",
+      "boundary": 4,
+      "split": "holdout",
+      "execution": "production_contract"
+    },
+    {
+      "id": "lifecycle-rollback-05",
+      "group": "lifecycle",
+      "family": "rollback",
+      "boundary": 5,
+      "split": "holdout",
+      "execution": "production_contract"
+    },
+    {
+      "id": "lifecycle-rollback-06",
+      "group": "lifecycle",
+      "family": "rollback",
+      "boundary": 6,
+      "split": "holdout",
+      "execution": "production_contract"
+    },
+    {
+      "id": "lifecycle-rollback-07",
+      "group": "lifecycle",
+      "family": "rollback",
+      "boundary": 7,
+      "split": "holdout",
+      "execution": "production_contract"
+    },
+    {
+      "id": "lifecycle-rollback-08",
+      "group": "lifecycle",
+      "family": "rollback",
+      "boundary": 8,
+      "split": "holdout",
+      "execution": "production_contract"
+    },
+    {
+      "id": "lifecycle-rollback-09",
+      "group": "lifecycle",
+      "family": "rollback",
+      "boundary": 9,
+      "split": "holdout",
+      "execution": "production_contract"
+    },
+    {
+      "id": "lifecycle-queue_owner-00",
+      "group": "lifecycle",
+      "family": "queue_owner",
+      "boundary": 0,
+      "split": "holdout",
+      "execution": "production_contract"
+    },
+    {
+      "id": "lifecycle-queue_owner-01",
+      "group": "lifecycle",
+      "family": "queue_owner",
+      "boundary": 1,
+      "split": "holdout",
+      "execution": "production_contract"
+    },
+    {
+      "id": "lifecycle-queue_owner-02",
+      "group": "lifecycle",
+      "family": "queue_owner",
+      "boundary": 2,
+      "split": "holdout",
+      "execution": "production_contract"
+    },
+    {
+      "id": "lifecycle-queue_owner-03",
+      "group": "lifecycle",
+      "family": "queue_owner",
+      "boundary": 3,
+      "split": "holdout",
+      "execution": "production_contract"
+    },
+    {
+      "id": "lifecycle-queue_owner-04",
+      "group": "lifecycle",
+      "family": "queue_owner",
+      "boundary": 4,
+      "split": "holdout",
+      "execution": "production_contract"
+    },
+    {
+      "id": "lifecycle-queue_owner-05",
+      "group": "lifecycle",
+      "family": "queue_owner",
+      "boundary": 5,
+      "split": "holdout",
+      "execution": "production_contract"
+    },
+    {
+      "id": "lifecycle-queue_owner-06",
+      "group": "lifecycle",
+      "family": "queue_owner",
+      "boundary": 6,
+      "split": "holdout",
+      "execution": "production_contract"
+    },
+    {
+      "id": "lifecycle-queue_owner-07",
+      "group": "lifecycle",
+      "family": "queue_owner",
+      "boundary": 7,
+      "split": "holdout",
+      "execution": "production_contract"
+    },
+    {
+      "id": "lifecycle-queue_owner-08",
+      "group": "lifecycle",
+      "family": "queue_owner",
+      "boundary": 8,
+      "split": "holdout",
+      "execution": "production_contract"
+    },
+    {
+      "id": "lifecycle-queue_owner-09",
+      "group": "lifecycle",
+      "family": "queue_owner",
+      "boundary": 9,
+      "split": "holdout",
+      "execution": "production_contract"
+    },
+    {
+      "id": "lifecycle-lease_expired-00",
+      "group": "lifecycle",
+      "family": "lease_expired",
+      "boundary": 0,
+      "split": "holdout",
+      "execution": "production_contract"
+    },
+    {
+      "id": "lifecycle-lease_expired-01",
+      "group": "lifecycle",
+      "family": "lease_expired",
+      "boundary": 1,
+      "split": "holdout",
+      "execution": "production_contract"
+    },
+    {
+      "id": "lifecycle-lease_expired-02",
+      "group": "lifecycle",
+      "family": "lease_expired",
+      "boundary": 2,
+      "split": "holdout",
+      "execution": "production_contract"
+    },
+    {
+      "id": "lifecycle-lease_expired-03",
+      "group": "lifecycle",
+      "family": "lease_expired",
+      "boundary": 3,
+      "split": "holdout",
+      "execution": "production_contract"
+    },
+    {
+      "id": "lifecycle-lease_expired-04",
+      "group": "lifecycle",
+      "family": "lease_expired",
+      "boundary": 4,
+      "split": "holdout",
+      "execution": "production_contract"
+    },
+    {
+      "id": "lifecycle-lease_expired-05",
+      "group": "lifecycle",
+      "family": "lease_expired",
+      "boundary": 5,
+      "split": "holdout",
+      "execution": "production_contract"
+    },
+    {
+      "id": "lifecycle-lease_expired-06",
+      "group": "lifecycle",
+      "family": "lease_expired",
+      "boundary": 6,
+      "split": "holdout",
+      "execution": "production_contract"
+    },
+    {
+      "id": "lifecycle-lease_expired-07",
+      "group": "lifecycle",
+      "family": "lease_expired",
+      "boundary": 7,
+      "split": "holdout",
+      "execution": "production_contract"
+    },
+    {
+      "id": "lifecycle-lease_expired-08",
+      "group": "lifecycle",
+      "family": "lease_expired",
+      "boundary": 8,
+      "split": "holdout",
+      "execution": "production_contract"
+    },
+    {
+      "id": "lifecycle-lease_expired-09",
+      "group": "lifecycle",
+      "family": "lease_expired",
+      "boundary": 9,
+      "split": "holdout",
+      "execution": "production_contract"
+    },
+    {
+      "id": "lifecycle-cancel_no_publish-00",
+      "group": "lifecycle",
+      "family": "cancel_no_publish",
+      "boundary": 0,
+      "split": "holdout",
+      "execution": "production_contract"
+    },
+    {
+      "id": "lifecycle-cancel_no_publish-01",
+      "group": "lifecycle",
+      "family": "cancel_no_publish",
+      "boundary": 1,
+      "split": "holdout",
+      "execution": "production_contract"
+    },
+    {
+      "id": "lifecycle-cancel_no_publish-02",
+      "group": "lifecycle",
+      "family": "cancel_no_publish",
+      "boundary": 2,
+      "split": "holdout",
+      "execution": "production_contract"
+    },
+    {
+      "id": "lifecycle-cancel_no_publish-03",
+      "group": "lifecycle",
+      "family": "cancel_no_publish",
+      "boundary": 3,
+      "split": "holdout",
+      "execution": "production_contract"
+    },
+    {
+      "id": "lifecycle-cancel_no_publish-04",
+      "group": "lifecycle",
+      "family": "cancel_no_publish",
+      "boundary": 4,
+      "split": "holdout",
+      "execution": "production_contract"
+    },
+    {
+      "id": "lifecycle-cancel_no_publish-05",
+      "group": "lifecycle",
+      "family": "cancel_no_publish",
+      "boundary": 5,
+      "split": "holdout",
+      "execution": "production_contract"
+    },
+    {
+      "id": "lifecycle-cancel_no_publish-06",
+      "group": "lifecycle",
+      "family": "cancel_no_publish",
+      "boundary": 6,
+      "split": "holdout",
+      "execution": "production_contract"
+    },
+    {
+      "id": "lifecycle-cancel_no_publish-07",
+      "group": "lifecycle",
+      "family": "cancel_no_publish",
+      "boundary": 7,
+      "split": "holdout",
+      "execution": "production_contract"
+    },
+    {
+      "id": "lifecycle-cancel_no_publish-08",
+      "group": "lifecycle",
+      "family": "cancel_no_publish",
+      "boundary": 8,
+      "split": "holdout",
+      "execution": "production_contract"
+    },
+    {
+      "id": "lifecycle-cancel_no_publish-09",
+      "group": "lifecycle",
+      "family": "cancel_no_publish",
+      "boundary": 9,
+      "split": "holdout",
+      "execution": "production_contract"
+    }
+  ]
+}

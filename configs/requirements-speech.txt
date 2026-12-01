@@ -1,0 +1,13 @@
+# 独立 CPU 语音环境；不安装到 Globex 主虚拟环境。
+funasr==1.4.14
+torch==2.8.0
+torchaudio==2.8.0
+transformers==4.57.6
+numpy==1.26.4
+soundfile==0.13.1
+fastapi==0.115.12
+uvicorn==0.34.3
+websockets==15.0.1
+httpx==0.28.1
+pytest==8.4.2
+pytest-asyncio==1.2.0

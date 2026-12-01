@@ -1,0 +1,158 @@
+/* 选择器属于工作台；管理弹窗通过 Portal 挂到 body，使用同一主题的存在条件限定。 */
+.fresh-workbench .model-picker { color: #586781; }
+.fresh-workbench .model-picker-trigger { color: #586781; }
+.fresh-workbench .model-picker-trigger:hover,
+.fresh-workbench .model-picker-trigger[aria-expanded=true] { background: var(--brand-soft, #ececfc); }
+.fresh-workbench .model-picker-trigger > svg:first-child { color: var(--brand-deep, #655dd2); }
+.fresh-workbench .model-picker-trigger small { color: #62718b; }
+.fresh-workbench .model-picker-panel { color: var(--ink, #283650); background: #fffffff7; border-color: #e0e7f2; box-shadow: 0 12px 42px #7973b21c, 0 2px 8px #7973b208; }
+.fresh-workbench .model-picker-groups { background: #f2f1f9; }
+.fresh-workbench .model-picker-groups button { color: #62718b; }
+.fresh-workbench .model-picker-groups button[aria-selected=true] { color: var(--brand-deep, #655dd2); box-shadow: 0 1px 4px #655dd212; }
+.fresh-workbench .model-search { background: #edf1f8; }
+.fresh-workbench .model-search > svg { stroke: #62718b; }
+.fresh-workbench .model-search input { color: #3c4a65; }
+.fresh-workbench .model-search input::placeholder { color: #62718b; }
+.fresh-workbench .model-search:focus-within { border-color: #b2a7df; background: #fff; }
+.fresh-workbench .model-search-scope { color: #62718b; }
+.fresh-workbench .model-options { scrollbar-color: #e0e7f2 transparent; }
+.fresh-workbench .model-option { color: var(--ink, #283650); }
+.fresh-workbench .model-option:hover { background: #fafbff; }
+.fresh-workbench .model-option.is-selected { background: var(--brand-soft, #ececfc); }
+.fresh-workbench .model-logo,
+.fresh-workbench .model-picker-panel .model-logo { color: var(--brand-deep, #655dd2); border-color: #e0e7f2; background: #fff; }
+.fresh-workbench .model-option-copy small { color: #62718b; }
+.fresh-workbench .model-option-copy .model-option-reason { color: #966c3b; }
+.fresh-workbench .model-option-window { color: #62718b; }
+.fresh-workbench .model-option-check { background: var(--brand-deep, #655dd2); }
+.fresh-workbench .model-current-controls { border-color: #edf1f8; }
+.fresh-workbench .model-current-controls > div > span { color: #62718b; }
+.fresh-workbench .model-choice-group { background: #f3f6fc; border-color: #edf1f8; }
+.fresh-workbench .model-choice > span { color: #62718b; }
+.fresh-workbench .model-choice:hover > span { background: #ececfc; color: var(--brand-deep, #655dd2); }
+.fresh-workbench .model-choice input:checked + span { color: var(--brand-deep, #655dd2); border-color: #e0e7f2; box-shadow: 0 1px 3px #655dd212; }
+.fresh-workbench .model-choice input:focus-visible + span { outline-color: var(--brand-deep, #655dd2); }
+.fresh-workbench .model-picker select { color: #3c4a65; border-color: #e0e7f2; background: #fafbff; }
+.fresh-workbench .model-picker-footer { border-color: #edf1f8; }
+.fresh-workbench .model-manage-link { color: var(--brand-deep, #655dd2); }
+.fresh-workbench .model-default-action { color: #62718b; }
+.fresh-workbench .model-picker .model-empty { color: #62718b; }
+.fresh-workbench .model-picker button:focus-visible,
+.fresh-workbench .model-picker select:focus-visible { outline-color: var(--brand-deep, #655dd2); }
+
+body:has(.fresh-workbench) > .overlay:has(.model-manager),
+body:has(.fresh-workbench) > .overlay:has(.model-add-dialog) { background: #28365052; }
+body:has(.fresh-workbench) > .overlay .modal:has(.model-manager),
+body:has(.fresh-workbench) > .overlay .modal:has(.model-add-dialog) { color: var(--ink, #283650); background: #fff; border-color: #e0e7f2; box-shadow: 0 20px 80px #28365024; }
+body:has(.fresh-workbench) > .overlay .modal:has(.model-manager) > .close-modal,
+body:has(.fresh-workbench) > .overlay .modal:has(.model-add-dialog) > .close-modal { color: #586781; background: #f3f6fc; }
+body:has(.fresh-workbench) > .overlay .model-manager {
+  --model-ink: #4c5574;
+  --model-muted: #8d90ab;
+  --model-line: #e9e7f5;
+  --model-window-fill: #ddd8f3;
+  --model-window-track: #f2f1f9;
+  color: var(--model-ink);
+}
+body:has(.fresh-workbench) > .overlay .model-eyebrow { color: #62718b; }
+body:has(.fresh-workbench) > .overlay .model-dialog-heading h2 { color: var(--ink, #283650) !important; }
+body:has(.fresh-workbench) > .overlay .model-dialog-heading p { color: #62718b; }
+body:has(.fresh-workbench) > .overlay .model-manager-toolbar { border-color: #edf1f8; }
+body:has(.fresh-workbench) > .overlay .model-manager .model-tabs button { color: #62718b; }
+body:has(.fresh-workbench) > .overlay .model-manager .model-tabs button[aria-selected=true] { color: var(--brand-deep, #655dd2); }
+body:has(.fresh-workbench) > .overlay .model-manager .model-add-link { color: var(--brand-deep, #655dd2); background: var(--brand-soft, #ececfc); border-color: #e0e7f2; }
+body:has(.fresh-workbench) > .overlay .model-manager .model-table { background: #fff; scrollbar-color: #e0e7f2 transparent; }
+body:has(.fresh-workbench) > .overlay .model-manager .model-table-header { color: #62718b; background: #fff; }
+body:has(.fresh-workbench) > .overlay .model-manager .model-table-row { border-color: #edf1f8; }
+body:has(.fresh-workbench) > .overlay .model-manager .model-row-name strong { color: var(--ink, #283650); }
+body:has(.fresh-workbench) > .overlay .model-manager .model-row-name small { color: #62718b; }
+body:has(.fresh-workbench) > .overlay .model-manager .model-row-name .model-unavailable { color: #966c3b; }
+body:has(.fresh-workbench) > .overlay .model-manager .model-logo { color: var(--brand-deep, #655dd2); border-color: #e0e7f2; background: #fafbff; box-shadow: 0 1px 3px #655dd208; }
+body:has(.fresh-workbench) > .overlay .model-manager .model-edit-link { color: var(--brand-deep, #655dd2); }
+body:has(.fresh-workbench) > .overlay .model-manager .model-row-control select { color: #586781; }
+body:has(.fresh-workbench) > .overlay .model-manager .model-unsupported,
+body:has(.fresh-workbench) > .overlay .model-manager .model-mobile-label,
+body:has(.fresh-workbench) > .overlay .model-manager .model-row-window > small { color: #62718b; }
+body:has(.fresh-workbench) > .overlay .model-manager .model-visibility-switch { background: #edf1f8; }
+body:has(.fresh-workbench) > .overlay .model-manager .model-visibility-switch span { box-shadow: 0 1px 3px #28365024; }
+body:has(.fresh-workbench) > .overlay .model-manager .model-visibility-switch[aria-checked=true] { background: var(--brand-deep, #655dd2); }
+body:has(.fresh-workbench) > .overlay .model-window-slider input[type=range]::-webkit-slider-thumb { background: var(--brand-deep, #655dd2); box-shadow: 0 0 0 3px #fff5; }
+body:has(.fresh-workbench) > .overlay .model-window-slider input[type=range]::-moz-range-thumb { background: var(--brand-deep, #655dd2); }
+body:has(.fresh-workbench) > .overlay .model-window-slider input[type=range]:focus-visible { outline-color: var(--brand-deep, #655dd2); }
+body:has(.fresh-workbench) > .overlay .model-window-ticks { color: #62718b; background-image: repeating-linear-gradient(to right, #e0e7f2 0, #e0e7f2 1px, transparent 1px, transparent 10px); }
+body:has(.fresh-workbench) > .overlay .model-window-ticks > span.is-selected { color: var(--brand-deep, #655dd2); }
+body:has(.fresh-workbench) > .overlay .model-manager .model-empty { color: #62718b; }
+body:has(.fresh-workbench) > .overlay .model-manager .model-empty > svg { stroke: #8995ae; }
+body:has(.fresh-workbench) > .overlay .model-manager .model-empty button { color: var(--brand-deep, #655dd2); }
+body:has(.fresh-workbench) > .overlay .model-dialog-footer,
+body:has(.fresh-workbench) > .overlay .model-manager .model-dialog-footer { border-color: #edf1f8; }
+body:has(.fresh-workbench) > .overlay .model-dialog-footer > p,
+body:has(.fresh-workbench) > .overlay .model-manager .model-dialog-footer > p { color: #62718b; }
+body:has(.fresh-workbench) > .overlay .model-button-primary,
+body:has(.fresh-workbench) > .overlay .model-manager .model-button-primary { color: #fff; background: var(--brand-deep, #655dd2); }
+body:has(.fresh-workbench) > .overlay .model-button-primary:hover,
+body:has(.fresh-workbench) > .overlay .model-manager .model-button-primary:hover { background: #7b6ac1; }
+body:has(.fresh-workbench) > .overlay .model-button-secondary,
+body:has(.fresh-workbench) > .overlay .model-manager .model-button-secondary { color: #586781; background: #f3f6fc; }
+body:has(.fresh-workbench) > .overlay .model-help { color: #62718b !important; }
+body:has(.fresh-workbench) > .overlay .model-add-dialog label { color: #3c4a65; }
+body:has(.fresh-workbench) > .overlay .model-add-dialog label > span,
+body:has(.fresh-workbench) > .overlay .model-add-dialog label > small { color: #62718b; }
+body:has(.fresh-workbench) > .overlay .model-add-dialog input,
+body:has(.fresh-workbench) > .overlay .model-add-dialog select { color: #3c4a65; background: #fff; border-color: #e0e7f2; }
+body:has(.fresh-workbench) > .overlay .model-add-dialog input:focus,
+body:has(.fresh-workbench) > .overlay .model-add-dialog select:focus { border-color: #b2a7df; box-shadow: 0 0 0 3px #655dd212; }
+body:has(.fresh-workbench) > .overlay .model-add-dialog input::placeholder { color: #8995ae; }
+body:has(.fresh-workbench) > .overlay .model-add-dialog input:disabled,
+body:has(.fresh-workbench) > .overlay .model-add-dialog select:disabled { background: #f3f6fc; color: #62718b; }
+body:has(.fresh-workbench) > .overlay .model-secret-input button { color: #586781; }
+body:has(.fresh-workbench) > .overlay .model-advanced { border-color: #edf1f8; }
+body:has(.fresh-workbench) > .overlay .model-advanced > summary { color: #586781; }
+body:has(.fresh-workbench) > .overlay .model-preset-section { background: #fafbff; border-color: #e0e7f2; }
+body:has(.fresh-workbench) > .overlay .model-preset-reference { color: #62718b; }
+body:has(.fresh-workbench) > .overlay .model-preset-reference strong,
+body:has(.fresh-workbench) > .overlay .model-preset-reference a { color: var(--brand-deep, #655dd2); }
+body:has(.fresh-workbench) > .overlay .model-preset-reference > small { color: #62718b; }
+body:has(.fresh-workbench) > .overlay .model-borrow-section { background: #fafbff; border-color: #e0e7f2; }
+body:has(.fresh-workbench) > .overlay .model-add-dialog .model-borrow-toggle input { accent-color: var(--brand-deep, #655dd2); }
+body:has(.fresh-workbench) > .overlay .model-manager button:focus-visible,
+body:has(.fresh-workbench) > .overlay .model-manager select:focus-visible,
+body:has(.fresh-workbench) > .overlay .model-add-dialog button:focus-visible,
+body:has(.fresh-workbench) > .overlay .model-add-dialog select:focus-visible,
+body:has(.fresh-workbench) > .overlay .model-advanced > summary:focus-visible { outline-color: var(--brand-deep, #655dd2); }
+/* 连接成功、不可用与错误继续沿用原状态色，不将告警刷成品牌蓝。 */
+body:has(.fresh-workbench) > .overlay .model-manager .model-notice { color: #477f6c; }
+
+@media (max-width: 600px) {
+  .fresh-workbench .model-picker-trigger { min-height: 40px; }
+  .fresh-workbench .model-picker-panel { position: fixed; width: auto; left: 12px; right: 12px; bottom: calc(150px + env(safe-area-inset-bottom, 0px)); max-height: calc(100dvh - 215px - env(safe-area-inset-bottom, 0px)); border-radius: 16px; }
+  .fresh-workbench .model-picker-groups button { min-height: 36px; }
+  .fresh-workbench .model-search input { height: 36px; }
+  .fresh-workbench .model-option { min-height: 58px; }
+  .fresh-workbench .model-choice > span { min-height: 34px; }
+  .fresh-workbench .model-manage-link, .fresh-workbench .model-default-action { min-height: 40px; }
+  body:has(.fresh-workbench) > .overlay:has(.model-manager),
+  body:has(.fresh-workbench) > .overlay:has(.model-add-dialog) { align-items: center; padding: 12px; }
+  body:has(.fresh-workbench) > .overlay .modal:has(.model-manager),
+  body:has(.fresh-workbench) > .overlay .modal:has(.model-add-dialog) { width: 100%; max-height: calc(100dvh - 24px); border-radius: 18px; }
+  body:has(.fresh-workbench) > .overlay .modal:has(.model-manager) > .close-modal,
+  body:has(.fresh-workbench) > .overlay .modal:has(.model-add-dialog) > .close-modal { width: 40px; height: 40px; top: 10px; right: 10px; }
+  body:has(.fresh-workbench) > .overlay .model-manager-toolbar { min-height: 40px; }
+  body:has(.fresh-workbench) > .overlay .model-manager .model-tabs button { min-height: 40px; }
+  body:has(.fresh-workbench) > .overlay .model-manager .model-add-link { min-height: 38px; }
+  body:has(.fresh-workbench) > .overlay .model-manager .model-table { max-height: calc(100dvh - 234px); }
+  body:has(.fresh-workbench) > .overlay .model-manager .model-row-control select { min-height: 38px; }
+  body:has(.fresh-workbench) > .overlay .model-manager .model-visibility-switch { width: 40px; height: 26px; padding: 3px; }
+  body:has(.fresh-workbench) > .overlay .model-manager .model-visibility-switch span { width: 20px; height: 20px; }
+  body:has(.fresh-workbench) > .overlay .model-manager .model-visibility-switch[aria-checked=true] span { transform: translateX(14px); }
+  body:has(.fresh-workbench) > .overlay .model-window-slider input[type=range] { height: 26px; }
+  body:has(.fresh-workbench) > .overlay .model-window-slider input[type=range]::-webkit-slider-runnable-track { height: 26px; }
+  body:has(.fresh-workbench) > .overlay .model-window-slider input[type=range]::-webkit-slider-thumb { width: 5px; height: 20px; margin-top: 3px; }
+  body:has(.fresh-workbench) > .overlay .model-window-slider input[type=range]::-moz-range-track { height: 26px; }
+  body:has(.fresh-workbench) > .overlay .model-window-slider input[type=range]::-moz-range-thumb { width: 5px; height: 20px; }
+  body:has(.fresh-workbench) > .overlay .model-button-primary,
+  body:has(.fresh-workbench) > .overlay .model-button-secondary { min-height: 44px; }
+  body:has(.fresh-workbench) > .overlay .model-add-dialog .model-dialog-heading { padding-right: 24px; }
+  body:has(.fresh-workbench) > .overlay .model-add-dialog input,
+  body:has(.fresh-workbench) > .overlay .model-add-dialog select { min-height: 44px; }
+}

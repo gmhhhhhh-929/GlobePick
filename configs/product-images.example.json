@@ -1,0 +1,12 @@
+[
+  {
+    "id": "wanderlite-front",
+    "product_id": "P1003",
+    "sku_id": "P1003-S1",
+    "kind": "product_photo",
+    "file": "photos/wanderlite-front.jpg",
+    "source": "替换为可核实的供货方或自有拍摄来源",
+    "license": "替换为实际授权依据",
+    "approved": false
+  }
+]

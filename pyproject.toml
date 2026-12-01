@@ -1,0 +1,66 @@
+[project]
+name = "globex-agent"
+version = "0.1.0"
+description = "GlobePick 跨境电商 Agent（AgentScope 版 MVP）：DDD 洋葱架构 + MainAgent/SearchAgent/TradeAgent"
+readme = "README.md"
+# AgentScope 2.x 要求 Python >= 3.11
+requires-python = ">=3.11,<3.14"
+dependencies = ["agent-core==0.1.0",
+    "commerce-service==0.1.0",
+    "category-knowledge-service==0.1.0",
+    "ag-ui-protocol==0.1.22",
+    "agentscope==2.0.8",
+    "aiosqlite>=0.22.1",
+    "cryptography>=46,<51",
+    "fastapi>=0.115",
+    "httpx==0.28.1",
+    "httpcore==1.0.9",
+    "jsonschema>=4,<5",
+    "opentelemetry-api==1.44.0",
+    "opentelemetry-sdk==1.44.0",
+    "opentelemetry-exporter-otlp-proto-http==1.44.0",
+    "python-dotenv>=1.2.2",
+    "portalocker==3.2.0",
+    "pyjwt==2.13.0",
+    "pyyaml>=6.0.3",
+    "qdrant-client>=1.19.0",
+    "redis>=8.1.0",
+    "sqlalchemy[asyncio]>=2.0",
+    "uvicorn[standard]>=0.30",
+    "websockets>=16.1.1",
+    "croniter>=6.2.4",
+    "aiodocker==0.25.0",
+]
+
+[project.optional-dependencies]
+local = ["commerce-service[server]==0.1.0"]
+tokenization = ["transformers>=4.50,<6"]
+retrieval = [
+    "fastembed==0.7.4",
+]
+optimization = [
+    "gepa==0.1.4",
+]
+
+# 声明为独立 workspace root，避免 uv 向上探测课程仓库根部的 pyproject
+[tool.uv.workspace]
+members = []
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+asyncio_mode = "auto"
+
+[dependency-groups]
+dev = [
+    "fakeredis[lua]==2.40.0",
+    "httpx>=0.28.1",
+    "pytest>=9.1.1",
+    "pytest-asyncio>=1.4.0",
+    "websockets>=16.1.1",
+]
+
+[tool.uv.sources]
+agent-core = { path = "packages/agent-core", editable = true }
+
+commerce-service = { path = "vendor/wheels/commerce_service-0.1.0-py3-none-any.whl" }
+category-knowledge-service = { path = "vendor/wheels/category_knowledge_service-0.1.0-py3-none-any.whl" }

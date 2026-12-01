@@ -1,0 +1,354 @@
+/* 选购管理页使用原有冰蓝紫色板，保留错误、等待与成功的语义色。 */
+.purchases-workspace,
+.buyer-workspace,
+.automation-workspace,
+.automation-editor,
+.shopping-plans {
+  color: var(--ink);
+}
+
+.purchases-workspace .purchase-tabs { border-color: var(--line); }
+.purchases-workspace .purchase-tabs button { color: var(--muted); }
+.purchases-workspace .purchase-tabs button[aria-selected="true"] {
+  color: var(--brand-deep); border-bottom-color: var(--brand);
+}
+.purchases-workspace .purchase-tabs button > span { background: var(--brand-soft); color: var(--brand-deep); }
+.purchases-workspace .favorite-row,
+.buyer-workspace.compact-orders .order-card { background: #fff; border-color: var(--line); border-radius: 14px; }
+.purchases-workspace .favorite-info button,
+.purchases-workspace .favorite-price strong,
+.buyer-workspace.compact-orders .order-lines strong,
+.buyer-workspace.compact-orders .order-total strong { color: var(--ink); }
+.purchases-workspace .favorite-info span,
+.purchases-workspace .favorite-info small,
+.purchases-workspace .favorite-price small,
+.purchases-workspace .favorites-toolbar small,
+.buyer-workspace.compact-orders .order-lines small,
+.buyer-workspace.compact-orders .order-card header small,
+.buyer-workspace.compact-orders .order-card h2,
+.buyer-workspace.compact-orders .order-total { color: var(--muted); }
+.purchases-workspace .favorite-actions button,
+.buyer-workspace.compact-orders button { border-color: var(--line); color: var(--brand-deep); background: #fff; }
+.purchases-workspace .favorite-actions button:last-child { border-color: transparent; color: var(--muted); }
+.purchases-workspace .favorite-thumbnail,
+.buyer-workspace.compact-orders .order-thumbnail { background: #fafbff; border-color: var(--line); }
+.buyer-workspace.compact-orders .orders-toolbar button[aria-pressed="true"] { background: var(--brand-soft); color: var(--brand-deep); border-color: #d9d6ee; }
+.buyer-workspace.compact-orders .order-card > header { background: #fafbff; border-color: var(--line); }
+.buyer-workspace.compact-orders .order-status { background: var(--brand-soft); color: var(--brand-deep); }
+.buyer-workspace.compact-orders .order-status.CANCELLED { color: #73838d; background: #eff3f5; }
+.buyer-workspace.compact-orders .order-lines > div > span { color: var(--ink); }
+.buyer-workspace.compact-orders .order-detail { background: #fafbff; }
+.buyer-workspace.compact-orders .order-card footer { border-color: var(--line); }
+.purchases-workspace .purchase-empty { border-color: var(--line); background: #fff; color: var(--muted); }
+.purchases-workspace .purchase-empty h2 { color: var(--ink); }
+.purchases-workspace .purchase-empty > svg { color: var(--brand); }
+
+.buyer-workspace .workspace-heading h1 { color: var(--ink); }
+.buyer-workspace .workspace-heading h1 em { color: var(--brand-deep); }
+.buyer-workspace .workspace-heading p,
+.buyer-workspace .workspace-help,
+.buyer-workspace .workspace-item-main span,
+.buyer-workspace .workspace-item-main small { color: var(--muted); }
+.buyer-workspace .workspace-library { background: #f3f6fc; border-color: var(--line); }
+.buyer-workspace .workspace-editor { background: #fff; border-color: var(--line); }
+.buyer-workspace .workspace-section-title h2,
+.buyer-workspace .workspace-item-main strong { color: var(--ink); }
+.buyer-workspace .workspace-item { background: #fff; border-color: var(--line); }
+.buyer-workspace .workspace-item.selected { background: var(--brand-soft); border-color: #d9d6ee; }
+.buyer-workspace .workspace-new { background: #fff; color: var(--brand-deep); border-color: #d9d6ee; }
+.buyer-workspace .workspace-editor label { color: var(--ink); }
+.buyer-workspace .workspace-editor input,
+.buyer-workspace .workspace-editor textarea,
+.buyer-workspace .workspace-editor select { color: var(--ink); background: #fafbff; border-color: var(--line); }
+.buyer-workspace .workspace-save,
+.buyer-workspace .skill-library-header .skill-create { color: #fff; background: var(--brand-deep); }
+.buyer-workspace .workspace-editor :is(input, textarea, select):focus-visible { outline: 2px solid var(--brand); outline-offset: 2px; }
+.buyer-workspace .workspace-notice,
+.buyer-workspace .workspace-example,
+.buyer-workspace .preference-kind.like { color: var(--brand-deep); background: var(--brand-soft); }
+.buyer-workspace .skill-library-header h2 { color: var(--ink); }
+.buyer-workspace .skill-library-header :is(p, h2 span) { color: var(--muted); }
+.buyer-workspace.skills-workspace .workspace-library { background: #fff; }
+.buyer-workspace.skills-workspace .workspace-item { background: transparent; border-color: var(--line); }
+.buyer-workspace.skills-workspace .workspace-item.selected { background: var(--brand-soft); }
+.buyer-workspace .skill-editor-overlay .modal { background: #fff; }
+
+.shopping-plans .plan-eyebrow,
+.shopping-plans .plan-card-action,
+.shopping-plans .plan-refresh { color: var(--brand-deep); }
+.shopping-plans .shopping-plans-heading h2,
+.shopping-plans .plan-card-top strong { color: var(--ink); font-family: var(--sans); font-weight: 650; }
+.shopping-plans .plan-introduction,
+.shopping-plans .plan-description,
+.shopping-plans .plan-version { color: var(--muted); }
+.shopping-plans .plan-card { border-color: var(--line); background: #fff; border-radius: 14px; }
+.shopping-plans .plan-card:hover:not(:disabled),
+.shopping-plans .plan-card.is-selected { border-color: var(--brand); background: var(--brand-soft); box-shadow: 0 4px 16px #655dd20a; }
+.shopping-plans .plan-empty { background: #fafbff; border-color: #e0e7f2; }
+
+.automation-workspace .automation-heading h2 { color: var(--ink); }
+.automation-workspace .automation-eyebrow { color: var(--brand-deep); }
+.automation-workspace .automation-heading p,
+.automation-workspace .automation-next small,
+.automation-workspace .automation-row-main small,
+.automation-workspace .automation-run-row small,
+.automation-workspace .automation-templates p,
+.automation-workspace .automation-templates footer span { color: var(--muted); }
+.automation-workspace .automation-service { background: #fafbff; border-color: var(--line); color: var(--muted); }
+.automation-workspace .automation-tabs { border-color: var(--line); }
+.automation-workspace .automation-tabs button { color: var(--muted); }
+.automation-workspace .automation-tabs button[aria-selected="true"] { color: var(--brand-deep); border-bottom-color: var(--brand); }
+.automation-workspace .automation-list,
+.automation-workspace .automation-templates article { background: #fff; border-color: var(--line); }
+.automation-workspace :is(.automation-row, .automation-run-row) { border-color: var(--line); }
+.automation-workspace :is(.automation-row-icon, .automation-template-icon) { color: var(--brand-deep); background: var(--brand-soft); }
+.automation-workspace .automation-template-icon { width: 32px; height: 32px; display: grid; place-items: center; border-radius: 9px; }
+.automation-workspace .automation-templates footer { border-color: var(--line); }
+.automation-workspace .automation-empty { color: var(--muted); }
+.automation-workspace .automation-empty h3 { color: var(--ink); }
+.automation-workspace .automation-empty > svg { color: var(--brand); }
+.automation-workspace button:not(:where(.model-picker *)),
+.automation-editor button:not(:where(.model-picker *)) { border-color: var(--line); }
+.automation-workspace button:not(:where(.model-picker *)):hover,
+.automation-editor button:not(:where(.model-picker *)):hover { background: var(--brand-soft); }
+.automation-workspace button:not(:where(.model-picker *)).primary,
+.automation-editor button:not(:where(.model-picker *)).primary { color: #fff; background: var(--brand-deep); border-color: var(--brand-deep); }
+.automation-workspace button:focus-visible,
+.automation-editor button:focus-visible { outline-color: var(--brand); }
+.automation-workspace .automation-filters button[aria-pressed="true"] { color: var(--brand-deep); background: var(--brand-soft); border-color: #d9d6ee; }
+.automation-workspace :is(.automation-status.running, .automation-status.queued, .automation-status.starting) { color: var(--brand-deep); background: var(--brand-soft); }
+.modal:has(.automation-editor) { background: #fff; }
+.automation-editor .automation-editor-settings { background: #fafbff; border-color: var(--line); }
+.automation-editor .automation-editor-columns { border-color: var(--line); }
+.automation-editor :is(header p, .automation-prompt-hint, .automation-model-label) { color: var(--muted); }
+.automation-editor input:not(:where(.model-picker *)):not([type="radio"]):not([type="checkbox"]),
+.automation-editor .automation-editor-content textarea { border-color: var(--line); color: var(--ink); }
+.automation-editor input:not(:where(.model-picker *)):focus,
+.automation-editor textarea:focus { outline-color: var(--brand); }
+.automation-editor :is(.automation-selected-skill, .automation-segments) { background: var(--brand-soft); }
+.automation-editor .automation-segments button[aria-pressed="true"] { color: var(--brand-deep); }
+.automation-editor .automation-weekdays button[aria-pressed="true"] { color: #fff; background: var(--brand-deep); border-color: var(--brand-deep); }
+.automation-editor .automation-toggle-row input:checked { background: var(--brand-deep); }
+.automation-editor :is(.automation-model, .automation-output, .automation-preview, footer) { border-color: var(--line); }
+.automation-editor input:not(:where(.model-picker *))[type="checkbox"]:checked { background: var(--brand-deep); }
+.automation-editor .automation-output input { accent-color: var(--brand-deep); }
+.automation-editor :is(.automation-toggle-row small, .automation-output small, .automation-authorization, .automation-preview li, .automation-preview li small, .automation-preview summary small, footer > span) { color: var(--muted); }
+.automation-editor .automation-preview { background: var(--brand-soft); }
+.automation-editor .automation-preview summary { color: var(--brand-deep); }
+
+.extensions-workspace {
+  --ext-ink: var(--ink); --ext-muted: var(--muted); --ext-line: var(--line); --ext-accent: var(--brand-deep);
+}
+.extensions-workspace button:hover,
+.extensions-workspace .extensions-tabs,
+.extensions-workspace .extension-status.active,
+.extensions-workspace .extension-permissions li,
+.extensions-workspace .extension-notice,
+.extensions-workspace .extension-script-tabs [aria-pressed="true"] { background: var(--brand-soft); color: var(--brand-deep); }
+.extensions-workspace .extensions-tabs button[aria-selected="true"] { background: #fff; }
+.extensions-workspace :is(.extensions-list, .extension-symbol, .extensions-add-menu, .extension-management-menu) { background: #fff; border-color: var(--line); }
+.extensions-workspace :is(.extension-copy p, .extension-copy small, .extension-detail > p, .extension-tool-catalog small, .extension-version-row time, .extension-disclosure > summary) { color: var(--muted); }
+.extensions-workspace .extension-copy .extension-name { color: var(--ink); }
+.extensions-workspace .extensions-notice,
+.extensions-workspace .extension-status.active { color: var(--brand-deep); background: var(--brand-soft); }
+.extensions-workspace .overlay .modal,
+.extensions-workspace .extension-editor,
+.extensions-workspace .extension-detail { background: #fff; }
+.extensions-workspace .modal .close-modal { background: var(--brand-soft); }
+.extensions-workspace .extension-editor input:not([type="checkbox"]),
+.extensions-workspace .extension-editor textarea,
+.extensions-workspace .extensions-filters select { border-color: var(--line); }
+.extensions-workspace :is(.extension-detail pre, .extension-script-panel, .extension-version-dialog pre) { background: #fafbff; border-color: var(--line); }
+.extensions-workspace button:focus-visible,
+.extensions-workspace input:focus-visible,
+.extensions-workspace textarea:focus-visible { outline-color: var(--brand); }
+
+@media (max-width: 600px) {
+  /* 列表是默认首页，表单只在编辑时进入，手机不堆叠桌面双栏。 */
+  .buyer-workspace.preferences-workspace,
+  .buyer-workspace.skills-workspace,
+  .automation-workspace,
+  .extensions-workspace,
+  .purchases-workspace { padding: 0 0 12px; min-width: 0; }
+  .buyer-workspace.preferences-workspace .workspace-heading {
+    padding: 18px; margin: 0 0 14px; border-radius: 18px;
+    border: 1px solid #e0e7f2; background: linear-gradient(120deg, #f3f6fc, #fafbff);
+  }
+  .buyer-workspace.preferences-workspace .workspace-heading h1 { font: 700 23px/1.45 var(--sans); letter-spacing: -.6px; margin: 0 0 5px; }
+  .buyer-workspace.preferences-workspace .workspace-heading p { font-size: 12px; line-height: 1.6; }
+  .buyer-workspace.preferences-workspace .workspace-grid { display: block; }
+  .buyer-workspace.preferences-workspace .workspace-library { padding: 0; border: 0; background: transparent; }
+  .buyer-workspace.preferences-workspace .workspace-section-title { margin-bottom: 8px; }
+  .buyer-workspace.preferences-workspace .workspace-section-title h2 { font-size: 15px; }
+  .buyer-workspace.preferences-workspace .workspace-section-title button { padding: 0 8px; min-height: 44px; font-size: 12px; }
+  .buyer-workspace.preferences-workspace .workspace-new { min-height: 44px; border-style: solid; border-radius: 12px; font-size: 13px; font-weight: 600; margin-bottom: 12px; }
+  .buyer-workspace.preferences-workspace .workspace-item { border: 1px solid var(--line); border-radius: 14px; padding: 13px 14px 5px; margin-top: 10px; }
+  .buyer-workspace.preferences-workspace .workspace-item p { font-size: 14px; line-height: 1.6; margin: 9px 0 6px; }
+  .buyer-workspace.preferences-workspace .workspace-item small { font-size: 11px; }
+  .buyer-workspace.preferences-workspace .workspace-row-actions { gap: 14px; justify-content: flex-end; margin-top: 3px; }
+  .buyer-workspace.preferences-workspace .workspace-row-actions button { min-height: 44px; min-width: 44px; font-size: 12px; }
+  .buyer-workspace.preferences-workspace .preference-kind { font-size: 11px; padding: 4px 9px; }
+  .buyer-workspace .workspace-empty { background: #fff; border: 1px solid var(--line); border-radius: 16px; padding: 32px 16px; }
+  .buyer-workspace .workspace-notice,
+  .buyer-workspace .workspace-error,
+  .buyer-workspace .workspace-note { margin: 0 0 12px; padding: 11px 13px; font-size: 12px; line-height: 1.6; }
+  .buyer-workspace .preference-editor-overlay .overlay { align-items: flex-end; padding: 0; background: #28365055; }
+  .buyer-workspace .preference-editor-overlay .modal { position: relative; width: 100%; max-height: calc(100dvh - 56px); padding: 0; background: #fff; border-radius: 22px 22px 0 0; }
+  .buyer-workspace .preference-editor-overlay .close-modal { position: absolute; top: 10px; right: 10px; width: 44px; height: 44px; }
+  .buyer-workspace .preference-editor-overlay .workspace-editor { border: 0; border-radius: 0; padding: 24px 18px max(20px, env(safe-area-inset-bottom)); }
+  .buyer-workspace .preference-editor-overlay .workspace-section-title { padding-right: 40px; margin-bottom: 18px; }
+  .buyer-workspace .preference-editor-overlay .workspace-section-title h2 { font-size: 19px; }
+  .buyer-workspace .preference-editor-overlay .workspace-editor label { margin-top: 18px; font-size: 13px; }
+  .buyer-workspace .preference-editor-overlay .workspace-editor :is(input, select, textarea) { font-size: 16px; min-height: 46px; padding: 11px 12px; }
+  .buyer-workspace .preference-editor-overlay .workspace-editor textarea { height: 140px; }
+  .buyer-workspace .preference-editor-overlay .workspace-help { font-size: 12px; line-height: 1.65; }
+  .buyer-workspace .preference-editor-overlay .workspace-example { padding: 12px; font-size: 12px; }
+  .buyer-workspace .preference-editor-overlay .workspace-example summary { min-height: 24px; }
+  .buyer-workspace .preference-editor-overlay .workspace-save { min-height: 46px; min-width: 146px; justify-content: center; border-radius: 12px; font-size: 14px; }
+  .buyer-workspace .skill-library-header { align-items: center; margin-bottom: 12px; }
+  .buyer-workspace .skill-library-header p { max-width: 205px; font-size: 12px; }
+  .buyer-workspace .skill-library-header .skill-create { min-height: 44px; border-radius: 11px; }
+  .buyer-workspace.skills-workspace .workspace-library { padding: 12px; border-radius: 14px; }
+  .buyer-workspace.skills-workspace .workspace-item { padding: 13px 3px; }
+  .buyer-workspace.skills-workspace .workspace-item-main strong { font-size: 14px; }
+  .buyer-workspace.skills-workspace .workspace-item-main span { font-size: 12px; }
+  .buyer-workspace.skills-workspace .workspace-delete-link { min-width: 44px; min-height: 44px; }
+  .buyer-workspace .skill-editor-overlay .workspace-editor :is(input, textarea) { font-size: 16px; }
+  .buyer-workspace .skill-editor-overlay .workspace-save { min-height: 44px; padding: 10px 16px; }
+
+  .purchases-workspace .purchase-tabs { gap: 26px; margin: -4px 0 0; }
+  .purchases-workspace .purchase-tabs button { min-height: 48px; font-size: 14px; }
+  .purchases-workspace .favorites-toolbar { flex-direction: row; align-items: center; min-height: 36px; margin: 8px 0; }
+  .purchases-workspace .favorite-row { grid-template-columns: 64px minmax(0, 1fr) auto; padding: 12px; gap: 10px; }
+  .purchases-workspace .favorite-thumbnail { width: 64px; height: 64px; border-radius: 10px; }
+  .purchases-workspace .favorite-info button { font-size: 13px; }
+  .purchases-workspace .favorite-price strong { font-size: 16px; }
+  .purchases-workspace .favorite-actions { grid-column: 2 / -1; gap: 8px; margin-top: -4px; }
+  .purchases-workspace .favorite-actions button { min-height: 40px; padding: 8px 10px; font-size: 12px; }
+  .buyer-workspace.compact-orders .orders-toolbar { gap: 8px; flex-wrap: nowrap; margin: 8px 0 12px; }
+  .buyer-workspace.compact-orders .orders-toolbar [role="group"] { min-width: 0; overflow-x: auto; scrollbar-width: none; gap: 4px; }
+  .buyer-workspace.compact-orders .orders-toolbar button { min-height: 42px; flex-shrink: 0; padding: 8px 10px; font-size: 12px; white-space: nowrap; }
+  .buyer-workspace.compact-orders .orders-toolbar > button { border: 0; background: transparent; padding-inline: 4px; }
+  .buyer-workspace.compact-orders .order-list { gap: 12px; }
+  .buyer-workspace.compact-orders .order-card > header { padding: 9px 12px; min-height: 47px; }
+  .buyer-workspace.compact-orders .order-card header small { font-size: 11px; }
+  .buyer-workspace.compact-orders .order-card h2 { max-width: 205px; font-size: 10px; }
+  .buyer-workspace.compact-orders .order-status { font-size: 11px; padding: 4px 8px; }
+  .buyer-workspace.compact-orders .order-lines { padding: 14px 12px; gap: 13px; }
+  .buyer-workspace.compact-orders .order-lines > div { display: grid; grid-template-columns: 55px minmax(0, 1fr) auto; gap: 10px; }
+  .buyer-workspace.compact-orders .order-thumbnail { width: 55px; height: 55px; border-radius: 9px; }
+  .buyer-workspace.compact-orders .order-lines strong { font-size: 13px; line-height: 1.5; display: block; }
+  .buyer-workspace.compact-orders .order-lines small { font-size: 10px; overflow-wrap: anywhere; }
+  .buyer-workspace.compact-orders .order-lines > div > span:last-child { font-size: 11px; white-space: nowrap; }
+  .buyer-workspace.compact-orders .order-card footer { flex-direction: row; align-items: center; padding: 8px 12px; gap: 6px; }
+  .buyer-workspace.compact-orders .order-total { font-size: 10px; }
+  .buyer-workspace.compact-orders .order-total strong { font-size: 16px; margin-left: 3px; }
+  .buyer-workspace.compact-orders .order-card footer > div { gap: 4px; }
+  .buyer-workspace.compact-orders .order-card footer button { min-height: 40px; padding: 7px 8px; font-size: 11px; }
+  .buyer-workspace.compact-orders .order-detail { padding: 12px; font-size: 12px; }
+  .buyer-workspace.compact-orders .order-detail input { min-height: 44px; font-size: 16px; }
+  .buyer-workspace.compact-orders .order-detail button,
+  .buyer-workspace.compact-orders .orders-pagination button { min-height: 44px; }
+
+  .shopping-plans .plan-grid { display: flex; overflow-x: auto; gap: 10px; padding: 2px 1px 9px; scroll-snap-type: x mandatory; }
+  .shopping-plans .plan-card { flex: 0 0 min(76vw, 280px); scroll-snap-align: start; min-height: 146px; padding: 15px; }
+  .shopping-plans .plan-card-top strong { font-size: 16px; }
+  .shopping-plans .plan-description { font-size: 12px; line-height: 1.7; -webkit-line-clamp: 2; }
+  .shopping-plans .plan-card-action { font-size: 12px; min-height: 26px; }
+  .shopping-plans .plan-refresh { min-height: 44px; }
+  .shopping-plans.shopping-plans--compact .plan-card { flex-basis: min(74vw, 265px); min-height: 130px; }
+
+  .automation-workspace .automation-heading { gap: 12px; align-items: flex-start; margin: 0 0 12px; }
+  .automation-workspace .automation-eyebrow { display: none; }
+  .automation-workspace .automation-heading h2 { font-size: 19px; line-height: 1.4; letter-spacing: -.4px; margin: 0 0 6px; }
+  .automation-workspace .automation-heading p { font-size: 12px; line-height: 1.6; max-width: 220px; }
+  .automation-workspace .automation-heading > button { flex-shrink: 0; min-height: 44px; font-size: 12px; padding: 8px 11px; border-radius: 11px; }
+  .automation-workspace .automation-service { padding: 5px 10px; gap: 7px; font-size: 11px; flex-wrap: wrap; }
+  .automation-workspace .automation-service > span:nth-child(2) { flex: 1; min-width: 150px; line-height: 1.6; }
+  .automation-workspace .automation-service button { min-height: 40px; padding: 5px 7px; font-size: 11px; }
+  .automation-workspace .automation-tabs { margin: 8px 0 12px; gap: 24px; overflow-x: auto; }
+  .automation-workspace .automation-tabs button { min-height: 46px; padding: 8px 0; font-size: 14px; flex-shrink: 0; }
+  .automation-workspace .automation-list { border: 0; background: transparent; display: grid; gap: 11px; overflow: visible; }
+  .automation-workspace .automation-row { display: grid; grid-template-columns: 34px minmax(0, 1fr); gap: 10px; padding: 14px 12px 4px; border: 1px solid var(--line); border-radius: 15px; background: #fff; }
+  .automation-workspace .automation-row-icon { display: grid; grid-column: 1; align-self: start; }
+  .automation-workspace .automation-row-main { grid-column: 2; }
+  .automation-workspace .automation-row-main h3 { font-size: 14px; gap: 6px; }
+  .automation-workspace .automation-row-main p { white-space: normal; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; font-size: 12px; line-height: 1.6; margin-bottom: 6px; }
+  .automation-workspace .automation-row-main small { font-size: 10px; line-height: 1.6; }
+  .automation-workspace .automation-next { grid-column: 2; min-width: 0; display: flex; gap: 8px; align-items: center; }
+  .automation-workspace .automation-next strong { margin: 0; font-size: 12px; }
+  .automation-workspace .automation-row-actions { grid-column: 1 / -1; justify-content: flex-end; gap: 6px; border-top: 1px solid var(--line); padding-top: 2px; margin-left: 0; }
+  .automation-workspace .automation-row-actions button { min-height: 44px; padding: 6px 8px; font-size: 12px; color: var(--brand-deep); }
+  .automation-workspace .automation-templates { grid-template-columns: 1fr; gap: 11px; }
+  .automation-workspace .automation-templates article { display: grid; grid-template-columns: 34px minmax(0, 1fr); gap: 0 11px; padding: 14px 12px 6px; }
+  .automation-workspace .automation-template-icon { grid-row: 1 / 3; margin: 0; }
+  .automation-workspace .automation-templates h3 { font-size: 15px; margin: 0 0 6px; }
+  .automation-workspace .automation-templates p { grid-column: 2; min-height: 0; font-size: 12px; }
+  .automation-workspace .automation-templates footer { grid-column: 1 / -1; margin-top: 11px; padding-top: 4px; }
+  .automation-workspace .automation-templates footer button { min-height: 44px; font-size: 12px; border: 0; color: var(--brand-deep); }
+  .automation-workspace .automation-filters { overflow-x: auto; scrollbar-width: none; gap: 6px; }
+  .automation-workspace .automation-filters button { min-height: 42px; white-space: nowrap; flex-shrink: 0; }
+  .automation-workspace .automation-run-row { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 10px; background: #fff; border: 1px solid var(--line); border-radius: 14px; padding: 12px 12px 4px; }
+  .automation-workspace .automation-run-row .automation-run-title { min-height: 34px; font-size: 14px; }
+  .automation-workspace .automation-empty { padding: 42px 16px; background: #fff; border: 1px solid var(--line); border-radius: 16px; }
+  .automation-workspace .automation-empty button,
+  .automation-workspace .automation-pager button { min-height: 44px; }
+  .automation-editor .automation-editor-content,
+  .automation-editor .automation-editor-settings { padding: 16px; }
+  .automation-editor .automation-editor-content textarea { height: 145px; min-height: 130px; font-size: 16px; }
+  .automation-editor input:not(:where(.model-picker *)):not([type="radio"]):not([type="checkbox"]) { min-height: 44px; font-size: 16px; }
+  .automation-editor .automation-segments button,
+  .automation-editor .automation-weekdays button,
+  .automation-editor footer button { min-height: 44px; }
+  .automation-editor .automation-toggle-row { min-height: 44px; }
+
+  .extensions-workspace .extensions-heading { margin-bottom: 12px; }
+  .extensions-workspace .extensions-heading h2 { font-size: 19px; }
+  .extensions-workspace .extensions-heading p { font-size: 12px; max-width: none; }
+  .extensions-workspace .extensions-tabs { overflow-x: auto; justify-content: flex-start; scrollbar-width: none; border-radius: 12px; padding: 4px; gap: 3px; margin-bottom: 10px; }
+  .extensions-workspace .extensions-tabs button { min-height: 42px; flex-shrink: 0; padding: 8px 12px; font-size: 12px; border-radius: 9px; }
+  .extensions-workspace .extensions-actions { gap: 8px; }
+  .extensions-workspace .extensions-search { min-height: 44px; border-radius: 12px; }
+  .extensions-workspace .extensions-search input { height: 42px; font-size: 16px; }
+  .extensions-workspace .extensions-actions > button,
+  .extensions-workspace .extensions-add > button { min-height: 44px; border-radius: 11px; }
+  .extensions-workspace .extensions-add-menu { top: 49px; }
+  .extensions-workspace .extensions-add-menu button { min-height: 44px; }
+  .extensions-workspace .extensions-filters { gap: 8px; margin: 10px 0; }
+  .extensions-workspace .extensions-filters label { min-height: 38px; }
+  .extensions-workspace .extensions-filters select { min-height: 38px; padding: 7px; font-size: 12px; }
+  .extensions-workspace .extensions-filters > button { min-height: 38px; margin-left: 0; }
+  .extensions-workspace .extensions-list-heading { margin: 12px 2px 9px; font-size: 12px; }
+  .extensions-workspace .extensions-list { border-radius: 15px; }
+  .extensions-workspace .extension-row { padding: 14px 12px; gap: 10px; min-height: 89px; }
+  .extensions-workspace .extension-symbol { width: 38px; height: 38px; border-radius: 11px; background: var(--brand-soft); border: 0; }
+  .extensions-workspace .extension-copy strong { flex-wrap: wrap; gap: 4px 6px; font-size: 13px; }
+  .extensions-workspace .extension-copy .extension-name { font-size: 13px; white-space: normal; line-height: 1.5; }
+  .extensions-workspace .extension-copy p { font-size: 12px; line-height: 1.6; margin: 4px 0; }
+  .extensions-workspace .extension-copy small { font-size: 10px; }
+  .extensions-workspace .extension-status { font-size: 10px; }
+  .extensions-workspace .extension-row > button { min-height: 44px; min-width: 44px; padding: 6px; font-size: 11px; }
+  .extensions-workspace .extension-row > button svg { width: 13px; }
+  .extensions-workspace .extensions-runtime summary { min-height: 44px; font-size: 12px; }
+  .extensions-workspace .extension-editor,
+  .extensions-workspace .extension-detail { padding: 22px 16px; }
+  .extensions-workspace .extension-editor input:not([type="checkbox"]),
+  .extensions-workspace .extension-editor textarea { min-height: 44px; font-size: 16px; }
+  .extensions-workspace :is(.extension-detail, .extension-editor, .extension-remove) button { min-height: 44px; font-size: 12px; }
+  .extensions-workspace .extension-detail .extension-disclosure > summary { min-height: 44px; font-size: 12px; }
+  .extensions-workspace .extension-management-menu { top: 49px; }
+  .extensions-workspace .extension-inline input { width: 100%; }
+}
+
+@media (max-width: 359px) {
+  .buyer-workspace.compact-orders .order-lines > div { grid-template-columns: 46px minmax(0, 1fr); }
+  .buyer-workspace.compact-orders .order-thumbnail { width: 46px; height: 46px; grid-row: 1 / 3; }
+  .buyer-workspace.compact-orders .order-lines > div > span:last-child { grid-column: 2; margin-top: -6px; }
+  .buyer-workspace.compact-orders .order-card footer { flex-wrap: wrap; }
+  .automation-workspace .automation-heading h2 { font-size: 17px; }
+  .automation-workspace .automation-heading > button { padding-inline: 8px; }
+  .extensions-workspace .extension-row { gap: 7px; padding-inline: 10px; }
+  .extensions-workspace .extension-symbol { width: 30px; height: 34px; }
+  .extensions-workspace .extension-row > button { gap: 0; }
+  .extensions-workspace .extension-row > button svg { display: none; }
+}

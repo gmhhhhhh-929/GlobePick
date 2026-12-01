@@ -1,0 +1,6 @@
+import { useState } from 'react';
+import type { WorkspaceRequest } from './BuyerWorkspace';
+export default function ExtensionAgentTrial({request,id,revision,component='main',busy=false}:{request:WorkspaceRequest;id:string;revision:number;component?:string;busy?:boolean}) {
+  const [task,setTask]=useState('比较 500 元以内的轻便双肩包，寄到中国。仅查询和解释，不下单。'),[working,setWorking]=useState(false),[result,setResult]=useState(''),[error,setError]=useState('');
+  return <section className="extension-connection"><h3>试用智能体</h3><p className="extensions-help">只带入这次测试需求。遵守已选工具与模型设置，会消耗模型额度。</p><textarea aria-label="智能体测试任务" rows={3} maxLength={6000} value={task} onChange={e=>setTask(e.target.value)} /><button disabled={busy || working || !task.trim()} onClick={async()=>{setWorking(true);setError('');setResult('');try{const data=await request(`/extensions/${id}/agent/try`,'POST',{expected_revision:revision,component,demands:task});setResult(String(data.result));}catch(e){setError(e instanceof Error ? e.message : '执行失败');}finally{setWorking(false);}}}>{working?'执行中…':'开始试用'}</button>{error&&<p className="extensions-error" role="alert">{error}</p>}{result&&<pre className="extension-script-result">{result}</pre>}</section>;
+}

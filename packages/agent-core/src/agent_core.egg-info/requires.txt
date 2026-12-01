@@ -1,0 +1,7 @@
+httpx==0.28.1
+
+[retrieval-service]
+fastapi>=0.115
+uvicorn>=0.30
+qdrant-client>=1.19
+fastembed==0.7.4

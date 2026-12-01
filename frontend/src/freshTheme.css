@@ -1,0 +1,125 @@
+/* 原版外观由 styles.css 统一提供；此处仅桥接新增功能的主题色。 */
+:root { --brand: var(--green); --brand-deep: var(--green); --brand-soft: var(--sage); }
+.fresh-workbench { --nav-height: 0px; color: var(--ink); }
+.fresh-workbench button:focus-visible, .fresh-workbench a:focus-visible, .fresh-workbench input:focus-visible, .fresh-workbench textarea:focus-visible, .fresh-workbench summary:focus-visible { outline-color: var(--brand-deep); }
+.fresh-workbench .query-bubble { color: #3c4a65; background: #e9eafa; border-color: #dedff1; }
+.fresh-workbench .query-avatar, .fresh-workbench .assistant-mark { color: #655dd2; background: #f3f6fc; border-color: #ececfc; }
+.fresh-workbench .assistant-label { color: #586781; }
+.fresh-workbench .assistant-label span { color: #8995ae; }
+.fresh-workbench .assistant-text, .fresh-workbench .assistant-text strong { color: #65738c; }
+.fresh-workbench .assistant-text .markdown a { color: #655dd2; }
+.fresh-workbench .assistant-text .markdown th { background: #f3f6fc; color: #586781; }
+.fresh-workbench .assistant-text .markdown td, .fresh-workbench .assistant-text .markdown th { border-color: #edf1f8; }
+.fresh-workbench .suggestion { color: #586781; background: #fff; border-color: #edf1f8; }
+.fresh-workbench .suggestion:hover { background: #f3f6fc; border-color: #d9d6ee; }
+.fresh-workbench .results-label, .fresh-workbench .results-action { color: #586781; }
+.fresh-workbench .results-footnote { color: #8995ae; }
+.fresh-workbench .progress-line { color: #586781; }
+.fresh-workbench .progress-line .live-dot { background: #655dd2; }
+.fresh-workbench .toast { color: #fff; background: #283650; }
+.fresh-workbench .modal, .fresh-workbench .drawer { background: #fff; border-color: #edf1f8; }
+.fresh-workbench .modal h2, .fresh-workbench .drawer h2 { color: #283650; }
+.fresh-workbench .close-modal { color: #586781; background: #f3f6fc; }
+.fresh-workbench .plan-picker-panel, .fresh-workbench .slash-skill-menu { background: #fff; border-color: #e0e7f2; box-shadow: 0 12px 35px #2836501a; }
+.fresh-workbench .slash-skill-options [aria-selected=true] { background: #ececfc; color: #655dd2; }
+.fresh-workbench .context-meter-trigger, .fresh-workbench .model-picker-trigger { color: #586781; }
+.fresh-workbench .context-ring-value { stroke: currentColor; }
+.fresh-workbench .context-popover { border-color: #e0e7f2; background: #fff; }
+.fresh-workbench .context-popover-heading strong { color: #3c4a65; }
+.fresh-workbench .context-compact-button { background: #655dd2; color: #fff; }
+.fresh-workbench .context-usage-bar > span { background: currentColor; }
+/* 输入附件与上下文用量共享蓝紫色主题，警告和高用量仍保留语义色。 */
+.fresh-workbench .image-upload-trigger { color: #655dd2; background: #f3f6fc; border-color: #e0e7f2; }
+.fresh-workbench .image-draft img, .fresh-workbench .saved-image img { border-color: #e0e7f2; }
+.fresh-workbench .image-draft > button, .fresh-workbench .remove-saved-image { color: #586781; border-color: #e0e7f2; }
+.fresh-workbench .image-drafts-caption { color: #62718b; }
+.fresh-workbench .context-meter-trigger { color: #655dd2; }
+.fresh-workbench .context-meter-trigger:hover, .fresh-workbench .context-meter-trigger[aria-expanded=true] { color: #655dd2; background: #ececfc; }
+.fresh-workbench .context-ring-track { stroke: #edf1f8; }
+.fresh-workbench .context-usage-overview > strong { color: #655dd2; }
+.fresh-workbench .context-usage-bar { color: #655dd2; background: #f3f6fc; }
+.fresh-workbench .context-meter .medium, .fresh-workbench .context-usage-overview.medium > strong { color: #a37936; }
+.fresh-workbench .context-meter .high, .fresh-workbench .context-usage-overview.high > strong { color: #b56a53; }
+.fresh-workbench .context-compact-button:hover:not(:disabled) { background: #7b6ac1; border-color: #7b6ac1; }
+.fresh-workbench .context-popover-close:hover { color: #655dd2; background: #ececfc; }
+.fresh-workbench .history-search:focus-within { border-color: #a9a3e6; box-shadow: 0 0 0 3px #655dd210; }
+.fresh-workbench .empty-state h2 { color: #3c4a65; }
+.fresh-workbench .empty-state p { color: #62718b; }
+.fresh-workbench .empty-state button, .fresh-workbench .pending-action-link { color: #655dd2; background: #ececfc; }
+.fresh-workbench .typing:after { background: #655dd2; }
+.fresh-workbench .shopping-form-heading > span { color: #655dd2; }
+.fresh-workbench .shopping-form button { background: #655dd2; }
+.fresh-workbench .conversation-search { color: #586781; }
+.fresh-workbench .conversation-search-input { border-color: #e0e7f2; }
+.fresh-workbench .conversation-search-input input { color: #4e5e7a; }
+.fresh-workbench .conversation-search-input > svg, .fresh-workbench .conversation-search-result > svg { color: #62718b; }
+.fresh-workbench .conversation-search-result { color: #586781; }
+.fresh-workbench .conversation-search-result[aria-selected=true] { color: #655dd2; background: #ececfc; border-color: #e0e7f2; }
+.fresh-workbench .conversation-search-current, .fresh-workbench .conversation-search kbd { color: #655dd2; background: #ececfc; border-color: #e0e7f2; }
+.fresh-workbench .conversation-search-empty strong { color: #586781; }
+.fresh-workbench button:focus-visible, .fresh-workbench input:focus-visible, .fresh-workbench textarea:focus-visible, .fresh-workbench select:focus-visible, .fresh-workbench summary:focus-visible { outline-color: #655dd2; }
+.fresh-workbench .mobile-bottom-nav, .fresh-workbench .mobile-brand-mark, .fresh-workbench .mobile-header-title, .fresh-workbench .mobile-history-button, .fresh-workbench .mobile-new-button, .fresh-workbench .mobile-shopping-tabs, .fresh-workbench .mobile-tools-toggle { display: none; }
+/* 中等宽度沿用旧版单列快捷入口，缩紧欢迎区，避开底部输入框。 */
+@media (min-width: 601px) and (max-width: 960px) {
+  .fresh-workbench .welcome-panel { padding: 12px 0 14px; }
+  .fresh-workbench .welcome-symbol { width: 44px; height: 44px; margin-bottom: 12px; border-radius: 16px; }
+  .fresh-workbench .welcome-symbol > svg { width: 27px; height: 27px; }
+  .fresh-workbench .welcome-panel h2 { font-size: 32px; line-height: 1.35; }
+  .fresh-workbench .welcome-panel > p { font-size: 13px; margin: 10px auto 18px; }
+  .fresh-workbench .welcome-ideas button { min-height: 48px; padding: 10px 13px; }
+  .fresh-workbench .welcome-caption { margin-top: 14px; }
+}
+
+/* 新增过程卡与确认流程沿用原版冰蓝紫，警告保留语义色。 */
+@media (min-width: 601px) {
+  .fresh-workbench .execution-trace { color: #62718b; }
+  .fresh-workbench .execution-trace .execution-run-heading, .fresh-workbench .execution-title, .fresh-workbench .execution-empty strong { color: #586781; }
+  .fresh-workbench .execution-run-heading > svg, .fresh-workbench .execution-icon, .fresh-workbench .execution-row[data-status=completed] .execution-icon { color: #655dd2; }
+  .fresh-workbench .execution-run-heading > span:not(.execution-run-chevron), .fresh-workbench .execution-run-heading small,
+  .fresh-workbench .execution-thinking-note, .fresh-workbench .execution-preview, .fresh-workbench .execution-duration,
+  .fresh-workbench .execution-source, .fresh-workbench .execution-facts dt, .fresh-workbench .execution-empty { color: #62718b; }
+  .fresh-workbench .execution-row:not([data-status=error]):not([data-status=waiting]) .execution-status { color: #62718b; }
+  .fresh-workbench .execution-trace summary:hover { background: #ececfc; }
+  .fresh-workbench .execution-trace summary:focus-visible { outline-color: #655dd2; }
+  .fresh-workbench .execution-detail { color: #586781; background: #fafbff; border-color: #d9d6ee; }
+  .fresh-workbench .execution-thinking-text { color: #586781; }
+  .fresh-workbench .tool-product-mini { border-color: #edf1f8; }
+  .fresh-workbench .tool-product-symbol { color: #655dd2; background: #ececfc; }
+  .fresh-workbench .tool-product-mini strong { color: #3c4a65; }
+  .fresh-workbench .tool-product-mini b { color: #7661a6; }
+  .fresh-workbench .tool-product-mini > div > span, .fresh-workbench .tool-products-footer, .fresh-workbench .tool-products-note { color: #62718b; }
+  .fresh-workbench .tool-products-footer button, .fresh-workbench .tool-products-note button { color: #655dd2; }
+
+  .fresh-workbench .confirmation-card { background: #fff; border-color: #e0e7f2; box-shadow: 0 6px 24px #3c4a6506; }
+  .fresh-workbench .confirmation-card.is-resolved { background: #f3f6fc; }
+  .fresh-workbench .confirmation-card h3 { color: #3c4a65; }
+  .fresh-workbench .confirmation-status:not(.is-expired) { color: #655dd2; background: #ececfc; }
+  .fresh-workbench .confirmation-eyebrow, .fresh-workbench .confirmation-items small, .fresh-workbench .confirmation-address > span,
+  .fresh-workbench .confirmation-address p, .fresh-workbench .confirmation-total > div > small,
+  .fresh-workbench .confirmation-total > strong > small, .fresh-workbench .confirmation-scope,
+  .fresh-workbench .confirmation-hint, .fresh-workbench .confirmation-cancel-reason, .fresh-workbench .confirmation-order-id,
+  .fresh-workbench .confirmation-expiry:not(.is-expired), .fresh-workbench .confirmation-details > summary > span { color: #62718b; }
+  .fresh-workbench .confirmation-order-id span, .fresh-workbench .confirmation-cancel-area label { color: #586781; }
+  .fresh-workbench .confirmation-total > strong { color: #7661a6; }
+  .fresh-workbench .confirmation-primary:not(:disabled):hover { background: #7b6ac1; }
+  .fresh-workbench .confirmation-secondary { color: #655dd2; background: #f3f6fc; }
+  .fresh-workbench .confirmation-secondary:not(:disabled):hover { background: #ececfc; }
+  .fresh-workbench .confirmation-cancel-area textarea { color: #3c4a65; background: #fff; border-color: #e0e7f2; }
+  .fresh-workbench .confirmation-cancel-area textarea:focus { outline-color: #b2a7df; }
+  .fresh-workbench .shopping-form { color: #3c4a65; background: #fafbff; border-color: #e0e7f2; }
+  .fresh-workbench .shopping-form h3 { color: #3c4a65; }
+  .fresh-workbench .shopping-form p:not([role=alert]), .fresh-workbench .shopping-form-saved dt { color: #62718b; }
+  .fresh-workbench .shopping-form input:not([type=checkbox]), .fresh-workbench .shopping-form select { background: #fff; color: #3c4a65; border-color: #e0e7f2; }
+  .fresh-workbench .shopping-form input:focus, .fresh-workbench .shopping-form select:focus { outline-color: #b2a7df; }
+  .fresh-workbench .shopping-form input[type=checkbox], .fresh-workbench .shopping-form input[type=radio] { accent-color: #655dd2; }
+
+  .fresh-workbench .overlay:has(.conversation-search) { background: #28365038; }
+  .fresh-workbench .modal:has(.conversation-search) { background: #fff; border-color: #e0e7f2; box-shadow: 0 24px 80px #655dd226; }
+  .fresh-workbench .modal:has(.conversation-search) > .close-modal { color: #586781; background: #ececfc; }
+  .fresh-workbench .conversation-search-input input::placeholder, .fresh-workbench .conversation-search-meta,
+  .fresh-workbench .conversation-search-meta small, .fresh-workbench .conversation-search-id,
+  .fresh-workbench .conversation-search-result time, .fresh-workbench .conversation-search-footer,
+  .fresh-workbench .conversation-search-empty, .fresh-workbench .conversation-search-clear { color: #62718b; }
+  .fresh-workbench .conversation-search-results { scrollbar-color: #e0e7f2 transparent; }
+  .fresh-workbench .conversation-search-footer { border-color: #edf1f8; }
+}

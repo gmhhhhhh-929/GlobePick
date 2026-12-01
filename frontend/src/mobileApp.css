@@ -1,0 +1,103 @@
+/* 手机以功能屏组织内容：底栏常驻，商品与对话分开切换。 */
+@media (max-width: 600px) {
+  .fresh-workbench { --nav-height: calc(64px + env(safe-area-inset-bottom)); min-height: 100dvh; }
+  .fresh-workbench main { margin-left: 0; padding: 12px 16px calc(var(--composer-height, 130px) + var(--nav-height) + 20px); }
+  .fresh-workbench main.management-main { padding-bottom: calc(var(--nav-height) + 20px); }
+  .fresh-workbench .purchase-tabs { display: none; }
+  .fresh-workbench .content { max-width: none; }
+  .fresh-workbench .topbar { position: sticky; top: 0; z-index: 35; height: 52px; min-height: 52px; margin: -12px -16px 12px; padding: 0 16px; background: #fff; border-bottom: 1px solid #e0e7f2; gap: 8px; }
+  .fresh-workbench .workspace-page-title { gap: 9px; }
+  .fresh-workbench .workspace-page-title h1, .fresh-workbench .breadcrumb, .fresh-workbench .topbar .location, .fresh-workbench .atmosphere-toggle, .fresh-workbench .mobile-menu-toggle { display: none; }
+  .fresh-workbench .mobile-brand-mark { display: grid; place-items: center; width: 31px; height: 31px; color: #fff; background: #655dd2; border-radius: 10px; }
+  .fresh-workbench .mobile-brand-mark svg { width: 22px; height: 22px; }
+  .fresh-workbench .mobile-header-title { display: flex; align-items: baseline; gap: 8px; color: #343c66; font-size: 19px; font-weight: 700; letter-spacing: -.5px; }
+  .fresh-workbench .mobile-header-title small { color: #8995ae; font-size: 10px; font-weight: 400; letter-spacing: 0; }
+  .fresh-workbench .topbar-actions { gap: 3px; }
+  .fresh-workbench .mobile-history-button, .fresh-workbench .mobile-new-button { display: grid; width: 36px; height: 44px; padding: 9px; border: 0; color: #586781; background: transparent; }
+  .fresh-workbench .mobile-new-button { color: #655dd2; }
+  .fresh-workbench .mobile-bottom-nav { position: fixed; bottom: 0; left: 0; right: 0; z-index: 40; display: grid; grid-template-columns: repeat(5,minmax(0,1fr)); height: var(--nav-height); padding: 4px 8px calc(4px + env(safe-area-inset-bottom)); border-top: 1px solid #e0e7f2; background: #fff; }
+  .fresh-workbench .mobile-bottom-nav > button { display: flex; align-items: center; justify-content: center; flex-direction: column; gap: 2px; min-width: 0; color: #8995ae; padding: 0; }
+  .fresh-workbench .mobile-bottom-nav > button > span { display: grid; place-items: center; position: relative; width: 38px; height: 30px; border-radius: 11px; }
+  .fresh-workbench .mobile-bottom-nav svg { width: 21px; height: 21px; stroke-width: 1.8; }
+  .fresh-workbench .mobile-bottom-nav strong { font-size: 10px; font-weight: 500; }
+  .fresh-workbench .mobile-bottom-nav .is-active { color: #655ac2; }
+  .fresh-workbench .mobile-bottom-nav .is-active > span { background: #ececfc; }
+  .fresh-workbench .mobile-bottom-nav .is-active strong { font-weight: 700; }
+  .fresh-workbench .mobile-bottom-nav i { position: absolute; right: 5px; top: 3px; width: 5px; height: 5px; border-radius: 50%; background: #e8a04c; border: 1px solid #fff; }
+  .fresh-workbench .sidebar { z-index: 100; width: min(300px,88vw); padding-top: 26px; background: #fff; }
+  .fresh-workbench .nav-scrim { z-index: 90; background: #28365055; }
+  .fresh-workbench .sidebar-close { width: 44px; height: 44px; top: 4px; right: 3px; }
+  .fresh-workbench .sidebar .brand { padding-bottom: 22px; }
+  .fresh-workbench .sidebar .new-chat, .fresh-workbench .sidebar .nav-item, .fresh-workbench .sidebar .history-short { min-height: 44px; }
+  /* 延续原版居中欢迎页，缩紧首屏高度，为输入区与底栏留出空间。 */
+  .fresh-workbench .welcome-panel { margin: 0; padding: 14px 0 12px; text-align: center; }
+  .fresh-workbench .welcome-symbol { width: 48px; height: 48px; border-radius: 16px; margin-bottom: 14px; }
+  .fresh-workbench .welcome-symbol > svg { width: 28px; height: 28px; }
+  .fresh-workbench .welcome-panel .eyebrow { margin: 0 0 8px; font-size: 8px; letter-spacing: 1.6px; }
+  .fresh-workbench .welcome-panel h2 { font-size: 30px; line-height: 1.35; letter-spacing: -.8px; }
+  .fresh-workbench .welcome-panel > p { margin: 12px 0 20px; font-size: 11px; }
+  .fresh-workbench .welcome-caption { margin-top: 14px; font-size: 8px; letter-spacing: 1px; }
+  .fresh-workbench .welcome-ideas { grid-template-columns: repeat(3,minmax(0,1fr)); gap: 8px; max-width: none; }
+  .fresh-workbench .welcome-ideas button { flex-direction: column; align-items: flex-start; gap: 10px; padding: 13px 11px; border-radius: 14px; min-height: 120px; }
+  .fresh-workbench .welcome-ideas button > span:nth-child(2) { display: block; }
+  .fresh-workbench .welcome-ideas button > svg { display: none; }
+  .fresh-workbench .starter-icon { width: 33px; height: 34px; border-radius: 10px; }
+  .fresh-workbench .starter-icon svg { width: 19px; height: 19px; }
+  .fresh-workbench .welcome-ideas strong { font-size: 11px; line-height: 1.5; margin-bottom: 4px; white-space: nowrap; }
+  .fresh-workbench .welcome-ideas small { font-size: 9px; line-height: 1.5; }
+  .fresh-workbench .welcome-plan-disclosure { max-width: none; margin: 12px 0 0; padding: 0; border: 1px solid #edf1f8; background: #fff; border-radius: 12px; }
+  .fresh-workbench .welcome-plan-disclosure > summary { min-height: 44px; padding: 11px 12px; font-size: 10px; border: 0; }
+  .fresh-workbench .welcome-plan-disclosure > summary > span { font-size: 9px; }
+  .fresh-workbench .welcome-plan-disclosure > .shopping-plans { margin: 0 10px 10px; }
+  .fresh-workbench .mobile-shopping-tabs { position: sticky; top: 52px; z-index: 34; display: grid; grid-template-columns: 1fr 1fr; gap: 5px; margin: -1px 0 12px; padding: 4px; background: #e8edf7; border-radius: 12px; }
+  .fresh-workbench .mobile-shopping-tabs button { min-height: 38px; display: flex; align-items: center; justify-content: center; gap: 6px; color: #62718b; font-size: 12px; border-radius: 9px; }
+  .fresh-workbench .mobile-shopping-tabs button[aria-pressed=true] { color: #655dd2; background: #fff; font-weight: 650; box-shadow: 0 2px 6px #3c4a6508; }
+  .fresh-workbench .mobile-shopping-tabs svg { width: 15px; height: 15px; }
+  .fresh-workbench .mobile-shopping-tabs button > span { font-size: 10px; font-weight: 500; }
+  .fresh-workbench.mobile-shopping-products .mobile-conversation-content, .fresh-workbench.mobile-shopping-products .mobile-conversation-secondary, .fresh-workbench.mobile-shopping-conversation .search-results { display: none; }
+  .fresh-workbench .results-heading { margin-bottom: 10px; min-height: 28px; gap: 6px; }
+  .fresh-workbench .search-results { margin-top: 6px; }
+  .fresh-workbench .results-label { font-size: 11px; }
+  .fresh-workbench .results-action { font-size: 9px; min-height: 36px; }
+  .fresh-workbench .results-action svg { width: 13px; height: 13px; }
+  .fresh-workbench .results-footnote { font-size: 9px; line-height: 1.6; }
+  .fresh-workbench .composer-dock { bottom: var(--nav-height); left: 0; right: 0; padding: 10px 12px 10px; background: linear-gradient(0deg,#f3f6fc 0%,#f3f6fcf8 85%,#f3f6fc00); }
+  .fresh-workbench .composer-wrap { width: 100%; max-width: none; }
+  .fresh-workbench .composer { padding: 9px 12px 7px; border-radius: 15px; backdrop-filter: none; }
+  .fresh-workbench .composer-plan-controls, .fresh-workbench .composer-plan-toggle, .fresh-workbench .composer-hint, .fresh-workbench .preview-footer { display: none; }
+  .fresh-workbench .mobile-tools-open .composer-plan-controls, .fresh-workbench .has-selected-plan .composer-plan-controls { display: flex; min-height: 34px; padding: 0; margin: 0 0 8px; }
+  .fresh-workbench .mobile-tools-open .composer-plan-toggle { position: static; display: block; min-height: 36px; padding: 7px 0; border: 0; font-size: 11px; }
+  .fresh-workbench .mobile-tools-open .plan-picker-toggle { min-height: 34px; font-size: 11px; }
+  .fresh-workbench .selected-plan { flex-basis: auto; font-size: 10px; }
+  .fresh-workbench .plan-picker-panel { max-height: min(45dvh,360px); overflow-y: auto; }
+  .fresh-workbench .composer textarea { min-height: 35px; max-height: 94px; padding: 4px 0; font-size: 16px; line-height: 1.65; }
+  .fresh-workbench .composer textarea::placeholder { font-size: 12px; }
+  .fresh-workbench .composer-bottom { min-height: 36px; margin: 1px 0 0; gap: 5px; }
+  .fresh-workbench .mobile-tools-toggle { display: inline-flex; flex: none; white-space: nowrap; align-items: center; gap: 3px; min-height: 36px; padding: 0 3px; color: #62718b; font-size: 10px; }
+  .fresh-workbench .mobile-tools-toggle svg { width: 17px; height: 17px; }
+  .fresh-workbench .composer-actions { flex: 1; min-width: 0; margin-left: auto; gap: 4px; }
+  .fresh-workbench .composer-actions > .model-picker { flex: 1; min-width: 0; }
+  .fresh-workbench .composer-actions .model-picker-trigger { width: 100%; min-width: 0; }
+  .fresh-workbench .send-button { min-width: 36px; height: 36px; border-radius: 11px; }
+  .fresh-workbench .image-upload-trigger { min-width: 32px; min-height: 36px; }
+  .fresh-workbench .compare-bar { padding: 7px 10px; gap: 5px; margin-bottom: 7px; border-radius: 11px; }
+  .fresh-workbench .compare-mini { display: none; }
+  .fresh-workbench .compare-bar > span { font-size: 10px; }
+  .fresh-workbench .compare-go, .fresh-workbench .compare-clear { min-height: 36px; font-size: 10px; }
+  .fresh-workbench .scroll-anchor { scroll-margin-bottom: calc(var(--composer-height,130px) + var(--nav-height) + 12px); }
+  .fresh-workbench .toast { left: 50%; bottom: calc(var(--nav-height) + 15px); max-width: calc(100vw - 32px); font-size: 12px; }
+  .fresh-workbench.view-shopping .toast { bottom: calc(var(--nav-height) + var(--composer-height,130px) + 10px); }
+  .fresh-workbench .context-popover { position: fixed; left: 16px; right: 16px; bottom: calc(var(--nav-height) + var(--composer-height,130px) + 8px); width: auto; max-height: min(65dvh,calc(100dvh - var(--nav-height) - var(--composer-height,130px) - 24px)); overflow: auto; }
+  .fresh-workbench .slash-skill-menu { max-height: 45dvh; overflow: auto; }
+  .fresh-workbench .conversation-search-input input { font-size: 16px; }
+  .fresh-workbench .conversation .assistant-text, .fresh-workbench .conversation .markdown { font-size: 14px; line-height: 1.75; }
+}
+@media(max-width:360px) {
+  .fresh-workbench main { padding-left: 12px; padding-right: 12px; }
+  .fresh-workbench .topbar { margin-left: -12px; margin-right: -12px; padding-left: 12px; padding-right: 12px; }
+  .fresh-workbench .welcome-panel h2 { font-size: 27px; }
+  .fresh-workbench .welcome-panel > p { font-size: 10px; }
+  .fresh-workbench .welcome-ideas { gap: 6px; }
+  .fresh-workbench .welcome-ideas button { padding: 11px 8px; }
+  .fresh-workbench .welcome-ideas strong { font-size: 10px; }
+}

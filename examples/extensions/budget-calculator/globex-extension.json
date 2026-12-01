@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "kind": "skill",
+  "name": "到手价计算器",
+  "description": "在禁网沙箱中汇总商品价格、运费和预算差额。",
+  "tags": ["预算", "计算"],
+  "body": "确认币种一致后，使用 discover_extensions 发现本技能的 calculate 脚本，再通过 execute_skill_script 执行。只传用户提供或工具查到的价格。输出只是计算结果，不代表真实报价，不下单。",
+  "scripts": [{
+    "id": "calculate",
+    "entrypoint": "scripts/calculate.py",
+    "description": "输入 prices、shipping、budget，返回 total、remaining。金额均为同一币种。",
+    "examples": [{"input": {"prices": [129, 79], "shipping": 20, "budget": 300}, "expected": {"total": 228.0, "remaining": 72.0}}]
+  }]
+}

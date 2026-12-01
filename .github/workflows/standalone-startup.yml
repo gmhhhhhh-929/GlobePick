@@ -1,0 +1,30 @@
+name: Standalone startup
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  fresh-clone:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install uv
+      - run: uv sync --frozen --extra local
+      - name: Verify packaged dependencies
+        run: uv run --frozen --extra local python scripts/sync_shared_packages.py --check
+      - name: Fresh runtime and central transaction contracts
+        run: uv run --frozen --extra local python -m pytest -q tests/test_dev_launcher.py tests/test_local_dev.py tests/test_bootstrap_local.py tests/test_standalone_startup.py tests/test_shared_package_distribution.py tests/test_memory_persistence.py

@@ -1,0 +1,11 @@
+Metadata-Version: 2.4
+Name: agent-core
+Version: 0.1.0
+Summary: 可编辑、可独立交付的 Agent 技术底座
+Requires-Python: <3.14,>=3.11
+Requires-Dist: httpx==0.28.1
+Provides-Extra: retrieval-service
+Requires-Dist: fastapi>=0.115; extra == "retrieval-service"
+Requires-Dist: uvicorn>=0.30; extra == "retrieval-service"
+Requires-Dist: qdrant-client>=1.19; extra == "retrieval-service"
+Requires-Dist: fastembed==0.7.4; extra == "retrieval-service"

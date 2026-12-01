@@ -1,0 +1,9 @@
+import { useEffect, useState } from 'react';
+import type { WorkspaceRequest } from './BuyerWorkspace';
+type Run = {id: string; component: string; context_mode: string; status: string; started: number; result: {result?: string; reason?: string}};
+export default function ExtensionRunsPanel({request,id}:{request:WorkspaceRequest;id:string}) {
+  const [open,setOpen]=useState(false),[runs,setRuns]=useState<Run[]>([]),[error,setError]=useState('');
+  useEffect(()=>{if(!open)return;let alive=true;const read=async()=>{try{const data=await request('/extensions/agent-runs');if(alive)setRuns((data.runs as Run[]).filter(r=>r.component.startsWith(id+'-')));}catch(e){if(alive)setError(e instanceof Error?e.message:'读取失败');}};void read();const timer=window.setInterval(()=>void read(),3000);return()=>{alive=false;clearInterval(timer);};},[open,request,id]);
+  const labels:Record<string,string>={running:'执行中',cancel_requested:'正在停止',completed:'已完成',failed:'失败',cancelled:'已停止',interrupted:'已中断'};
+  return <section className="extension-versions"><button aria-expanded={open} onClick={()=>setOpen(!open)}>最近执行</button>{open&&<><p className="extensions-help">独立保留每次智能体结果。刷新后可继续查看。</p>{runs.length===0&&<p>暂无执行记录。</p>}{runs.map(r=><details key={r.id} className="extension-component-detail"><summary>{labels[r.status]??r.status}<small>{r.context_mode==='fork'?'继承对话':'独立任务'} · {new Date(r.started*1000).toLocaleString()}</small></summary>{r.status==='running'&&<button onClick={async()=>{try{const data=await request(`/extensions/agent-runs/${r.id}/cancel`,'POST');if(!data.cancelled)setError('任务已经结束或停止请求已提交。');}catch(e){setError(e instanceof Error?e.message:'停止失败');}}}>停止执行</button>}<pre>{r.result.result??r.result.reason??'正在处理…'}</pre></details>)}</>}{error&&<p role="alert" className="extensions-error">{error}</p>}</section>;
+}

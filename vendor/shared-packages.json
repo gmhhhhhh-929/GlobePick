@@ -1,0 +1,878 @@
+{
+  "schemaVersion": 2,
+  "sourceOfTruth": "公共工程/",
+  "packages": {
+    "commerce-service": {
+      "distribution": "commerce-service",
+      "version": "0.1.0",
+      "source": "公共工程/commerce-service",
+      "sourceFiles": [
+        {
+          "path": "README.md",
+          "sha256": "a9e74cfd52e9efc5a1d5805250e2fd22cc6452c4427a68f0b524377f8041bbbb"
+        },
+        {
+          "path": "commerce_service/__init__.py",
+          "sha256": "964798336d54037ad4dc50d464e079eb4e169ed84367f42946a3ee74f8e38227"
+        },
+        {
+          "path": "commerce_service/aftersale_schema.py",
+          "sha256": "baea0535b3a114fcb32df0fa33cac5ee02e04d2afefde1ad245bd61cc85e1045"
+        },
+        {
+          "path": "commerce_service/aftersales.py",
+          "sha256": "060166afc3695206db6164311c53860bfafdf14712112c79e9dc30f34b8ea8c3"
+        },
+        {
+          "path": "commerce_service/api.py",
+          "sha256": "8f6b7aac97a1c9bf0cf92c684d475be1a2dccef9195493afc7c1b0905e68240d"
+        },
+        {
+          "path": "commerce_service/buyer.py",
+          "sha256": "97571a82bb54e791f56728098e376eacd1d0fe754013c644c5242b27e94be859"
+        },
+        {
+          "path": "commerce_service/database.py",
+          "sha256": "5d1d55ca2c4e20129ebb49de694fc99b3347949646d7141f66d285a131f8b373"
+        },
+        {
+          "path": "commerce_service/label_broker.py",
+          "sha256": "944f3aa9c076c75f71f5eeab0048520c3c6f1b7346c85d0bcfcd50a5438900ee"
+        },
+        {
+          "path": "commerce_service/order_reservations.py",
+          "sha256": "6b48d3ee51aefce93a5f1910000fdee97b1cd23da9408a80a1a979d28431dce0"
+        },
+        {
+          "path": "commerce_service/payments.py",
+          "sha256": "6a0a784b878fa0cda12979ef7c3e4de9df1b754b517994b3ba56a0f59dff5b83"
+        },
+        {
+          "path": "commerce_service/sales_channels.py",
+          "sha256": "6ebe926e0966c682b459456042bb14f0a6cfde063fbacf398e850cb12a87303d"
+        },
+        {
+          "path": "commerce_service/service.py",
+          "sha256": "1b7a8d5f5eed0efd6a3325a470ccc00fede60d298609a2e0f0ac59c643c3630d"
+        },
+        {
+          "path": "pyproject.toml",
+          "sha256": "1113a3c227bfb03ad702a626d94eea38478eb2e337775c328c2adb68afe545cd"
+        },
+        {
+          "path": "src/commerce/__init__.py",
+          "sha256": "4038f8cbca2afd33ba199104d6d7e70d3ff11615ed59a2fd12f5f4a9aca378fd"
+        },
+        {
+          "path": "src/commerce/__main__.py",
+          "sha256": "a31864984956cbc99f94e34b7b69d7287f7fe4857f946aa5ed84cb4084b1c34b"
+        },
+        {
+          "path": "src/commerce/api.py",
+          "sha256": "2f1168027009a374111463b75f9de1f420d0d2083c9b691118a6cfacce764392"
+        },
+        {
+          "path": "src/commerce/application/__init__.py",
+          "sha256": "195ea35df9b4f180f9960be2729b2826c2f7938d81e309def28fa32baf30a779"
+        },
+        {
+          "path": "src/commerce/application/action_contracts.py",
+          "sha256": "af8e235d1e8b8f2e06ca39f953479a39ca118fe3e2b854943e353354acc70bc2"
+        },
+        {
+          "path": "src/commerce/application/business_service.py",
+          "sha256": "86208beffad005d0eac60e1c6ecdc1974e46dd7b216a9dcbb431566c2e40de00"
+        },
+        {
+          "path": "src/commerce/application/domain_service.py",
+          "sha256": "b199c58346f68ff90412df8d7ba594a933e1800c38a61d56cd4213d0374a1f5d"
+        },
+        {
+          "path": "src/commerce/application/ports.py",
+          "sha256": "3848ea0e9156353769198caf381bb5c71d44fa7d9336bbc7b13624d98e48da23"
+        },
+        {
+          "path": "src/commerce/application/service.py",
+          "sha256": "b42acf37668ec4067ccb32f648631dceefe8d8c9e8aba565ba71bb5ceab5e638"
+        },
+        {
+          "path": "src/commerce/common.py",
+          "sha256": "7e0a364965e42778b4abbc7a6d44395f46ae537e2e559a5da6d9a3b0edda95e2"
+        },
+        {
+          "path": "src/commerce/data_sources.py",
+          "sha256": "c845d9c95359f43fe1637644a5fc26fb2bd250ee4d5b5eed4668e2e2bfbeac84"
+        },
+        {
+          "path": "src/commerce/domain/__init__.py",
+          "sha256": "195ea35df9b4f180f9960be2729b2826c2f7938d81e309def28fa32baf30a779"
+        },
+        {
+          "path": "src/commerce/domain/aftersales/__init__.py",
+          "sha256": "195ea35df9b4f180f9960be2729b2826c2f7938d81e309def28fa32baf30a779"
+        },
+        {
+          "path": "src/commerce/domain/aftersales/schema.py",
+          "sha256": "8e13f3ed76d1c25d4dfe8d417e01264250157683b417e18a489dd43232b21263"
+        },
+        {
+          "path": "src/commerce/domain/aftersales/service.py",
+          "sha256": "e583952cf5130ce7404949461f7c1481be109a6e0af8c03381db1329bddd2387"
+        },
+        {
+          "path": "src/commerce/domain/catalog/__init__.py",
+          "sha256": "195ea35df9b4f180f9960be2729b2826c2f7938d81e309def28fa32baf30a779"
+        },
+        {
+          "path": "src/commerce/domain/catalog/catalog.py",
+          "sha256": "fbfffd7bc40008ca7efd2492ed926cfb485789f0bc71fdc9d9cdb015717d9dd2"
+        },
+        {
+          "path": "src/commerce/domain/catalog/catalog_prices.py",
+          "sha256": "cca42b51bafdcab454f643cf411457a22d91d5ff4b9f3a84561d4c762643ee45"
+        },
+        {
+          "path": "src/commerce/domain/catalog/listing_content.py",
+          "sha256": "8191efb9dd6c4488d72e3700c46e0708da69b651623ddd4990ceed089846fd78"
+        },
+        {
+          "path": "src/commerce/domain/catalog/opportunities.py",
+          "sha256": "22053a9dfba17fdb48cddb4971f21963f23997602640d8586e1b6862a1e2943c"
+        },
+        {
+          "path": "src/commerce/domain/catalog/opportunity_basis.py",
+          "sha256": "99b0b4ca372d7122ccd8829a313c65f5efa279a316c83d40c1a2fe5c388fb5bb"
+        },
+        {
+          "path": "src/commerce/domain/catalog/opportunity_diagnosis.py",
+          "sha256": "e1e867d1f8d758fd9ddce725b8c1a9eff68a19f3cd94352d3c4c4c85e169f4d3"
+        },
+        {
+          "path": "src/commerce/domain/catalog/opportunity_metrics.py",
+          "sha256": "ee5c76cf4b700b520179666fc4bbc43f70d555b9e6fb83c03f22e8c453639255"
+        },
+        {
+          "path": "src/commerce/domain/catalog/opportunity_references.py",
+          "sha256": "9f33495b81a47635196dbdb57bb85b8acf3287273d12d676a8fa3b45454fe0aa"
+        },
+        {
+          "path": "src/commerce/domain/catalog/product_direct_edits.py",
+          "sha256": "f1bd655b3ae7dacb3774d3ab709c15156c138c9f42ee073f8830d170e7e484f6"
+        },
+        {
+          "path": "src/commerce/domain/catalog/product_items.py",
+          "sha256": "a9d92cbcd690f46959d7c929e86cc377ea11526ccdc9917ae6eed3799884c257"
+        },
+        {
+          "path": "src/commerce/domain/catalog/product_lifecycle.py",
+          "sha256": "2eb6ab93b0b8ea7a6e7e215fa85d71a995e761f5740ede0823220703667f62ee"
+        },
+        {
+          "path": "src/commerce/domain/catalog/shared_media.py",
+          "sha256": "e5ed772346e3eb8fa594cff4a041e2a279ae018c08c381fb8af8d00423bfc77b"
+        },
+        {
+          "path": "src/commerce/domain/catalog/taxonomy.py",
+          "sha256": "96a1c7af77252a3125891acdfad1f2ac45843f97e8c4d54045b0d3a400593394"
+        },
+        {
+          "path": "src/commerce/domain/catalog/teaching_publication.py",
+          "sha256": "c26d904ff298410d1be1bae9cb116090f37b55bacc57eaa235ca6f47bc0359ca"
+        },
+        {
+          "path": "src/commerce/domain/fulfillment/__init__.py",
+          "sha256": "195ea35df9b4f180f9960be2729b2826c2f7938d81e309def28fa32baf30a779"
+        },
+        {
+          "path": "src/commerce/domain/fulfillment/labels.py",
+          "sha256": "10d557733a8c1064b88db9d7b501f78da16301648ef0c47dbb9bcd5b1bd2e260"
+        },
+        {
+          "path": "src/commerce/domain/fulfillment/shipping.py",
+          "sha256": "f7c470d5373c2da7be4c5136bd167a17e5628f8f0ee39bfb36f571c070477902"
+        },
+        {
+          "path": "src/commerce/domain/inventory/__init__.py",
+          "sha256": "195ea35df9b4f180f9960be2729b2826c2f7938d81e309def28fa32baf30a779"
+        },
+        {
+          "path": "src/commerce/domain/inventory/reservations.py",
+          "sha256": "247e479bf922fd65b99e2459ea48216413abdff7c75efc27666b8286bf5f2371"
+        },
+        {
+          "path": "src/commerce/domain/merchant/__init__.py",
+          "sha256": "195ea35df9b4f180f9960be2729b2826c2f7938d81e309def28fa32baf30a779"
+        },
+        {
+          "path": "src/commerce/domain/merchant/channels.py",
+          "sha256": "c98d44d1bf4fe8e5dbd80c43af898026c68f2d9f5da4ee222fc5dbde4f66f392"
+        },
+        {
+          "path": "src/commerce/domain/merchant/local_data.py",
+          "sha256": "2008943c1c4a274170d308db31b13b4dedc92cf57d2f4a6bc857b47c9b2c5b52"
+        },
+        {
+          "path": "src/commerce/domain/order/__init__.py",
+          "sha256": "195ea35df9b4f180f9960be2729b2826c2f7938d81e309def28fa32baf30a779"
+        },
+        {
+          "path": "src/commerce/domain/order/buyer.py",
+          "sha256": "f2d1f05bf2096133f0259c5137324a822c4efdca796adf520b259cfd4fca3067"
+        },
+        {
+          "path": "src/commerce/domain/order/operations.py",
+          "sha256": "79f8ebc85421fd57918a07eec386046e353ed939b0ba1a9ebc9f257b782d2bd4"
+        },
+        {
+          "path": "src/commerce/domain/order/status.py",
+          "sha256": "f1bbaed68c8f712e39baee67ca3edf16474059e61dd2ed4bbb82b241142d481b"
+        },
+        {
+          "path": "src/commerce/domain/payment/__init__.py",
+          "sha256": "195ea35df9b4f180f9960be2729b2826c2f7938d81e309def28fa32baf30a779"
+        },
+        {
+          "path": "src/commerce/domain/payment/service.py",
+          "sha256": "6b7f452e189b362af50cca76fb8e4b247921ab5da923a338b08a6ad846707538"
+        },
+        {
+          "path": "src/commerce/errors.py",
+          "sha256": "3fccb9f47b45c74a15a78913956efc1565d640248428b50eac3adafaf6c93ec4"
+        },
+        {
+          "path": "src/commerce/infrastructure/__init__.py",
+          "sha256": "8a75483e0baf28c6ee0795eb7e7acc288426b2f52d2fa8ac1939f8579a0794ca"
+        },
+        {
+          "path": "src/commerce/infrastructure/amazon_orders.py",
+          "sha256": "101fa33866cb06d4ef696416fce60dc6c93f4b7b34ac9ebf4baf8adefd8c89b7"
+        },
+        {
+          "path": "src/commerce/infrastructure/catalog_ownership.py",
+          "sha256": "a0df0817857173e6924e69292cb0b8448f23bdec1ee3a6c17d9f63f5c94fe135"
+        },
+        {
+          "path": "src/commerce/infrastructure/catalog_source.py",
+          "sha256": "110d23713568066220fbd60057658d4f08b9e2d4b6486d0409f82d9d50e82a1e"
+        },
+        {
+          "path": "src/commerce/infrastructure/platforms.py",
+          "sha256": "7ff28d9423131adb82317ba7bdae1135339b653eda98e1620c0a76ec94a55021"
+        },
+        {
+          "path": "src/commerce/infrastructure/teaching_orders.py",
+          "sha256": "3e1d8d6a068153aa62f655d63d6b3bb9d6f2fa24202f4693c4b3984492929e58"
+        },
+        {
+          "path": "src/commerce/infrastructure/teaching_platform.py",
+          "sha256": "a40017d658cc621329e978b4a13b9fea5431bccb1c529b466cad3d26d9f614a8"
+        },
+        {
+          "path": "src/commerce/media.py",
+          "sha256": "b215d31162d8c75351cbc43d828b1e67487967a458fb41fc4095a2048ca269d8"
+        },
+        {
+          "path": "src/commerce/persistence/__init__.py",
+          "sha256": "195ea35df9b4f180f9960be2729b2826c2f7938d81e309def28fa32baf30a779"
+        },
+        {
+          "path": "src/commerce/persistence/database.py",
+          "sha256": "2e82df37916d921047b87e072f157c9db5532c264b760772ec73236e656e11db"
+        },
+        {
+          "path": "src/commerce/persistence/line_ids.py",
+          "sha256": "8fc525d69b39cd3e018553bcc5db817ea5917b7ec8579ec6ec8d142fc8bc03f2"
+        },
+        {
+          "path": "src/commerce/persistence/opportunity_daily.py",
+          "sha256": "bcc3479c2f87a11d6315a80f031dc9b95fa7ff80b64329ba2c8aa6b81687a6e0"
+        },
+        {
+          "path": "src/commerce/persistence/opportunity_snapshot_repair.py",
+          "sha256": "a4aa28d98c93bfba56ac3783c203340ac443b44ac4209982e4c4b4614268fb34"
+        },
+        {
+          "path": "src/commerce/persistence/read_queries.py",
+          "sha256": "680502f324dfd07a9ff929fec113b3b159fb88d6ad70ae7b23455fb5c31fe583"
+        },
+        {
+          "path": "src/commerce/persistence/repository.py",
+          "sha256": "374a2f20fa6a6fa29de087cee01d27f96ed03456d0b0d01e7e95ce1828756f92"
+        },
+        {
+          "path": "src/commerce/resources/__init__.py",
+          "sha256": "79efb6a07aaa0b0b3377f3304eca78ab5ce11ee054613ac14cf343fe0de00586"
+        },
+        {
+          "path": "src/commerce/resources/assets/product-media-v1.json",
+          "sha256": "2d439e7616041b299ab4bf1c95f10aab7d6ee22b61e07c25be9a5256867725d9"
+        },
+        {
+          "path": "src/commerce/resources/assets/product-media/README.md",
+          "sha256": "0fc5e6a69039323b743ba3c894889155618bcf1b53e3ca2b47ef5d152da84510"
+        },
+        {
+          "path": "src/commerce/resources/assets/product-media/budgetpack.png",
+          "sha256": "675347a2234772ee516387b9b9a8aea9f5010e69952d2dcc701163a365670846"
+        },
+        {
+          "path": "src/commerce/resources/assets/product-media/catalog-atlas-a-v1.png",
+          "sha256": "7b5a29c882755d832114f35e41e9763c93d5950877ff46531a675cb16edd2c5d"
+        },
+        {
+          "path": "src/commerce/resources/assets/product-media/catalog-atlas-b-v1.png",
+          "sha256": "8bda85ffb25842208063acbb099405729401dff8fb8b8d048e1b72fb07833c44"
+        },
+        {
+          "path": "src/commerce/resources/assets/product-media/catalog-atlas-c-v2.png",
+          "sha256": "ab809279b2a0cc5b9b4c3f95460b34e59ba42997738be52d031b487fcef6d432"
+        },
+        {
+          "path": "src/commerce/resources/assets/product-media/catalog-atlas-d-v2.png",
+          "sha256": "9e8057be8a8f9f2fd712aa2f06e9dadef74935a1a3a8d04f48aed49724320a64"
+        },
+        {
+          "path": "src/commerce/resources/assets/product-media/drypack.png",
+          "sha256": "d726815dc0193b7b309f13e670f4f35c3c4c16c7d1b088f254742abe0af8defe"
+        },
+        {
+          "path": "src/commerce/resources/assets/product-media/generation-20261010.json",
+          "sha256": "ebc6254f642bcb732a9e16f00916813d9d3479ae3b7b987d38616516189560bb"
+        },
+        {
+          "path": "src/commerce/resources/assets/product-media/generation-20261026.json",
+          "sha256": "81f3ac8c3d97099229bdc19a2b943d41191b41dc8b0935ed962fc7d1a500f1b7"
+        },
+        {
+          "path": "src/commerce/resources/assets/product-media/wanderlite.png",
+          "sha256": "c1e1588fbb0d2cdc5340d7b9293c87593e1f21ee67f2fd50ad28d63df9e378b7"
+        },
+        {
+          "path": "src/commerce/resources/configs/catalog-ownership-v1.json",
+          "sha256": "e8ed045c85987377a5cde973a54b60339a0289a1dc65a5304460bcaca04ab5fc"
+        },
+        {
+          "path": "src/commerce/resources/data/catalog-v3.jsonl",
+          "sha256": "1d192e624567af3a034512ae40b805ae5fc2909102c0e4abb7f94956a4b1dbeb"
+        },
+        {
+          "path": "src/commerce/resources/data/opportunities.json",
+          "sha256": "9e44d40b8085875b84aa3d4367273d89b5955b78a4b14d0b99bf4af6d9fe7356"
+        },
+        {
+          "path": "src/commerce/sdk/README.md",
+          "sha256": "c2940ac488dd8e2036f8a12ca70ec20f19c10bfd0cd5f90b41f31f9a02b57675"
+        },
+        {
+          "path": "src/commerce/sdk/__init__.py",
+          "sha256": "9cd579bed02b40520ee50053935575f9efaa5a32d8e095da9a489feae7dbef4f"
+        },
+        {
+          "path": "src/commerce/sdk/client.py",
+          "sha256": "3bc95f6b8ff8f7a3708ea41d0836e90f9e4109acd61e8f96ca7b9ccbe203a094"
+        },
+        {
+          "path": "src/commerce/sdk/errors.py",
+          "sha256": "e812fa24cef2802c7ef58bd8556fce249bcbe754db6d278b383c3bbabc7eea81"
+        }
+      ],
+      "sourceTreeSha256": "742f41898f639a890eb8a46e1b2e4ef9b95d7160c25fc1017b5dd49989dfffab",
+      "wheel": "commerce_service-0.1.0-py3-none-any.whl",
+      "wheelSha256": "d08e8582aa41ad87179d28b31d0cea20808303e21825423654f3f25ae8bc4dad",
+      "wheelFiles": [
+        {
+          "path": "commerce/__init__.py",
+          "sha256": "4038f8cbca2afd33ba199104d6d7e70d3ff11615ed59a2fd12f5f4a9aca378fd"
+        },
+        {
+          "path": "commerce/__main__.py",
+          "sha256": "a31864984956cbc99f94e34b7b69d7287f7fe4857f946aa5ed84cb4084b1c34b"
+        },
+        {
+          "path": "commerce/api.py",
+          "sha256": "2f1168027009a374111463b75f9de1f420d0d2083c9b691118a6cfacce764392"
+        },
+        {
+          "path": "commerce/application/__init__.py",
+          "sha256": "195ea35df9b4f180f9960be2729b2826c2f7938d81e309def28fa32baf30a779"
+        },
+        {
+          "path": "commerce/application/action_contracts.py",
+          "sha256": "af8e235d1e8b8f2e06ca39f953479a39ca118fe3e2b854943e353354acc70bc2"
+        },
+        {
+          "path": "commerce/application/business_service.py",
+          "sha256": "86208beffad005d0eac60e1c6ecdc1974e46dd7b216a9dcbb431566c2e40de00"
+        },
+        {
+          "path": "commerce/application/domain_service.py",
+          "sha256": "b199c58346f68ff90412df8d7ba594a933e1800c38a61d56cd4213d0374a1f5d"
+        },
+        {
+          "path": "commerce/application/ports.py",
+          "sha256": "3848ea0e9156353769198caf381bb5c71d44fa7d9336bbc7b13624d98e48da23"
+        },
+        {
+          "path": "commerce/application/service.py",
+          "sha256": "b42acf37668ec4067ccb32f648631dceefe8d8c9e8aba565ba71bb5ceab5e638"
+        },
+        {
+          "path": "commerce/common.py",
+          "sha256": "7e0a364965e42778b4abbc7a6d44395f46ae537e2e559a5da6d9a3b0edda95e2"
+        },
+        {
+          "path": "commerce/data_sources.py",
+          "sha256": "c845d9c95359f43fe1637644a5fc26fb2bd250ee4d5b5eed4668e2e2bfbeac84"
+        },
+        {
+          "path": "commerce/domain/__init__.py",
+          "sha256": "195ea35df9b4f180f9960be2729b2826c2f7938d81e309def28fa32baf30a779"
+        },
+        {
+          "path": "commerce/domain/aftersales/__init__.py",
+          "sha256": "195ea35df9b4f180f9960be2729b2826c2f7938d81e309def28fa32baf30a779"
+        },
+        {
+          "path": "commerce/domain/aftersales/schema.py",
+          "sha256": "8e13f3ed76d1c25d4dfe8d417e01264250157683b417e18a489dd43232b21263"
+        },
+        {
+          "path": "commerce/domain/aftersales/service.py",
+          "sha256": "e583952cf5130ce7404949461f7c1481be109a6e0af8c03381db1329bddd2387"
+        },
+        {
+          "path": "commerce/domain/catalog/__init__.py",
+          "sha256": "195ea35df9b4f180f9960be2729b2826c2f7938d81e309def28fa32baf30a779"
+        },
+        {
+          "path": "commerce/domain/catalog/catalog.py",
+          "sha256": "fbfffd7bc40008ca7efd2492ed926cfb485789f0bc71fdc9d9cdb015717d9dd2"
+        },
+        {
+          "path": "commerce/domain/catalog/catalog_prices.py",
+          "sha256": "cca42b51bafdcab454f643cf411457a22d91d5ff4b9f3a84561d4c762643ee45"
+        },
+        {
+          "path": "commerce/domain/catalog/listing_content.py",
+          "sha256": "8191efb9dd6c4488d72e3700c46e0708da69b651623ddd4990ceed089846fd78"
+        },
+        {
+          "path": "commerce/domain/catalog/opportunities.py",
+          "sha256": "22053a9dfba17fdb48cddb4971f21963f23997602640d8586e1b6862a1e2943c"
+        },
+        {
+          "path": "commerce/domain/catalog/opportunity_basis.py",
+          "sha256": "99b0b4ca372d7122ccd8829a313c65f5efa279a316c83d40c1a2fe5c388fb5bb"
+        },
+        {
+          "path": "commerce/domain/catalog/opportunity_diagnosis.py",
+          "sha256": "e1e867d1f8d758fd9ddce725b8c1a9eff68a19f3cd94352d3c4c4c85e169f4d3"
+        },
+        {
+          "path": "commerce/domain/catalog/opportunity_metrics.py",
+          "sha256": "ee5c76cf4b700b520179666fc4bbc43f70d555b9e6fb83c03f22e8c453639255"
+        },
+        {
+          "path": "commerce/domain/catalog/opportunity_references.py",
+          "sha256": "9f33495b81a47635196dbdb57bb85b8acf3287273d12d676a8fa3b45454fe0aa"
+        },
+        {
+          "path": "commerce/domain/catalog/product_direct_edits.py",
+          "sha256": "f1bd655b3ae7dacb3774d3ab709c15156c138c9f42ee073f8830d170e7e484f6"
+        },
+        {
+          "path": "commerce/domain/catalog/product_items.py",
+          "sha256": "a9d92cbcd690f46959d7c929e86cc377ea11526ccdc9917ae6eed3799884c257"
+        },
+        {
+          "path": "commerce/domain/catalog/product_lifecycle.py",
+          "sha256": "2eb6ab93b0b8ea7a6e7e215fa85d71a995e761f5740ede0823220703667f62ee"
+        },
+        {
+          "path": "commerce/domain/catalog/shared_media.py",
+          "sha256": "e5ed772346e3eb8fa594cff4a041e2a279ae018c08c381fb8af8d00423bfc77b"
+        },
+        {
+          "path": "commerce/domain/catalog/taxonomy.py",
+          "sha256": "96a1c7af77252a3125891acdfad1f2ac45843f97e8c4d54045b0d3a400593394"
+        },
+        {
+          "path": "commerce/domain/catalog/teaching_publication.py",
+          "sha256": "c26d904ff298410d1be1bae9cb116090f37b55bacc57eaa235ca6f47bc0359ca"
+        },
+        {
+          "path": "commerce/domain/fulfillment/__init__.py",
+          "sha256": "195ea35df9b4f180f9960be2729b2826c2f7938d81e309def28fa32baf30a779"
+        },
+        {
+          "path": "commerce/domain/fulfillment/labels.py",
+          "sha256": "10d557733a8c1064b88db9d7b501f78da16301648ef0c47dbb9bcd5b1bd2e260"
+        },
+        {
+          "path": "commerce/domain/fulfillment/shipping.py",
+          "sha256": "f7c470d5373c2da7be4c5136bd167a17e5628f8f0ee39bfb36f571c070477902"
+        },
+        {
+          "path": "commerce/domain/inventory/__init__.py",
+          "sha256": "195ea35df9b4f180f9960be2729b2826c2f7938d81e309def28fa32baf30a779"
+        },
+        {
+          "path": "commerce/domain/inventory/reservations.py",
+          "sha256": "247e479bf922fd65b99e2459ea48216413abdff7c75efc27666b8286bf5f2371"
+        },
+        {
+          "path": "commerce/domain/merchant/__init__.py",
+          "sha256": "195ea35df9b4f180f9960be2729b2826c2f7938d81e309def28fa32baf30a779"
+        },
+        {
+          "path": "commerce/domain/merchant/channels.py",
+          "sha256": "c98d44d1bf4fe8e5dbd80c43af898026c68f2d9f5da4ee222fc5dbde4f66f392"
+        },
+        {
+          "path": "commerce/domain/merchant/local_data.py",
+          "sha256": "2008943c1c4a274170d308db31b13b4dedc92cf57d2f4a6bc857b47c9b2c5b52"
+        },
+        {
+          "path": "commerce/domain/order/__init__.py",
+          "sha256": "195ea35df9b4f180f9960be2729b2826c2f7938d81e309def28fa32baf30a779"
+        },
+        {
+          "path": "commerce/domain/order/buyer.py",
+          "sha256": "f2d1f05bf2096133f0259c5137324a822c4efdca796adf520b259cfd4fca3067"
+        },
+        {
+          "path": "commerce/domain/order/operations.py",
+          "sha256": "79f8ebc85421fd57918a07eec386046e353ed939b0ba1a9ebc9f257b782d2bd4"
+        },
+        {
+          "path": "commerce/domain/order/status.py",
+          "sha256": "f1bbaed68c8f712e39baee67ca3edf16474059e61dd2ed4bbb82b241142d481b"
+        },
+        {
+          "path": "commerce/domain/payment/__init__.py",
+          "sha256": "195ea35df9b4f180f9960be2729b2826c2f7938d81e309def28fa32baf30a779"
+        },
+        {
+          "path": "commerce/domain/payment/service.py",
+          "sha256": "6b7f452e189b362af50cca76fb8e4b247921ab5da923a338b08a6ad846707538"
+        },
+        {
+          "path": "commerce/errors.py",
+          "sha256": "3fccb9f47b45c74a15a78913956efc1565d640248428b50eac3adafaf6c93ec4"
+        },
+        {
+          "path": "commerce/infrastructure/__init__.py",
+          "sha256": "8a75483e0baf28c6ee0795eb7e7acc288426b2f52d2fa8ac1939f8579a0794ca"
+        },
+        {
+          "path": "commerce/infrastructure/amazon_orders.py",
+          "sha256": "101fa33866cb06d4ef696416fce60dc6c93f4b7b34ac9ebf4baf8adefd8c89b7"
+        },
+        {
+          "path": "commerce/infrastructure/catalog_ownership.py",
+          "sha256": "a0df0817857173e6924e69292cb0b8448f23bdec1ee3a6c17d9f63f5c94fe135"
+        },
+        {
+          "path": "commerce/infrastructure/catalog_source.py",
+          "sha256": "110d23713568066220fbd60057658d4f08b9e2d4b6486d0409f82d9d50e82a1e"
+        },
+        {
+          "path": "commerce/infrastructure/platforms.py",
+          "sha256": "7ff28d9423131adb82317ba7bdae1135339b653eda98e1620c0a76ec94a55021"
+        },
+        {
+          "path": "commerce/infrastructure/teaching_orders.py",
+          "sha256": "3e1d8d6a068153aa62f655d63d6b3bb9d6f2fa24202f4693c4b3984492929e58"
+        },
+        {
+          "path": "commerce/infrastructure/teaching_platform.py",
+          "sha256": "a40017d658cc621329e978b4a13b9fea5431bccb1c529b466cad3d26d9f614a8"
+        },
+        {
+          "path": "commerce/media.py",
+          "sha256": "b215d31162d8c75351cbc43d828b1e67487967a458fb41fc4095a2048ca269d8"
+        },
+        {
+          "path": "commerce/persistence/__init__.py",
+          "sha256": "195ea35df9b4f180f9960be2729b2826c2f7938d81e309def28fa32baf30a779"
+        },
+        {
+          "path": "commerce/persistence/database.py",
+          "sha256": "2e82df37916d921047b87e072f157c9db5532c264b760772ec73236e656e11db"
+        },
+        {
+          "path": "commerce/persistence/line_ids.py",
+          "sha256": "8fc525d69b39cd3e018553bcc5db817ea5917b7ec8579ec6ec8d142fc8bc03f2"
+        },
+        {
+          "path": "commerce/persistence/opportunity_daily.py",
+          "sha256": "bcc3479c2f87a11d6315a80f031dc9b95fa7ff80b64329ba2c8aa6b81687a6e0"
+        },
+        {
+          "path": "commerce/persistence/opportunity_snapshot_repair.py",
+          "sha256": "a4aa28d98c93bfba56ac3783c203340ac443b44ac4209982e4c4b4614268fb34"
+        },
+        {
+          "path": "commerce/persistence/read_queries.py",
+          "sha256": "680502f324dfd07a9ff929fec113b3b159fb88d6ad70ae7b23455fb5c31fe583"
+        },
+        {
+          "path": "commerce/persistence/repository.py",
+          "sha256": "374a2f20fa6a6fa29de087cee01d27f96ed03456d0b0d01e7e95ce1828756f92"
+        },
+        {
+          "path": "commerce/resources/__init__.py",
+          "sha256": "79efb6a07aaa0b0b3377f3304eca78ab5ce11ee054613ac14cf343fe0de00586"
+        },
+        {
+          "path": "commerce/resources/assets/product-media-v1.json",
+          "sha256": "2d439e7616041b299ab4bf1c95f10aab7d6ee22b61e07c25be9a5256867725d9"
+        },
+        {
+          "path": "commerce/resources/assets/product-media/README.md",
+          "sha256": "0fc5e6a69039323b743ba3c894889155618bcf1b53e3ca2b47ef5d152da84510"
+        },
+        {
+          "path": "commerce/resources/assets/product-media/budgetpack.png",
+          "sha256": "675347a2234772ee516387b9b9a8aea9f5010e69952d2dcc701163a365670846"
+        },
+        {
+          "path": "commerce/resources/assets/product-media/catalog-atlas-a-v1.png",
+          "sha256": "7b5a29c882755d832114f35e41e9763c93d5950877ff46531a675cb16edd2c5d"
+        },
+        {
+          "path": "commerce/resources/assets/product-media/catalog-atlas-b-v1.png",
+          "sha256": "8bda85ffb25842208063acbb099405729401dff8fb8b8d048e1b72fb07833c44"
+        },
+        {
+          "path": "commerce/resources/assets/product-media/catalog-atlas-c-v2.png",
+          "sha256": "ab809279b2a0cc5b9b4c3f95460b34e59ba42997738be52d031b487fcef6d432"
+        },
+        {
+          "path": "commerce/resources/assets/product-media/catalog-atlas-d-v2.png",
+          "sha256": "9e8057be8a8f9f2fd712aa2f06e9dadef74935a1a3a8d04f48aed49724320a64"
+        },
+        {
+          "path": "commerce/resources/assets/product-media/drypack.png",
+          "sha256": "d726815dc0193b7b309f13e670f4f35c3c4c16c7d1b088f254742abe0af8defe"
+        },
+        {
+          "path": "commerce/resources/assets/product-media/generation-20261010.json",
+          "sha256": "ebc6254f642bcb732a9e16f00916813d9d3479ae3b7b987d38616516189560bb"
+        },
+        {
+          "path": "commerce/resources/assets/product-media/generation-20261026.json",
+          "sha256": "81f3ac8c3d97099229bdc19a2b943d41191b41dc8b0935ed962fc7d1a500f1b7"
+        },
+        {
+          "path": "commerce/resources/assets/product-media/wanderlite.png",
+          "sha256": "c1e1588fbb0d2cdc5340d7b9293c87593e1f21ee67f2fd50ad28d63df9e378b7"
+        },
+        {
+          "path": "commerce/resources/configs/catalog-ownership-v1.json",
+          "sha256": "e8ed045c85987377a5cde973a54b60339a0289a1dc65a5304460bcaca04ab5fc"
+        },
+        {
+          "path": "commerce/resources/data/catalog-v3.jsonl",
+          "sha256": "1d192e624567af3a034512ae40b805ae5fc2909102c0e4abb7f94956a4b1dbeb"
+        },
+        {
+          "path": "commerce/resources/data/opportunities.json",
+          "sha256": "9e44d40b8085875b84aa3d4367273d89b5955b78a4b14d0b99bf4af6d9fe7356"
+        },
+        {
+          "path": "commerce/sdk/README.md",
+          "sha256": "c2940ac488dd8e2036f8a12ca70ec20f19c10bfd0cd5f90b41f31f9a02b57675"
+        },
+        {
+          "path": "commerce/sdk/__init__.py",
+          "sha256": "9cd579bed02b40520ee50053935575f9efaa5a32d8e095da9a489feae7dbef4f"
+        },
+        {
+          "path": "commerce/sdk/client.py",
+          "sha256": "3bc95f6b8ff8f7a3708ea41d0836e90f9e4109acd61e8f96ca7b9ccbe203a094"
+        },
+        {
+          "path": "commerce/sdk/errors.py",
+          "sha256": "e812fa24cef2802c7ef58bd8556fce249bcbe754db6d278b383c3bbabc7eea81"
+        },
+        {
+          "path": "commerce_service-0.1.0.dist-info/METADATA",
+          "sha256": "8cc199aeff43e55a2f9fe989c0060a306a1b377bf3df7c8675c0000cf7ebbc9c"
+        },
+        {
+          "path": "commerce_service-0.1.0.dist-info/RECORD",
+          "sha256": "da747555ae3f486c5190755ac9d28b3d8bde73a904eadada0d275d31e4c44b4b"
+        },
+        {
+          "path": "commerce_service-0.1.0.dist-info/WHEEL",
+          "sha256": "ccec20e2307acd7da453dd7437e70c6b08e2bc3ead3bc3445af135da37b56d59"
+        },
+        {
+          "path": "commerce_service-0.1.0.dist-info/entry_points.txt",
+          "sha256": "dc47c7e29ceafa7d325fd77bb6f019fc02f8cb4aa958b8aeaf7c42487b4e6c4b"
+        },
+        {
+          "path": "commerce_service/__init__.py",
+          "sha256": "964798336d54037ad4dc50d464e079eb4e169ed84367f42946a3ee74f8e38227"
+        },
+        {
+          "path": "commerce_service/aftersale_schema.py",
+          "sha256": "baea0535b3a114fcb32df0fa33cac5ee02e04d2afefde1ad245bd61cc85e1045"
+        },
+        {
+          "path": "commerce_service/aftersales.py",
+          "sha256": "060166afc3695206db6164311c53860bfafdf14712112c79e9dc30f34b8ea8c3"
+        },
+        {
+          "path": "commerce_service/api.py",
+          "sha256": "8f6b7aac97a1c9bf0cf92c684d475be1a2dccef9195493afc7c1b0905e68240d"
+        },
+        {
+          "path": "commerce_service/buyer.py",
+          "sha256": "97571a82bb54e791f56728098e376eacd1d0fe754013c644c5242b27e94be859"
+        },
+        {
+          "path": "commerce_service/database.py",
+          "sha256": "5d1d55ca2c4e20129ebb49de694fc99b3347949646d7141f66d285a131f8b373"
+        },
+        {
+          "path": "commerce_service/label_broker.py",
+          "sha256": "944f3aa9c076c75f71f5eeab0048520c3c6f1b7346c85d0bcfcd50a5438900ee"
+        },
+        {
+          "path": "commerce_service/order_reservations.py",
+          "sha256": "6b48d3ee51aefce93a5f1910000fdee97b1cd23da9408a80a1a979d28431dce0"
+        },
+        {
+          "path": "commerce_service/payments.py",
+          "sha256": "6a0a784b878fa0cda12979ef7c3e4de9df1b754b517994b3ba56a0f59dff5b83"
+        },
+        {
+          "path": "commerce_service/sales_channels.py",
+          "sha256": "6ebe926e0966c682b459456042bb14f0a6cfde063fbacf398e850cb12a87303d"
+        },
+        {
+          "path": "commerce_service/service.py",
+          "sha256": "1b7a8d5f5eed0efd6a3325a470ccc00fede60d298609a2e0f0ac59c643c3630d"
+        }
+      ]
+    },
+    "knowledge-service": {
+      "distribution": "category-knowledge-service",
+      "version": "0.1.0",
+      "source": "公共工程/knowledge-service",
+      "sourceFiles": [
+        {
+          "path": "README.md",
+          "sha256": "93b5c1c776867509f1e3350c3b1880a30bbc60b1289c608b9c9a322248790893"
+        },
+        {
+          "path": "pyproject.toml",
+          "sha256": "c78f6fba80b50a455a8b126b73b42759ba81416a7c3b26507b2604239f860ae2"
+        },
+        {
+          "path": "src/knowledge/__init__.py",
+          "sha256": "8eec0cc80c798d8164d74fe25033b0930c6442cb2968bc0b2a3dd3342dbd58b8"
+        },
+        {
+          "path": "src/knowledge/__main__.py",
+          "sha256": "2873d84c87bd8cbe20f7e8e4938c6e6ceadec610898a2dc88d1c06b676e3242d"
+        },
+        {
+          "path": "src/knowledge/api.py",
+          "sha256": "e78d2a6ca16bf52da36d15a8c66b73cec118554a174eaadeb2bf248643d5b6d2"
+        },
+        {
+          "path": "src/knowledge/auth.py",
+          "sha256": "b3cdefb945fb9cef54dd615756df02394fdc4ac5b4d19940d05362640c9925e3"
+        },
+        {
+          "path": "src/knowledge/errors.py",
+          "sha256": "e016c17384e01d2301f2e3f10c2ee81721e9f33ab86c41e24115f62c23506dee"
+        },
+        {
+          "path": "src/knowledge/parser.py",
+          "sha256": "d67281b269d6571258ce91c421dd55c59f50e5e1d0120025f5bb20191c995240"
+        },
+        {
+          "path": "src/knowledge/repository.py",
+          "sha256": "ab57e62be58ea05880bd3e4e50a0e0623c9d327e62e4bd8dd0a8f29f51538cf3"
+        },
+        {
+          "path": "src/knowledge/retrieval.py",
+          "sha256": "94807cbc196fcbd49289ff02ec2f41875d7dd37506c3f9402a3ae7efad016784"
+        },
+        {
+          "path": "src/knowledge/sdk.py",
+          "sha256": "eee585aa7a94ac319b2934c5df13d03064c0da70f5e81b968cdff96711d7c5cd"
+        },
+        {
+          "path": "src/knowledge/service.py",
+          "sha256": "94195b174f9c79d3fe2897d392f3a849d563be6abae88817d5dcd76a0bfad0fc"
+        }
+      ],
+      "sourceTreeSha256": "ac95d79a26d448e1e25bd1967f9032fec6cb86e7b4e48ffebd51a2b19fc47dbe",
+      "wheel": "category_knowledge_service-0.1.0-py3-none-any.whl",
+      "wheelSha256": "21312f759420abf1754f97861947afef880221e0b844e79097347d9e72287dec",
+      "wheelFiles": [
+        {
+          "path": "category_knowledge_service-0.1.0.dist-info/METADATA",
+          "sha256": "fd03862fb508b0a5edbe11949369f5948f0d0487a482fc3be0ecab7d15d6d1bd"
+        },
+        {
+          "path": "category_knowledge_service-0.1.0.dist-info/RECORD",
+          "sha256": "5a3d97e28d7e252f42f4e724e85f9dbfa02bc59a15ef4e0cec389c80e5163201"
+        },
+        {
+          "path": "category_knowledge_service-0.1.0.dist-info/WHEEL",
+          "sha256": "da266b2640c891e0e1d24f528a428ca85b913feb9aea66f822bd40b04478044c"
+        },
+        {
+          "path": "category_knowledge_service-0.1.0.dist-info/entry_points.txt",
+          "sha256": "fd8e2674c83737b7f928c1eb913658bea6504230e88617d4ea3f75b3a5c7b934"
+        },
+        {
+          "path": "knowledge/__init__.py",
+          "sha256": "8eec0cc80c798d8164d74fe25033b0930c6442cb2968bc0b2a3dd3342dbd58b8"
+        },
+        {
+          "path": "knowledge/__main__.py",
+          "sha256": "2873d84c87bd8cbe20f7e8e4938c6e6ceadec610898a2dc88d1c06b676e3242d"
+        },
+        {
+          "path": "knowledge/api.py",
+          "sha256": "e78d2a6ca16bf52da36d15a8c66b73cec118554a174eaadeb2bf248643d5b6d2"
+        },
+        {
+          "path": "knowledge/auth.py",
+          "sha256": "b3cdefb945fb9cef54dd615756df02394fdc4ac5b4d19940d05362640c9925e3"
+        },
+        {
+          "path": "knowledge/errors.py",
+          "sha256": "e016c17384e01d2301f2e3f10c2ee81721e9f33ab86c41e24115f62c23506dee"
+        },
+        {
+          "path": "knowledge/parser.py",
+          "sha256": "d67281b269d6571258ce91c421dd55c59f50e5e1d0120025f5bb20191c995240"
+        },
+        {
+          "path": "knowledge/repository.py",
+          "sha256": "ab57e62be58ea05880bd3e4e50a0e0623c9d327e62e4bd8dd0a8f29f51538cf3"
+        },
+        {
+          "path": "knowledge/retrieval.py",
+          "sha256": "94807cbc196fcbd49289ff02ec2f41875d7dd37506c3f9402a3ae7efad016784"
+        },
+        {
+          "path": "knowledge/sdk.py",
+          "sha256": "eee585aa7a94ac319b2934c5df13d03064c0da70f5e81b968cdff96711d7c5cd"
+        },
+        {
+          "path": "knowledge/service.py",
+          "sha256": "94195b174f9c79d3fe2897d392f3a849d563be6abae88817d5dcd76a0bfad0fc"
+        }
+      ]
+    }
+  }
+}
